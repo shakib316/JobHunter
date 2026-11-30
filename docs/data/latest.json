@@ -1,9 +1,9 @@
 {
   "project": "CyberJobHunter",
-  "generated_at": "2026-11-30 13:44 UTC",
-  "generated_at_iso": "2026-11-30T13:44:29.875108+00:00",
-  "total_candidates": 229,
-  "candidates_enriched": 229,
+  "generated_at": "2026-11-30 13:47 UTC",
+  "generated_at_iso": "2026-11-30T13:47:04.549628+00:00",
+  "total_candidates": 232,
+  "candidates_enriched": 232,
   "qualified_count": 46,
   "count": 15,
   "profile": {
@@ -45,8 +45,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -56,9 +56,9 @@
       "company": "CrowdStrike",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 7,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 10,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -67,10 +67,10 @@
     {
       "company": "Microsoft Security",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -93,8 +93,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -139,10 +139,10 @@
     {
       "company": "Check Point Software",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 20,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -237,8 +237,20 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "error": "",
+      "backends_tested": [
+        "Bing RSS"
+      ]
+    },
+    {
+      "company": "Sophos",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "results_seen": 10,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -285,8 +297,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -308,9 +320,9 @@
       "company": "Exabeam",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 40,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -321,8 +333,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -429,8 +441,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -487,10 +499,10 @@
     {
       "company": "Dropzone AI",
       "category": "Cybersecurity vendor",
-      "status": "match",
-      "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "status": "results_filtered_out",
+      "results_seen": 40,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -499,10 +511,10 @@
     {
       "company": "Torq",
       "category": "Cybersecurity vendor",
-      "status": "match",
-      "results_seen": 6,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "status": "results_filtered_out",
+      "results_seen": 40,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -511,10 +523,10 @@
     {
       "company": "Simbian",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 40,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -560,9 +572,9 @@
       "company": "Lakera",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 39,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -583,10 +595,10 @@
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 37,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 40,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -596,9 +608,9 @@
       "company": "Mindgard",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 37,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 39,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -631,10 +643,10 @@
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "match",
-      "results_seen": 37,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "status": "results_filtered_out",
+      "results_seen": 40,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -788,7 +800,7 @@
       "company": "Blackbaud",
       "category": "GCC",
       "status": "match",
-      "results_seen": 7,
+      "results_seen": 8,
       "candidate_links": 1,
       "matching_jobs": 1,
       "error": "",
@@ -883,10 +895,10 @@
     {
       "company": "Costco",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -980,9 +992,9 @@
       "company": "State Street",
       "category": "GCC",
       "status": "match",
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -1051,10 +1063,10 @@
     {
       "company": "Microsoft",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -1066,7 +1078,7 @@
       "query": "New Hyderabad GCCs",
       "status": "match",
       "results_seen": 10,
-      "matching_jobs": 1,
+      "matching_jobs": 2,
       "error": ""
     },
     {
@@ -1136,21 +1148,21 @@
       "status": "ok",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_matches": 49,
-      "candidate_links": 175,
-      "matching_jobs": 175,
-      "raw_results_seen": 930,
+      "companies_with_matches": 51,
+      "candidate_links": 179,
+      "matching_jobs": 179,
+      "raw_results_seen": 1063,
       "selected_backend": "Bing RSS",
       "backend_probe": {
         "status": "ok",
         "selected_backend": "Bing RSS",
         "probe_query": "security engineer jobs India",
-        "results_seen": 10,
+        "results_seen": 9,
         "attempts": [
           {
             "backend": "Bing RSS",
             "status": "ok",
-            "results_seen": 10
+            "results_seen": 9
           }
         ]
       },
@@ -1158,21 +1170,21 @@
     },
     "Employer metasearch": {
       "status": "ok",
-      "raw_results_seen": 930,
-      "candidate_links": 175,
-      "matching_jobs": 175,
+      "raw_results_seen": 1063,
+      "candidate_links": 179,
+      "matching_jobs": 179,
       "queries_attempted": 85,
       "selected_backend": "Bing RSS",
       "backend_probe": {
         "status": "ok",
         "selected_backend": "Bing RSS",
         "probe_query": "security engineer jobs India",
-        "results_seen": 10,
+        "results_seen": 9,
         "attempts": [
           {
             "backend": "Bing RSS",
             "status": "ok",
-            "results_seen": 10
+            "results_seen": 9
           }
         ]
       }
@@ -1251,6 +1263,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 12,
       "score": 83,
+      "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Detection, investigation and response engineering alignment",
@@ -1264,7 +1277,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "Data Privacy Security Engineer",
@@ -1329,6 +1346,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 12,
       "score": 71,
+      "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Detection, investigation and response engineering alignment",
@@ -1342,7 +1360,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "Application Security Engineer AppSec",
@@ -1408,6 +1430,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 12,
       "score": 71,
+      "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Remote India eligibility indicated"
@@ -1420,7 +1443,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "Incident Response Analyst",
@@ -1488,6 +1515,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 12,
       "score": 69,
+      "relevance_tier": "Tier 2 · Adjacent match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Direct SIEM/SOAR platform alignment",
@@ -1502,7 +1530,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "AI Security Engineer",
@@ -1567,6 +1599,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 12,
       "score": 67,
+      "relevance_tier": "Tier 2 · Adjacent match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Remote India eligibility indicated"
@@ -1579,7 +1612,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "(fluent English) Cyber Threat Intelligence Analyst",
@@ -1647,6 +1684,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 12,
       "score": 57,
+      "relevance_tier": "Tier 2 · Adjacent match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Remote India eligibility indicated"
@@ -1659,7 +1697,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "Soc Analyst",
@@ -1724,6 +1766,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 12,
       "score": 49,
+      "relevance_tier": "Tier 3 · Stretch opportunity",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Direct SIEM/SOAR platform alignment",
@@ -1738,7 +1781,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "DevSecOps Engineer",
@@ -1805,6 +1852,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 12,
       "score": 49,
+      "relevance_tier": "Tier 3 · Stretch opportunity",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Remote India eligibility indicated"
@@ -1817,7 +1865,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "Senior Security Solutions Engineer",
@@ -1904,6 +1956,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 9,
       "score": 78,
+      "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Direct SIEM/SOAR platform alignment",
@@ -1918,7 +1971,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "Supervisor, Information Security",
@@ -1996,6 +2053,7 @@
       "experience_fit": "Within 7-year profile",
       "freshness_points": 9,
       "score": 65,
+      "relevance_tier": "Tier 2 · Adjacent match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Direct SIEM/SOAR platform alignment",
@@ -2011,7 +2069,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "Data Security Engineer – Microsoft Purview",
@@ -2088,6 +2150,7 @@
       "experience_fit": "Within 7-year profile",
       "freshness_points": 9,
       "score": 63,
+      "relevance_tier": "Tier 2 · Adjacent match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Remote India eligibility indicated",
@@ -2101,7 +2164,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "SOC Analyst",
@@ -2198,6 +2265,7 @@
       "experience_fit": "Within 7-year profile",
       "freshness_points": 9,
       "score": 57,
+      "relevance_tier": "Tier 2 · Adjacent match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Direct SIEM/SOAR platform alignment",
@@ -2213,7 +2281,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "AI Security Engineer Trainee",
@@ -2278,6 +2350,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 9,
       "score": 56,
+      "relevance_tier": "Tier 2 · Adjacent match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Remote India eligibility indicated"
@@ -2290,7 +2363,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "Solutions Engineer (AI, Identity & Data Security)",
@@ -2369,6 +2446,7 @@
       "experience_fit": "Not specified",
       "freshness_points": 9,
       "score": 50,
+      "relevance_tier": "Tier 2 · Adjacent match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Remote India eligibility indicated"
@@ -2381,7 +2459,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     },
     {
       "title": "Senior Security Engineer, Detection & Response",
@@ -2488,6 +2570,7 @@
       "experience_fit": "Within 7-year profile",
       "freshness_points": 5,
       "score": 100,
+      "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Direct SIEM/SOAR platform alignment",
@@ -2504,7 +2587,11 @@
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas"
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     }
   ],
   "disclaimer": "Search-engine discovery can miss vacancies or surface stale listings. Confirm status, location, eligibility and details on the employer's official careers page.",
