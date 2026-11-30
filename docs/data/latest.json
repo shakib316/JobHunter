@@ -1,10 +1,10 @@
 {
   "project": "CyberJobHunter",
-  "generated_at": "2026-11-30 14:31 UTC",
-  "generated_at_iso": "2026-11-30T14:31:06.544153+00:00",
-  "total_candidates": 241,
-  "candidates_enriched": 241,
-  "qualified_count": 46,
+  "generated_at": "2026-11-30 14:32 UTC",
+  "generated_at_iso": "2026-11-30T14:32:51.850625+00:00",
+  "total_candidates": 390,
+  "candidates_enriched": 390,
+  "qualified_count": 51,
   "count": 15,
   "profile": {
     "title": "Security Engineer",
@@ -47,19 +47,17 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -67,27 +65,45 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 12,
       "candidate_links": 8,
       "matching_jobs": 8,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "Brave Search": 0
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Microsoft Security",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Google Cloud Security",
+      "category": "Cybersecurity vendor",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
@@ -95,37 +111,13 @@
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "Google Cloud Security",
-      "category": "Cybersecurity vendor",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Brave Search": 0
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -133,21 +125,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 15,
       "candidate_links": 9,
       "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -161,15 +151,13 @@
       "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -177,21 +165,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -199,65 +185,59 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Check Point Software",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "IBM Security",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -265,21 +245,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -287,21 +265,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -309,21 +285,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 14,
+      "matching_jobs": 14,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -337,15 +311,13 @@
       "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -353,21 +325,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -375,21 +345,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 12,
+      "matching_jobs": 12,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -397,21 +365,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 11,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 11
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -419,21 +385,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 15,
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -441,21 +405,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -463,21 +425,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -486,20 +446,18 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -507,21 +465,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -529,21 +485,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 13,
       "candidate_links": 6,
       "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -553,19 +507,17 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -573,21 +525,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -595,21 +545,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -617,21 +565,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 10,
-      "matching_jobs": 10,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -640,20 +586,18 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 11,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 10,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 11
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -661,21 +605,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -685,19 +627,17 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -705,21 +645,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 11,
+      "matching_jobs": 11,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -727,21 +665,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -749,43 +685,39 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Cybereason",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -795,19 +727,17 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -815,21 +745,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -842,38 +770,34 @@
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Dropzone AI",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -881,21 +805,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -903,87 +825,79 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Prophet Security",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Radiant Security",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Stellar Cyber",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -991,21 +905,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1018,38 +930,34 @@
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1057,43 +965,39 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Robust Intelligence",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1101,43 +1005,39 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 9,
       "matching_jobs": 9,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 9
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1145,21 +1045,19 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1167,65 +1065,59 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 16,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Charles Schwab",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "UBS",
+      "category": "GCC",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "UBS",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1233,25 +1125,103 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 15,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Voya Financial",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "T-Mobile",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Billtrust",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Sanofi",
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
@@ -1260,148 +1230,54 @@
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "T-Mobile",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "DoorDash",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "Billtrust",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "Sanofi",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "JLL",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Acumatica",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 1,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 1
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1410,64 +1286,58 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 7,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Regeneron",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Amgen",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1475,43 +1345,39 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Citizens Financial Group",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1521,239 +1387,217 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "HCA Healthcare",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Western Union",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Costco",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Marriott",
       "category": "GCC",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "DAZN",
-      "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 7,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
+      ]
+    },
+    {
+      "company": "DAZN",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
       ]
     },
     {
       "company": "Agilent",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "McDonald's",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Micron",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Mattel",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 13,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "S&P Global",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1761,257 +1605,231 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Wells Fargo",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Synchrony",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Salesforce",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Google",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Amazon",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Microsoft",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     }
   ],
   "broad_search_coverage": [
     {
       "query": "New Hyderabad GCCs",
-      "status": "error",
-      "results_seen": 20,
-      "matching_jobs": 2,
+      "status": "match",
+      "results_seen": 34,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
+      "provider_errors": [],
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "query": "New Hyderabad GCCs",
-      "status": "error",
-      "results_seen": 20,
-      "matching_jobs": 2,
+      "status": "match",
+      "results_seen": 34,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
+      "provider_errors": [],
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "query": "Delhi NCR discovery",
-      "status": "error",
-      "results_seen": 10,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 17,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
+      "provider_errors": [],
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "query": "Delhi NCR GCC discovery",
-      "status": "error",
+      "status": "results_filtered_out",
       "results_seen": 10,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
+      "provider_errors": [],
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "query": "Hyderabad discovery",
-      "status": "error",
-      "results_seen": 10,
-      "matching_jobs": 1,
+      "status": "match",
+      "results_seen": 17,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
+      "provider_errors": [],
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "query": "Pan-India discovery",
-      "status": "error",
-      "results_seen": 10,
-      "matching_jobs": 1,
+      "status": "match",
+      "results_seen": 17,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
+      "provider_errors": [],
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     }
   ],
@@ -2043,81 +1861,77 @@
       "note": "Direct Hyderabad listings are re-fetched and enriched each scheduled run."
     },
     "Employer-by-employer search": {
-      "status": "partial",
+      "status": "ok",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_provider_errors": 85,
-      "companies_with_matches": 51,
-      "candidate_links": 193,
-      "matching_jobs": 193,
-      "raw_results_seen": 805,
+      "companies_with_provider_errors": 0,
+      "companies_with_matches": 66,
+      "candidate_links": 330,
+      "matching_jobs": 330,
+      "raw_results_seen": 1146,
       "providers_used": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ],
       "primary_providers_required": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 869,
-        "Brave Search": 0
+        "Bing RSS": 880,
+        "Google Search": 434
       },
       "backend_probe": {
         "status": "ok",
         "providers": [
           "Bing RSS",
-          "Brave Search"
+          "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 869,
-          "Brave Search": 0
+          "Bing RSS": 880,
+          "Google Search": 434
         },
-        "provider_errors": [
-          "Brave Search: No results found."
-        ],
-        "note": "Bing RSS and Brave Search are independently attempted for every employer and broad query."
+        "provider_errors": [],
+        "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       },
-      "note": "Bing RSS and Brave Search are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
+      "note": "Bing RSS and Google Search are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
     },
     "Employer metasearch": {
-      "status": "partial",
-      "raw_results_seen": 805,
-      "candidate_links": 193,
-      "matching_jobs": 193,
+      "status": "ok",
+      "raw_results_seen": 1146,
+      "candidate_links": 330,
+      "matching_jobs": 330,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 869,
-        "Brave Search": 0
+        "Bing RSS": 880,
+        "Google Search": 434
       },
       "backend_probe": {
         "status": "ok",
         "providers": [
           "Bing RSS",
-          "Brave Search"
+          "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 869,
-          "Brave Search": 0
+          "Bing RSS": 880,
+          "Google Search": 434
         },
-        "provider_errors": [
-          "Brave Search: No results found."
-        ],
-        "note": "Bing RSS and Brave Search are independently attempted for every employer and broad query."
+        "provider_errors": [],
+        "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       }
     },
     "Broad market discovery": {
-      "status": "partial",
+      "status": "ok",
       "queries_attempted": 6,
-      "raw_results_seen": 80,
-      "matching_jobs": 6,
+      "raw_results_seen": 129,
+      "matching_jobs": 13,
       "providers_used": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     }
   },
@@ -2554,6 +2368,67 @@
       "exclusion_reason": ""
     },
     {
+      "title": "Application & Cloud Security Lead in Multiple Locations | S&P ...",
+      "url": "https://careers.spglobal.com/jobs/329736?lang=en-us",
+      "snippet": "Partner with engineering, product, architecture, cloud, and business teams to embed security requirements into solution design, development, deployment, and operations.",
+      "target_employer": "Hyderabad discovery",
+      "search_query": "Hyderabad security engineer cloud security SIEM SOAR jobs",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Broad search",
+      "search_providers": [
+        "Bing RSS",
+        "Google Search"
+      ],
+      "company": "S&P Global",
+      "location": "Hyderabad, Telangāna, India, Gurgaon, Haryāna, Mumbai, Mahārāshtra",
+      "description": "About the Role: Grade Level (for internal use): 11 Role Summary The Application & Cloud Security Lead will serve as a key security leader within the S&P Global Energy Division BISO team, responsible for coordinating security initiatives across application…",
+      "responsibilities": [
+        "UNAVAILABLE"
+      ],
+      "requirements": [
+        "UNAVAILABLE"
+      ],
+      "skills": [
+        "cloud security"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "FULL_TIME",
+      "experience": "Not specified",
+      "date_posted": "2026-07-08",
+      "valid_through": "2027-07-08T07:04:58.000Z",
+      "apply_url": "https://careers.spglobal.com/jobs/329736?lang=en-us",
+      "source_url": "https://careers.spglobal.com/jobs/329736?lang=en-us",
+      "source_name": "Broad search",
+      "source_domain": "careers.spglobal.com",
+      "page_status": "Structured JobPosting found; check closing date",
+      "structured_jobposting_found": true,
+      "verification_note": "Structured JobPosting metadata was found. Employer identity and vacancy dates are checked separately.",
+      "structured_hiring_organization": "S&P Global",
+      "structured_employer_match": false,
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 57,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Preferred Hyderabad location",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "S&P Global",
+      "watchlist_company": true,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Broad search",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
       "title": "Forward Deployment Engineer (Security Implementation)",
       "url": "https://himalayas.app/companies/simbian/jobs/forward-deployment-engineer-security-implementation",
       "snippet": "Job Title:Foward Deployed Engineer (Security Implementation) – India Location: Remote, India Role Overview: We areseekinga highly motivated and experienced Foward Deployed Engineer (Security Implementation) ​ to join our growing team in India. In this role, you will function as a technical expert across the customer lifecycle , with a strong emphasis on post-sales implementation and integrations (80%) , along with selective involvement in pre-sales activities (20%) . Your primary focus will be to ensure seamless deployment, integration with OEM security tools, and successful adoption of Simbian ’sAI SOC platform across enterprise and MSSP environments.Yourexpertisewill be crucial indemonstratinghow Simbian can significantly enhance their security posture, multiply analyst capacity, and achieve superior security outcomes. Key Responsibilities: Post-Sales Implementation & Integrations Lead end-to-end implementation and deployment of Simbian ’splatform for enterprise customers and MSSPs Work closely with customer security teams to integrate Simbian with OEM tools (SIEM, XDR, EDR, IAM, Cloud, etc.) Own technical onboarding, configuration, and go-live processes Design and implement integrations via APIs, webhooks, and connectors across customer environments Act as the primary technical point of contact post-sales Troubleshoot complex technical issues related to integrations, deployments, and workflows Collaborate with internal teams and OEM partners to ensure smooth implementations and issue resolution Drive product adoption and value realization post deployment Pre-Sales Support Partner with sales team to provide technicalexpertiseduring the sales cycle Deliver product demonstrations and technical presentations Support Proof of Value (POV) engagements whererequired Map customer security architecture with Simbian ’sintegration capabilities Cross-Functional Collaboration Work closely with Product, Engineering, and Customer Success teams Relay customer feedback, integration challenges, and feature requests Stay updated on cybersecurity trends, OEM ecosystem, and product enhancements Requirements Qualifications: Experience: 5–8 years in Sales Engineering, Solutions Engineering, Implementation, or similar roles within cybersecurity Mandatory: Strong hands-on experience in implementations and integrations (not just demos/pre-sales) Proven experience working with cybersecurity OEM products and ecosystems Strong understanding of SOC workflows and security technologies (SIEM, EDR, XDR, SOAR, IAM, etc.) Hands-on experience with APIs, REST integrations, webhooks, and automation workflows Strong troubleshooting and problem-solving skills in complex enterprise environments Originally posted on Himalayas",
@@ -2640,6 +2515,173 @@
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
       "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "CyberArk Tutorial 2026: Complete Guide to PAM ... - MindMajix",
+      "url": "https://mindmajix.com/cyberark-tutorial",
+      "snippet": "Nov 16, 2026 · According to 6figr, CyberArk and IAM engineers in India can get paid around 10-23 LPA, and experienced individuals can command an even higher package. In this CyberArk tutorial, we will learn from core concepts to hands-on configuration.",
+      "target_employer": "CyberArk",
+      "search_query": "\"CyberArk\" (security OR cybersecurity OR \"information security\" OR infosec OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR \"security operations\" OR \"detection engineer\" OR \"cloud security\" OR IAM OR \"incident response\" OR \"threat detection\" OR DevSecOps OR \"product security\" OR \"application security\") (Hyderabad OR India OR remote) (jobs OR careers)",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Employer search",
+      "search_providers": [
+        "Bing RSS",
+        "Google Search"
+      ],
+      "company": "Employer not verified",
+      "location": "Hyderabad",
+      "description": "Nov 16, 2026 · According to 6figr, CyberArk and IAM engineers in India can get paid around 10-23 LPA, and experienced individuals can command an even higher package. In this CyberArk tutorial, we will learn from core concepts to hands-on configuration.",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "cloud infrastructure",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Python"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "Not specified",
+      "date_posted": "Not specified",
+      "valid_through": "Not specified",
+      "apply_url": "https://mindmajix.com/cyberark-tutorial",
+      "source_url": "https://mindmajix.com/cyberark-tutorial",
+      "source_name": "Employer search",
+      "source_domain": "mindmajix.com",
+      "page_status": "HTTP 200; vacancy not independently verified",
+      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 53,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Preferred Hyderabad location",
+        "Search was run for a configured target; employer identity still needs confirmation"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked target · employer unverified",
+      "tracked_company": true,
+      "tracked_company_name": "CyberArk",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer search",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Hyderabad | DAZN Careers",
+      "url": "https://careers.dazn.com/india",
+      "snippet": "DAZN lists multiple Hyderabad roles across Technology (Android Engineer, Testing Engineer, Data Architect, Application Support), Media (Advertising Delivery & Operations), and Operations (Cloud Security Engineer, Planning Coordinator, ITSM Administrator).",
+      "target_employer": "DAZN",
+      "search_query": "\"DAZN\" (security OR cybersecurity OR \"information security\" OR infosec OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR \"security operations\" OR \"detection engineer\" OR \"cloud security\" OR IAM OR \"incident response\" OR \"threat detection\" OR DevSecOps OR \"product security\" OR \"application security\") (Hyderabad OR India OR remote) (jobs OR careers)",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Employer search",
+      "search_providers": [
+        "Bing RSS",
+        "Google Search"
+      ],
+      "company": "DAZN",
+      "location": "Hyderabad",
+      "description": "At DAZN, we bring ambition to life. We are innovators, game-changers and pioneers. So, if you want to push boundaries and make an impact, DAZN is the place to be. As part of our team, you'll have the opportunity to make your mark and the power to make change…",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "cloud security"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "Not specified",
+      "date_posted": "Not specified",
+      "valid_through": "Not specified",
+      "apply_url": "https://careers.dazn.com/india",
+      "source_url": "https://careers.dazn.com/india",
+      "source_name": "Employer search",
+      "source_domain": "careers.dazn.com",
+      "page_status": "HTTP 200; vacancy not independently verified",
+      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 37,
+      "relevance_tier": "Tier 3 · Stretch opportunity",
+      "fit_reasons": [
+        "Preferred Hyderabad location",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "DAZN",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer search",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Careers in Technology | Group Infrastructure | HSBC",
+      "url": "https://www.hsbc.com/careers/technology",
+      "snippet": "Oct 9, 2026 · Tomorrow’s bank is digital, and we’re looking for innovative and creative software engineers, data analysts, solutions architects and cyber security specialists to help us deliver the next generation of digital banking.",
+      "target_employer": "HSBC",
+      "search_query": "\"HSBC\" (security OR cybersecurity OR \"information security\" OR infosec OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR \"security operations\" OR \"detection engineer\" OR \"cloud security\" OR IAM OR \"incident response\" OR \"threat detection\" OR DevSecOps OR \"product security\" OR \"application security\") (Hyderabad OR India OR remote) (jobs OR careers)",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Employer search",
+      "search_providers": [
+        "Bing RSS",
+        "Google Search"
+      ],
+      "company": "HSBC",
+      "location": "Hyderabad",
+      "description": "Oct 9, 2026 · Tomorrow’s bank is digital, and we’re looking for innovative and creative software engineers, data analysts, solutions architects and cyber security specialists to help us deliver the next generation of digital banking.",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "incident response"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "Not specified",
+      "date_posted": "Not specified",
+      "valid_through": "Not specified",
+      "apply_url": "https://www.hsbc.com/careers/technology",
+      "source_url": "https://www.hsbc.com/careers/technology",
+      "source_name": "Employer search",
+      "source_domain": "www.hsbc.com",
+      "page_status": "HTTP 200; vacancy not independently verified",
+      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 37,
+      "relevance_tier": "Tier 3 · Stretch opportunity",
+      "fit_reasons": [
+        "Detection, investigation and response engineering alignment",
+        "Preferred Hyderabad location",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "HSBC",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer search",
       "location_eligible": true,
       "active_status_check": "not_confirmed_active",
       "dashboard_eligible": true,
@@ -2931,6 +2973,68 @@
       "exclusion_reason": ""
     },
     {
+      "title": "TC-CS-CDR-SIEM SOAR Platform Engineer-Senior (Big4jobs)",
+      "url": "https://www.jobaaj.com/job/ey-big4job-tc-cs-cdr-siem-soar-platform-engineer-senior-hyderabad-tg-india-5-to-10-years-1861135",
+      "snippet": "SIEM SOAR/Platform Engineer The ideal candidate will have extensive experience with Palo Alto Cortex XSOAR (formerly Demisto) and a strong background in security automation and orchestration.",
+      "target_employer": "Hyderabad discovery",
+      "search_query": "Hyderabad security engineer cloud security SIEM SOAR jobs",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Broad search",
+      "search_providers": [
+        "Bing RSS",
+        "Google Search"
+      ],
+      "company": "Employer not verified",
+      "location": "Hyderabad",
+      "description": "You can apply now for TC-CS-CDR-SIEM SOAR Platform Engineer-Senior Job at Hyderabad, TG, India and explore the world of opportunities with Jobaaj. Only thing required is having expreience in IT / Software Development & Related and easily target good salary in…",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "SOAR",
+        "SIEM",
+        "incident response",
+        "cloud security",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Python"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "Not specified",
+      "date_posted": "Not specified",
+      "valid_through": "Not specified",
+      "apply_url": "https://www.jobaaj.com/job/ey-big4job-tc-cs-cdr-siem-soar-platform-engineer-senior-hyderabad-tg-india-5-to-10-years-1861135",
+      "source_url": "https://www.jobaaj.com/job/ey-big4job-tc-cs-cdr-siem-soar-platform-engineer-senior-hyderabad-tg-india-5-to-10-years-1861135",
+      "source_name": "Broad search",
+      "source_domain": "www.jobaaj.com",
+      "page_status": "HTTP 200; vacancy not independently verified",
+      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 84,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Direct SIEM/SOAR platform alignment",
+        "Detection, investigation and response engineering alignment",
+        "Preferred Hyderabad location"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "External discovery",
+      "tracked_company": false,
+      "tracked_company_name": "",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Broad search",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
       "title": "Cloud Infrastructure Security Engineer",
       "url": "https://himalayas.app/companies/bjak/jobs/cloud-infrastructure-security-engineer-5216619808",
       "snippet": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role Protect BJAK's cloud environments, networks, compute platforms, and core infrastructure across AWS and GCP. Strengthen configuration, access controls, monitoring, resilience, and technology risk management. What You Will Build Design and maintain security controls across AWS and GCP infrastructure, networks, compute, storage, and platform services. Review cloud configurations and infrastructure changes for misconfigurations, excessive permissions, exposure, and resilience risks. Manage IAM, privileged access, network segmentation, encryption, key management, secrets, and secure connectivity. Improve cloud security monitoring, logging, alerting, threat detection, and incident response. Own cloud and infrastructure controls for SC TRM and BNM RMiT, including evidence, testing, remediation, and audit support. Automate security checks and infrastructure guardrails using infrastructure-as-code and scripting tools. Improve vulnerability management, backup, recovery, business continuity, and secure operations with engineering teams. What We Look For Degree in Computer Science, IT, Cybersecurity, or related field, or equivalent experience. 3+ years in cloud, infrastructure, systems, or security engineering. Experience implementing and owning SC TRM and BNM RMiT controls for cloud and technology infrastructure. Hands-on experience securing AWS and GCP environments and cloud-native architectures. Strong knowledge of IAM, networking, firewalls, encryption, key management, hardening, and cloud security posture management. Experience with infrastructure as code, automation, vulnerability scanning, logging, and incident response. Strong troubleshooting and communication skills across platform, application, and compliance teams. Language English is our main working language across global teams. Strong English communication is required. Originally posted on Himalayas",
@@ -3111,529 +3215,17 @@
       "active_status_check": "not_confirmed_active",
       "dashboard_eligible": true,
       "exclusion_reason": ""
-    },
-    {
-      "title": "Detection and Response Lead",
-      "url": "https://himalayas.app/companies/one-identity/jobs/detection-and-response-lead",
-      "snippet": "Overview Detection and Response Lead One Identity · Information Security, Cyber Defense Senior individual contributor, practice lead · India · Reports to the Director of Information Security Why this role exists One Identity builds the software that decides who gets into everything else our customers run, and the ground this practice defends is our own: the corporate environment and the hosted services we operate in the cloud. Coverage spans external attacks and insider threats across everything we run, and the detection work is shaped around that full range. Twenty-four seven monitoring is handled by a managed provider, which means this is not a shift-rotation job. The provider covers first-line triage and escalates when needed. This role owns everything above the provider: what gets detected in the first place, whether the coverage matches how we're actually attacked, how good the escalations are, and what happens once something real lands on the desk. Directing that relationship well is a large part of the work. We're separating from Quest Software and building an independent security function. The team is lean and globally distributed, and this role leads the detection and response practice inside it. Scope comes from what you build and from the standard you set for what a real incident response looks like here. What you'll do Own what gets detected Set the strategy for detection use cases and own the catalog built from it: identity and authentication abuse, privileged access misuse, cloud control plane activity across Azure and AWS, endpoint and email vectors, and the paths specific to how our own products are deployed internally. Treat detections as code. Version them, review them, test them against real telemetry, and track coverage against a threat model rather than a vendor's rule count. Detection changes arrive as pull requests with the reasoning attached. Own the signal quality problem end to end. Tune what's noisy, retire what's dead, and know which gaps are deliberate. Set the telemetry standard. Decide what we need to collect and retain to investigate an incident properly, and make the case for it when that costs something. Own the response Lead incident response from escalation through closure: scoping, containment, evidence handling, root cause, and the write-up that survives a customer or auditor reading it. Direct the managed provider. Set escalation criteria, hold the quality bar on what comes through, and close the loop when something should have been caught and wasn't. Run the exercises that make a response work under pressure. Tabletops with engineering and leadership, and the runbooks that make an on-call decision obvious at two in the morning. Own the notification path. Know which obligations attach to which kinds of incident, contractual and regulatory, and make sure the clock is understood before it's running. Work with product security when an incident touches what we ship. Internal detection and customer-facing disclosure are different disciplines that occasionally share a root cause. Make it scale Decide where agentic workflows belong in detection and response. Enrichment, correlation, and first-pass investigation are tractable now; containment actions are a harder call. You set where automation acts, where it recommends, and how we verify what it did. Automate the response path itself, not just the alerting. The measure is how much of an investigation is already done by the time a person opens it. Bring threat intelligence into the practice with an output attached: adversary tradecraft translated into detection use cases, hunts, or control changes. Advance the program's metrics: coverage against the threat model, escalation quality from the provider, time to detect and time to close, reported in terms leadership steers by. Hunt on a schedule. Structured hypotheses against our own telemetry, and every finding either becomes a detection or gets written down as a deliberate gap. What we're looking for Required Eight or more years in security operations, detection engineering, or incident response, with time spent leading incidents rather than only working them. Equivalent depth counts. Detection engineering in a modern SIEM, with the query fluency to build and validate rules yourself. We run Microsoft Sentinel and Defender XDR. Identity attack fluency. Entra ID and Active Directory attack paths, token and session abuse, OAuth consent, and federation. Hands-on work with AI-assisted detection",
-      "target_employer": "One Identity",
-      "search_query": "Himalayas",
-      "api_company": "One Identity",
-      "api_location": "Remote India",
-      "api_salary": "Not disclosed",
-      "discovery_source": "Himalayas",
-      "api_bullets": [
-        "Set the strategy for detection use cases and own the catalog built from it: identity and authentication abuse, privileged access misuse, cloud control plane activity across Azure and AWS, endpoint and email vectors, and the paths specific to how our own products are deployed internally.",
-        "Treat detections as code. Version them, review them, test them against real telemetry, and track coverage against a threat model rather than a vendor's rule count. Detection changes arrive as pull requests with the reasoning attached.",
-        "Own the signal quality problem end to end. Tune what's noisy, retire what's dead, and know which gaps are deliberate.",
-        "Set the telemetry standard. Decide what we need to collect and retain to investigate an incident properly, and make the case for it when that costs something.",
-        "Lead incident response from escalation through closure: scoping, containment, evidence handling, root cause, and the write-up that survives a customer or auditor reading it.",
-        "Direct the managed provider. Set escalation criteria, hold the quality bar on what comes through, and close the loop when something should have been caught and wasn't.",
-        "Run the exercises that make a response work under pressure. Tabletops with engineering and leadership, and the runbooks that make an on-call decision obvious at two in the morning.",
-        "Own the notification path. Know which obligations attach to which kinds of incident, contractual and regulatory, and make sure the clock is understood before it's running.",
-        "Work with product security when an incident touches what we ship. Internal detection and customer-facing disclosure are different disciplines that occasionally share a root cause.",
-        "Decide where agentic workflows belong in detection and response. Enrichment, correlation, and first-pass investigation are tractable now; containment actions are a harder call. You set where automation acts, where it recommends, and how we verify what it did.",
-        "Automate the response path itself, not just the alerting. The measure is how much of an investigation is already done by the time a person opens it.",
-        "Bring threat intelligence into the practice with an output attached: adversary tradecraft translated into detection use cases, hunts, or control changes.",
-        "Advance the program's metrics: coverage against the threat model, escalation quality from the provider, time to detect and time to close, reported in terms leadership steers by.",
-        "Hunt on a schedule. Structured hypotheses against our own telemetry, and every finding either becomes a detection or gets written down as a deliberate gap.",
-        "Detection engineering in a modern SIEM, with the query fluency to build and validate rules yourself. We run Microsoft Sentinel and Defender XDR.",
-        "Identity attack fluency. Entra ID and Active Directory attack paths, token and session abuse, OAuth consent, and federation.",
-        "Hands-on work with AI-assisted detection, triage, or investigation within the last six months, and a considered view on where automation should and shouldn't be trusted to act."
-      ],
-      "apply_url": "https://himalayas.app/companies/one-identity/jobs/detection-and-response-lead",
-      "source_url": "https://himalayas.app/companies/one-identity/jobs/detection-and-response-lead",
-      "source_name": "Himalayas",
-      "api_employment_type": "Full Time",
-      "api_date_posted": 1795110250,
-      "api_valid_through": 1796586436,
-      "company": "One Identity",
-      "location": "Remote India",
-      "description": "Overview Detection and Response Lead One Identity · Information Security, Cyber Defense Senior individual contributor, practice lead · India · Reports to the Director of Information Security Why this role exists One Identity builds the software that decides…",
-      "responsibilities": [
-        "Set the strategy for detection use cases and own the catalog built from it: identity and authentication abuse, privileged access misuse…",
-        "Treat detections as code. Version them, review them, test them against real telemetry, and track coverage against a threat model rather…",
-        "Own the signal quality problem end to end. Tune what's noisy, retire what's dead, and know which gaps are deliberate."
-      ],
-      "requirements": [],
-      "skills": [
-        "SIEM",
-        "Microsoft Sentinel",
-        "detection engineering",
-        "incident response",
-        "AWS",
-        "Azure",
-        "XDR"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "Full Time",
-      "experience": "Not specified",
-      "date_posted": "2026-11-19",
-      "valid_through": "2026-12-06",
-      "source_domain": "himalayas.app",
-      "page_status": "Listed in Himalayas API",
-      "apply_link_type": "job_board",
-      "apply_link_label": "Apply / view on Himalayas",
-      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
-      "experience_fit": "Not specified",
-      "freshness_points": 5,
-      "score": 82,
-      "relevance_tier": "Tier 1 · Strong match",
-      "fit_reasons": [
-        "Recently posted; freshness boost applied",
-        "Direct SIEM/SOAR platform alignment",
-        "Detection, investigation and response engineering alignment",
-        "Remote India eligibility indicated"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "External discovery",
-      "tracked_company": false,
-      "tracked_company_name": "",
-      "watchlist_company": false,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas",
-      "location_eligible": true,
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
-      "title": "Sr IT Cyber Defense Analyst",
-      "url": "https://himalayas.app/companies/altera-digital-health/jobs/sr-it-cyber-defense-analyst",
-      "snippet": "Senior IT Cyber Defense Analyst (Shift Lead) AI-Enabled Security Operations | 24/7 SOC Location: Remote – Pune/Baroda, India Department: IT Cybersecurity – Security Operations Center (SOC) Reports To: SOC Manager Work Schedule: 24/7 rotational shifts About the Role We are seeking an experienced Senior IT Cyber Defense Analyst (Shift Lead) to lead day-to-day SOC operations, oversee security investigations, coordinate incident response, and mentor SOC analysts. The ideal candidate will bring strong SIEM/EDR expertise, advanced threat investigation skills, and hands-on experience using AI/LLM tools and automation to improve SOC efficiency and detection capabilities. Key Responsibilities Lead SOC shift operations, prioritize alerts, manage escalations, and ensure timely handovers and SLA adherence. Investigate complex incidents involving phishing, malware, ransomware, compromised accounts, endpoint threats, and suspicious network activity. Conduct threat hunting, correlate security telemetry, and map attacker behavior to the MITRE ATT&CK framework. Develop, optimize, and troubleshoot SIEM queries, analytics rules, and detection use cases using Microsoft Sentinel and KQL. Use approved AI/LLM tools for alert triage, investigation assistance, threat intelligence enrichment, KQL development, incident reporting, and workflow automation; independently validate AI-generated outputs. Automate repetitive SOC tasks using Python, PowerShell, APIs, or SOAR capabilities. Mentor analysts, improve investigation quality, reduce false positives, and maintain accurate incident documentation and audit-ready evidence. Coordinate with Incident Response, IT, Endpoint, Network, and Cloud teams to support containment, remediation, and recovery. Required Skills and Qualifications Bachelor’s degree in Cybersecurity, Information Technology, Computer Science, or equivalent practical experience. 5+ years of experience in SOC, cyber defense, or incident response, including shift leadership, incident coordination, or analyst mentoring. Strong hands-on experience with SIEM, EDR/XDR, incident investigation, and threat detection. Proficiency in Microsoft Sentinel and KQL; experience with Microsoft Defender, CrowdStrike, or similar security platforms. Strong understanding of networking, Windows/Linux, identity security, email threats, and MITRE ATT&CK. Mandatory practical AI/LLM proficiency, including prompt engineering, AI-assisted investigations, validation of AI-generated queries/scripts, and awareness of hallucinations, prompt injection, and data privacy risks. Scripting or automation experience using Python, PowerShell, APIs, or SOAR tools. Strong analytical, communication, decision-making, and team leadership skills; willingness to work in a 24/7 rotational shift environment. Preferred Qualifications Certifications such as Microsoft SC-200, CompTIA CySA+, GCIH, or relevant SIEM/EDR vendor certifications. Experience in proactive threat hunting, detection engineering, cloud security, and SOC process improvement. What Success Looks Like Effective shift leadership and timely, high-quality incident handling. Improved detection coverage, investigation efficiency, and reduced false positives. Practical adoption of AI and automation to reduce repetitive work while maintaining security, accuracy, and human oversight. Strong analyst development, documentation, and operational consistency. Originally posted on Himalayas",
-      "target_employer": "Altera Digital Health",
-      "search_query": "Himalayas",
-      "api_company": "Altera Digital Health",
-      "api_location": "Remote India",
-      "api_salary": "Not disclosed",
-      "discovery_source": "Himalayas",
-      "api_bullets": [
-        "Lead SOC shift operations, prioritize alerts, manage escalations, and ensure timely handovers and SLA adherence.",
-        "Investigate complex incidents involving phishing, malware, ransomware, compromised accounts, endpoint threats, and suspicious network activity.",
-        "Conduct threat hunting, correlate security telemetry, and map attacker behavior to the MITRE ATT&CK framework.",
-        "Develop, optimize, and troubleshoot SIEM queries, analytics rules, and detection use cases using Microsoft Sentinel and KQL.",
-        "Use approved AI/LLM tools for alert triage, investigation assistance, threat intelligence enrichment, KQL development, incident reporting, and workflow automation; independently validate AI-generated outputs.",
-        "Automate repetitive SOC tasks using Python, PowerShell, APIs, or SOAR capabilities.",
-        "Mentor analysts, improve investigation quality, reduce false positives, and maintain accurate incident documentation and audit-ready evidence.",
-        "Coordinate with Incident Response, IT, Endpoint, Network, and Cloud teams to support containment, remediation, and recovery.",
-        "Bachelor’s degree in Cybersecurity, Information Technology, Computer Science, or equivalent practical experience.",
-        "5+ years of experience in SOC, cyber defense, or incident response, including shift leadership, incident coordination, or analyst mentoring.",
-        "Strong hands-on experience with SIEM, EDR/XDR, incident investigation, and threat detection.",
-        "Proficiency in Microsoft Sentinel and KQL; experience with Microsoft Defender, CrowdStrike, or similar security platforms.",
-        "Strong understanding of networking, Windows/Linux, identity security, email threats, and MITRE ATT&CK.",
-        "Mandatory practical AI/LLM proficiency, including prompt engineering, AI-assisted investigations, validation of AI-generated queries/scripts, and awareness of hallucinations, prompt injection, and data privacy risks.",
-        "Scripting or automation experience using Python, PowerShell, APIs, or SOAR tools.",
-        "Strong analytical, communication, decision-making, and team leadership skills; willingness to work in a 24/7 rotational shift environment.",
-        "Certifications such as Microsoft SC-200, CompTIA CySA+, GCIH, or relevant SIEM/EDR vendor certifications.",
-        "Experience in proactive threat hunting, detection engineering, cloud security, and SOC process improvement.",
-        "Effective shift leadership and timely, high-quality incident handling.",
-        "Improved detection coverage, investigation efficiency, and reduced false positives.",
-        "Practical adoption of AI and automation to reduce repetitive work while maintaining security, accuracy, and human oversight.",
-        "Strong analyst development, documentation, and operational consistency."
-      ],
-      "apply_url": "https://himalayas.app/companies/altera-digital-health/jobs/sr-it-cyber-defense-analyst",
-      "source_url": "https://himalayas.app/companies/altera-digital-health/jobs/sr-it-cyber-defense-analyst",
-      "source_name": "Himalayas",
-      "api_employment_type": "Full Time",
-      "api_date_posted": 1795107718,
-      "api_valid_through": 1798505680,
-      "company": "Altera Digital Health",
-      "location": "Remote India",
-      "description": "Senior IT Cyber Defense Analyst (Shift Lead) AI-Enabled Security Operations | 24/7 SOC Location: Remote – Pune/Baroda, India Department: IT Cybersecurity – Security Operations Center (SOC) Reports To: SOC Manager Work Schedule: 24/7 rotational shifts About…",
-      "responsibilities": [
-        "Lead SOC shift operations, prioritize alerts, manage escalations, and ensure timely handovers and SLA adherence.",
-        "Investigate complex incidents involving phishing, malware, ransomware, compromised accounts, endpoint threats, and suspicious network…",
-        "Conduct threat hunting, correlate security telemetry, and map attacker behavior to the MITRE ATT&CK framework."
-      ],
-      "requirements": [
-        "Bachelor’s degree in Cybersecurity, Information Technology, Computer Science, or equivalent practical experience.",
-        "5+ years of experience in SOC, cyber defense, or incident response, including shift leadership, incident coordination, or analyst mentoring.",
-        "Strong hands-on experience with SIEM, EDR/XDR, incident investigation, and threat detection."
-      ],
-      "skills": [
-        "SOAR",
-        "SIEM",
-        "Microsoft Sentinel",
-        "CrowdStrike",
-        "NG SIEM",
-        "detection engineering",
-        "incident response",
-        "cloud security",
-        "threat hunting",
-        "KQL",
-        "Python",
-        "EDR",
-        "XDR"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "Full Time",
-      "experience": "5+ years (from requirements)",
-      "date_posted": "2026-11-19",
-      "valid_through": "2026-12-29",
-      "source_domain": "himalayas.app",
-      "page_status": "Listed in Himalayas API",
-      "apply_link_type": "job_board",
-      "apply_link_label": "Apply / view on Himalayas",
-      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
-      "experience_fit": "Within 7-year profile",
-      "freshness_points": 5,
-      "score": 81,
-      "relevance_tier": "Tier 1 · Strong match",
-      "fit_reasons": [
-        "Recently posted; freshness boost applied",
-        "Direct SIEM/SOAR platform alignment",
-        "Detection, investigation and response engineering alignment",
-        "Remote India eligibility indicated",
-        "Minimum experience requirement is within a 7-year profile"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "External discovery",
-      "tracked_company": false,
-      "tracked_company_name": "",
-      "watchlist_company": false,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas",
-      "location_eligible": true,
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
-      "title": "Sr Security Engineer - 11917",
-      "url": "https://himalayas.app/companies/coupa-software-inc/jobs/sr-security-engineer-11917",
-      "snippet": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you with the ability to predict, prescribe, and automate smarter, more profitable business decisions to improve operating margins. Why join Coupa? Pioneering Technology: At Coupa, we're at the forefront of innovation, leveraging the latest technology to empower our customers with greater efficiency and visibility in their spend. Collaborative Culture: We value collaboration and teamwork, and our culture is driven by transparency, openness, and a shared commitment to excellence. Global Impact: Join a company where your work has a global, measurable impact on our clients, the business, and each other. Learn more on Life at Coupa blog and hear from our employees about their experiences working at Coupa. The Impact of a Lead Security Engineer at Coupa: Coupa's Security Engineering team protects our enterprise, product, platform, and customer data at scale. As Lead Security Engineer, you will be a hands-on technical leader on the Security Engineering team — architecting and building cloud security controls, setting engineering standards, and partnering closely with Engineering, IT, and Compliance to ship durable, automated security tooling rather than one-off fixes. You thrive on ambiguity, sweat the implementation details, and take pride in solutions that scale across hundreds of accounts and services. What You’ll Do Architect and build multi cloud security controls across Coupa's cloud environment. VPC segmentation, security groups/NACLs, IAM policy design using least-privilege and permission boundaries, and Organizations/SCPs for guardrails at scale. Build policy-as-code and IaC security guardrails and wire them into CI/CD as pre-merge and pre-deploy gates rather than after the fact reviews. Harden containerized workloads - image scanning, admission control, pod security standards, and runtime detection. Write auto-remediation for cloud misconfiguration and drift so common findings close without manual ticket routing. Own Vulnerability management program, act as the technical escalation point for security incidents and vulnerability findings - leading forensics, containment, and root-cause analysis using cloud-native and EDR tooling, and driving remediation to closure. Partner with Risk & Compliance to translate audit framework requirements (SOC 2, ISO 27001, PCI-DSS, FedRAMP) into concrete technical controls, and automate evidence collection by integrating cloud telemetry with GRC tooling. Mentor other security engineers through design review, threat modeling, and code/architecture review; raise the technical bar for the whole team. Own reference architectures, threat models, and runbooks for the security tooling you build; participate in and help improve the on-call rotation. What You Will Bring to Coupa 10+ years of security engineering experience, including significant hands-on work securing production cloud environments at scale, plus experience leading projects or mentoring other engineers. Deep, hands-on AWS security expertise - IAM, VPC/networking, KMS, GuardDuty, Security Hub, Config, and Organizations/SCPs; working knowledge of GCP or Azure security is a plus. Production experience with Terraform (or equivalent IaC) and policy-as-code frameworks, plus container/Kubernetes security tooling. Strong software engineering fundamentals - Python and/or Go, Git-based workflows, and building/maintaining CI/CD security integrations (SAST, DAST, SCA). Experience with SIEM/SOAR platforms and vulnerability management tooling (e.g., Wiz, Qualys, Tenable) - building detections and workflows, not just consuming dashboards. Working knowledge of compliance frameworks (SOC 2, ISO 27001, PCI-DSS, FedRAMP, NIST 800-53) sufficient to translate control requirements into engineering work. Excellent written and verbal communication skills - able to write clear technical design docs and explain risk trade-offs to auditors and engineering leadership alike. Bachelor's degree in Computer Science, Information Systems, or a related field, or equivalent practical experience. Relevant certifications a plus: CISSP, CCSP, CISA, or AWS/GCP security certifications. Some international travel may be required. The successful candidate’s starting salary will be ",
-      "target_employer": "Coupa Software, Inc.",
-      "search_query": "Himalayas",
-      "api_company": "Coupa Software, Inc.",
-      "api_location": "Remote India",
-      "api_salary": "Not disclosed",
-      "discovery_source": "Himalayas",
-      "api_bullets": [
-        "Pioneering Technology: At Coupa, we're at the forefront of innovation, leveraging the latest technology to empower our customers with greater efficiency and visibility in their spend.",
-        "Collaborative Culture: We value collaboration and teamwork, and our culture is driven by transparency, openness, and a shared commitment to excellence.",
-        "Global Impact: Join a company where your work has a global, measurable impact on our clients, the business, and each other.",
-        "Architect and build multi cloud security controls across Coupa's cloud environment. VPC segmentation, security groups/NACLs, IAM policy design using least-privilege and permission boundaries, and Organizations/SCPs for guardrails at scale.",
-        "Build policy-as-code and IaC security guardrails and wire them into CI/CD as pre-merge and pre-deploy gates rather than after the fact reviews.",
-        "Harden containerized workloads - image scanning, admission control, pod security standards, and runtime detection.",
-        "Write auto-remediation for cloud misconfiguration and drift so common findings close without manual ticket routing.",
-        "Own Vulnerability management program, act as the technical escalation point for security incidents and vulnerability findings - leading forensics, containment, and root-cause analysis using cloud-native and EDR tooling, and driving remediation to closure.",
-        "Partner with Risk & Compliance to translate audit framework requirements (SOC 2, ISO 27001, PCI-DSS, FedRAMP) into concrete technical controls, and automate evidence collection by integrating cloud telemetry with GRC tooling.",
-        "Mentor other security engineers through design review, threat modeling, and code/architecture review; raise the technical bar for the whole team.",
-        "Own reference architectures, threat models, and runbooks for the security tooling you build; participate in and help improve the on-call rotation.",
-        "10+ years of security engineering experience, including significant hands-on work securing production cloud environments at scale, plus experience leading projects or mentoring other engineers.",
-        "Deep, hands-on AWS security expertise - IAM, VPC/networking, KMS, GuardDuty, Security Hub, Config, and Organizations/SCPs; working knowledge of GCP or Azure security is a plus.",
-        "Production experience with Terraform (or equivalent IaC) and policy-as-code frameworks, plus container/Kubernetes security tooling.",
-        "Strong software engineering fundamentals - Python and/or Go, Git-based workflows, and building/maintaining CI/CD security integrations (SAST, DAST, SCA).",
-        "Experience with SIEM/SOAR platforms and vulnerability management tooling (e.g., Wiz, Qualys, Tenable) - building detections and workflows, not just consuming dashboards.",
-        "Working knowledge of compliance frameworks (SOC 2, ISO 27001, PCI-DSS, FedRAMP, NIST 800-53) sufficient to translate control requirements into engineering work.",
-        "Excellent written and verbal communication skills - able to write clear technical design docs and explain risk trade-offs to auditors and engineering leadership alike.",
-        "Bachelor's degree in Computer Science, Information Systems, or a related field, or equivalent practical experience.",
-        "Relevant certifications a plus: CISSP, CCSP, CISA, or AWS/GCP security certifications.",
-        "Some international travel may be required.",
-        "Global Wellness Days: Enjoy two designated, company-wide paid wellness days off each year (typically the first Friday in March and the last Friday in September) so the entire global team can unplug, step away, and recharge together .",
-        "Birthday Time-Off: Celebrate your day! Coupa provides a paid day off on your birthday or another day of your choice within your birthday month .",
-        "Volunteer Time Off (VTO): Giving back is in our DNA. We offer 40 hours of paid VTO annually to support the community initiatives and volunteer programs you are passionate about .",
-        "Employee Assistance Program (EAP): Access free, confidential, 24/7/365 counseling and resources for emotional support, work-life solutions, financial advice, legal guidance, and support for new parents .",
-        "Business Travel Protection: Travel with peace of mind. Zurich Travel Assist provides medical, safety, pre-trip planning, and emergency support during any business travel .",
-        "Referral Bonus Program: Share the Coupa experience! Receive generous monetary referral bonuses when you successfully refer talented friends or acquaintances who are hired into open roles ."
-      ],
-      "apply_url": "https://himalayas.app/companies/coupa-software-inc/jobs/sr-security-engineer-11917",
-      "source_url": "https://himalayas.app/companies/coupa-software-inc/jobs/sr-security-engineer-11917",
-      "source_name": "Himalayas",
-      "api_employment_type": "Full Time",
-      "api_date_posted": 1795107252,
-      "api_valid_through": 1799062269,
-      "company": "Coupa Software, Inc.",
-      "location": "Remote India",
-      "description": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+…",
-      "responsibilities": [
-        "Pioneering Technology: At Coupa, we're at the forefront of innovation, leveraging the latest technology to empower our customers with…",
-        "Global Impact: Join a company where your work has a global, measurable impact on our clients, the business, and each other.",
-        "Architect and build multi cloud security controls across Coupa's cloud environment. VPC segmentation, security groups/NACLs, IAM policy…"
-      ],
-      "requirements": [
-        "Partner with Risk & Compliance to translate audit framework requirements (SOC 2, ISO 27001, PCI-DSS, FedRAMP) into concrete technical…",
-        "10+ years of security engineering experience, including significant hands-on work securing production cloud environments at scale, plus…",
-        "Production experience with Terraform (or equivalent IaC) and policy-as-code frameworks, plus container/Kubernetes security tooling."
-      ],
-      "skills": [
-        "SOAR",
-        "SIEM",
-        "vulnerability management",
-        "cloud security",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Python",
-        "EDR",
-        "Kubernetes"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "Full Time",
-      "experience": "Not specified",
-      "date_posted": "2026-11-19",
-      "valid_through": "2027-01-04",
-      "source_domain": "himalayas.app",
-      "page_status": "Listed in Himalayas API",
-      "apply_link_type": "job_board",
-      "apply_link_label": "Apply / view on Himalayas",
-      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
-      "experience_fit": "Not specified",
-      "freshness_points": 5,
-      "score": 80,
-      "relevance_tier": "Tier 1 · Strong match",
-      "fit_reasons": [
-        "Recently posted; freshness boost applied",
-        "Direct SIEM/SOAR platform alignment",
-        "Remote India eligibility indicated"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "External discovery",
-      "tracked_company": false,
-      "tracked_company_name": "",
-      "watchlist_company": false,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas",
-      "location_eligible": true,
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
-      "title": "Senior Security Engineer, Network & Zero Trust",
-      "url": "https://himalayas.app/companies/sezzle/jobs/senior-security-engineer-network-zero-trust-108104728",
-      "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this principal development role, with 6+ years of experience, the compensation range is $5,000 - $9,500 USD per month, based on experience level and gross amount. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience About the Role: We are seeking a hands-on Senior Security Engineer, Network & Zero Trust , to own the network pillar of Sezzle 's zero-trust program: every connection explicitly allowed, authenticated by service identity, and attributable after the fact — across our Kubernetes clusters, AWS accounts, and the paths between them. You will take ownership of our network-policy program — default-deny micro-segmentation across our Kubernetes clusters — and carry the rest of the pillar forward with it: identity-aware service-to-service transport, per-application private access, flow-level visibility, and network configuration managed as reviewed code. This is an engineering role: you will write the policies, the tooling, and the rollout automation yourself, and you will carry changes through other teams' services without breaking delivery. You will report to the Director of Information Security and work alongside the engineers who own the security platform and detection and response, and with the platform and IAM teams on service identity — your network controls are what their work relies on, and your telemetry is what their detections run on. At Sezzle , AI-assisted engineering is a standard part of how we work. In this role you will use and build agentic workflows — flow analysis, policy generation from observed traffic, drift review — that let the team segment a large estate. What You’ll Do: Own east-west segmentation across our Kubernetes clusters: design the segmentation model, derive network policies from observed traffic, and keep every workload reachable only through explicitly allowed, identity-bound paths — a default that holds as the estate grows, not a one-time project. Deliver identity-aware transport — design and roll out mutually authenticated, encrypted service-to-service connections (mTLS), so that authorization decisions rest on verified service identity. Keep a live map of the network: VPC peerings, tunnels, cross-account links, and every public entry point — built from cloud APIs and reconciled continuously, so every path into production is known and justified. Own segmentation of production and the cardholder-data environment: implement and enforce the CDE and high-trust-tier boundaries, review every peering and public exposure against them, and run segmentation testing with the security team. Partner with IT on private access: evaluate and help deliver per-application access (ZTNA) for engineers and operators reaching production systems. Own network telemetry: flow logs east-west and north-south, with enough identity on both ends that \"who talked to what, when\" is answerable in minutes — and feed it to our SIEM for the detection team. Own cluster admission control and hold the line on drift: workload admission policy (pod security, image provenance, network policy), security groups and firewall rules declared in git, applied only through the IaC pipeline, with admission control at the gate and drift detected and reverted automatically. Contain: build the levers that let us isolate a workload or segment quickly when detection flags lateral movement, and take part in incident response when",
-      "target_employer": "Sezzle",
-      "search_query": "Himalayas",
-      "api_company": "Sezzle",
-      "api_location": "Remote India",
-      "api_salary": "USD 5000–9500 / monthly",
-      "discovery_source": "Himalayas",
-      "api_bullets": [
-        "Own east-west segmentation across our Kubernetes clusters: design the segmentation model, derive network policies from observed traffic, and keep every workload reachable only through explicitly allowed, identity-bound paths — a default that holds as the estate grows, not a one-time project.",
-        "Deliver identity-aware transport — design and roll out mutually authenticated, encrypted service-to-service connections (mTLS), so that authorization decisions rest on verified service identity.",
-        "Keep a live map of the network: VPC peerings, tunnels, cross-account links, and every public entry point — built from cloud APIs and reconciled continuously, so every path into production is known and justified.",
-        "Own segmentation of production and the cardholder-data environment: implement and enforce the CDE and high-trust-tier boundaries, review every peering and public exposure against them, and run segmentation testing with the security team.",
-        "Partner with IT on private access: evaluate and help deliver per-application access (ZTNA) for engineers and operators reaching production systems.",
-        "Own network telemetry: flow logs east-west and north-south, with enough identity on both ends that \"who talked to what, when\" is answerable in minutes — and feed it to our SIEM for the detection team.",
-        "Own cluster admission control and hold the line on drift: workload admission policy (pod security, image provenance, network policy), security groups and firewall rules declared in git, applied only through the IaC pipeline, with admission control at the gate and drift detected and reverted automatically.",
-        "Contain: build the levers that let us isolate a workload or segment quickly when detection flags lateral movement, and take part in incident response when the network is in play.",
-        "Participate in threat modeling and design reviews for anything that changes how traffic flows, and in the on-call rotation for the controls you own.",
-        "6+ years of experience in security, network, platform, or infrastructure engineering, with hands-on ownership of network controls in cloud production environments.",
-        "Deep, practical Kubernetes networking knowledge: CNI, NetworkPolicy semantics, DNS, ingress/egress — and experience rolling segmentation out on live clusters without outages.",
-        "Strong AWS networking: VPCs, subnets, security groups, peering and Transit Gateway, PrivateLink, load balancers, flow logs.",
-        "Hands-on experience with mTLS and service-to-service authentication (service mesh, proxies, or CNI-level encryption).",
-        "Infrastructure as code as your default way of working — Terraform and Helm or equivalents, through merge requests and CI, across repositories you don't own.",
-        "Ability to write real code (Go, Python, or Bash) for tooling and automation, not only configuration.",
-        "Ability to investigate directly with packet captures, flow logs, and system-level data.",
-        "Working knowledge of PCI DSS network requirements — segmentation, scoping of the cardholder-data environment, segmentation testing.",
-        "Demonstrated AI-forward engineering: you actively use AI tooling (e.g., Claude Code, Codex, Cursor, or custom LLM integrations) in your work today and have opinions grounded in practice about where it helps and where it doesn't.",
-        "Cilium / eBPF in production, including Hubble or equivalent flow observability.",
-        "mTLS at fleet scale, including certificate lifecycle — service mesh (e.g., Istio, Linkerd, Cilium service mesh) and workload identity standards such as SPIFFE/SPIRE.",
-        "You have built AI-assisted workflows that others adopted — flow analysis, policy generation, drift review.",
-        "Experience evaluating or deploying ZTNA / identity-aware proxy products. ● Policy-as-code and admission control (OPA/Gatekeeper, Kyverno, conftest).",
-        "Experience with network detection — IDS/IPS, anomalous-flow and lateral-movement detection — and with containment during incidents.",
-        "Familiarity with SOC 2 and with FFIEC-style examination expectations for network security. ● Experience in fintech, payments, BNPL, or other regulated environments.",
-        "You'd rather close a path than document it - an allow-list that exists in production beats a diagram of how the network should look.",
-        "You change other teams' systems without breaking them - you roll out in observe mode first, measure, and earn the right to enforce.",
-        "You have relentlessly high standards - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.",
-        "You’re not bound by convention - your success—and much of the fun—lies in developing new ways to do things",
-        "You need action - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.",
-        "You earn trust - you listen attentively, speak candidly, and treat others respectfully.",
-        "You have backbone; disagree, then commit - you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.",
-        "You deliver results - you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.",
-        "Languages: Golang, Typescript, Python",
-        "Frontend: Typescript - React and React Native",
-        "Backend: Golang",
-        "Database: MySQL, Postgres, Elasticsearch",
-        "DevOps & Cloud: AWS, Kubernetes",
-        "Version Control: Git",
-        "CI/CD: Gitlab",
-        "Testing: Developer and AI-driven, focus on automated end-to-end, integration, and unit tests",
-        "Open Source: Sezzle is focused on using open source, and we build what we can before buying!"
-      ],
-      "apply_url": "https://himalayas.app/companies/sezzle/jobs/senior-security-engineer-network-zero-trust-108104728",
-      "source_url": "https://himalayas.app/companies/sezzle/jobs/senior-security-engineer-network-zero-trust-108104728",
-      "source_name": "Himalayas",
-      "api_employment_type": "Full Time",
-      "api_date_posted": 1795109084,
-      "api_valid_through": 1797296145,
-      "company": "Sezzle",
-      "location": "Remote India",
-      "description": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless…",
-      "responsibilities": [
-        "Own east-west segmentation across our Kubernetes clusters: design the segmentation model, derive network policies from observed traffic…",
-        "Deliver identity-aware transport — design and roll out mutually authenticated, encrypted service-to-service connections (mTLS), so that…",
-        "Keep a live map of the network: VPC peerings, tunnels, cross-account links, and every public entry point — built from cloud APIs and…"
-      ],
-      "requirements": [
-        "6+ years of experience in security, network, platform, or infrastructure engineering, with hands-on ownership of network controls in cloud…",
-        "Deep, practical Kubernetes networking knowledge: CNI, NetworkPolicy semantics, DNS, ingress/egress — and experience rolling segmentation…",
-        "Hands-on experience with mTLS and service-to-service authentication (service mesh, proxies, or CNI-level encryption)."
-      ],
-      "skills": [
-        "SIEM",
-        "incident response",
-        "AWS",
-        "Kubernetes"
-      ],
-      "salary": "USD 5000–9500 / monthly",
-      "employment_type": "Full Time",
-      "experience": "6+ years (from requirements)",
-      "date_posted": "2026-11-19",
-      "valid_through": "2026-12-15",
-      "source_domain": "himalayas.app",
-      "page_status": "Listed in Himalayas API",
-      "apply_link_type": "job_board",
-      "apply_link_label": "Apply / view on Himalayas",
-      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
-      "experience_fit": "Within 7-year profile",
-      "freshness_points": 5,
-      "score": 79,
-      "relevance_tier": "Tier 1 · Strong match",
-      "fit_reasons": [
-        "Recently posted; freshness boost applied",
-        "Direct SIEM/SOAR platform alignment",
-        "Detection, investigation and response engineering alignment",
-        "Remote India eligibility indicated",
-        "Minimum experience requirement is within a 7-year profile"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "External discovery",
-      "tracked_company": false,
-      "tracked_company_name": "",
-      "watchlist_company": false,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas",
-      "location_eligible": true,
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
-      "title": "Senior Security Solutions Engineer",
-      "url": "https://himalayas.app/companies/swimlane-llc/jobs/senior-security-solutions-engineer",
-      "snippet": "Who we are and What we can offe r Swimlane is a rapidly growing, innovative startup that provides cloud-scale, low-code security automation for organizations of all industries and sizes. Our technology is relied upon by major security-forward companies around the globe and we are consistently rated as the #1 trusted low-code security automation platform. Our mission is to prevent breaches and enable continuous compliance via a low-code security automation platform that serves as the system of record for the entire security organization.Get an understanding of Swimlane here: What’s the best thing about working at Swimlane? If you ask the team, they'll tell you it's the people. Swimlaners are innovative, collaborative and driven by the purpose of revolutionizing the way security teams automate and respond to alerts. Headquartered in beautiful Louisville, Colorado, directly between Denver and Boulder, Swimlane's staff spans 16 countries! Senior Security Solutions Engineer Reports to: Content Engineering Manager The role We are hiring a senior builder to design, ship, and sustain security solutions and reusable components on Swimlane Turbine, published to the Swimlane Marketplace. This is not a platform-engineering role and not a pre-sales role. You will turn real SOC and managed-service workflows into productized automation: playbooks, components, case experiences, and dashboards that any enterprise or MSSP can install, configure, and run.  The people who do this well have already lived the problem — building security workflows inside a large-enterprise SOC or an MSP/MSSP, then encoding that judgment into automation others can trust. What you will own Solutions — end-to-end Turbine packages for high-value use cases (SIEM/EDR alert triage, phishing, vulnerability operations, identity response, threat intel, case management). Components — reusable ingestion and enrichment building blocks with clean interfaces, so playbooks compose instead of being rewritten per vendor. .  Marketplace quality — versioned, documented, tested content that deploys cleanly across tenants. What you will do Translate SOC and MSP operating models into Turbine playbooks, components, apps, and dashboards that are customer-agnostic and configurable. Normalize vendor-specific data into common schemas (OCSF / TEDS and Turbine interfaces) using native actions, JavaScript, and Python. . Design workflows that mix deterministic automation with AI-assisted steps — enrichment, summarization, classification — with explicit human-in-the-loop controls. . Integrate across the security stack via connectors and APIs: SIEM, EDR/XDR, identity, threat intel, ticketing, and cloud security tools. Package, version, and publish Solutions and Components to the Marketplace; own docs, test cases, and release notes. Partner with Product, UX, Platform, QA, Sales Engineering, and Professional Services to turn field demand into content that scales. Raise the bar on content quality: reuse, testability, failure handling, and operability at enterprise and multi-tenant scale. What you bring 7+ years in software development, solutions architecture, or security automation — with hands-on time building SOC or IR workflows, not only writing code next to a security team. Direct experience in a large-enterprise SOC or an MSP / MSSP, including triage, investigation, enrichment, escalation, and response. Proficiency in Python and JavaScript, JSON/API integrations, and transforming messy third-party payloads into reliable schemas. Hands-on work on at least one SOAR or security automation platform: Swimlane, Cortex XSOAR, Splunk SOAR, Tines, Torq, or equivalent. Working knowledge of SIEM and EDR/XDR (for example Splunk, Microsoft Sentinel, CrowdStrike, Defender, SentinelOne) and how analysts actually use them. Comfort with ambiguity: you can take an incomplete use case, define the workflow, and ship a maintainable solution. Clear written and verbal communication with both engineers and security operators. Nice to have Prior Swimlane Turbine, Marketplace, or content-pack experience. OCSF or similar normalization work; MITRE ATT&CK fluency. Building or tuning AI agents / LLM-assisted SOC workflows, including guardrails and confirmation steps. Multi-tenant or MSSP service-delivery design. HTML/CSS or widget work for analyst-facing layouts and dashboards. Security certifications (GCIH, GCIA, CISSP) or SOAR platform certifications. What this is not Not a sales-engineer quota role. Not on-call SO",
-      "target_employer": "Swimlane LLC",
-      "search_query": "Himalayas",
-      "api_company": "Swimlane LLC",
-      "api_location": "Remote India",
-      "api_salary": "Not disclosed",
-      "discovery_source": "Himalayas",
-      "api_bullets": [
-        "Solutions — end-to-end Turbine packages for high-value use cases (SIEM/EDR alert triage, phishing, vulnerability operations, identity response, threat intel, case management).",
-        "Components — reusable ingestion and enrichment building blocks with clean interfaces, so playbooks compose instead of being rewritten per vendor.",
-        ". Marketplace quality — versioned, documented, tested content that deploys cleanly across tenants.",
-        "Translate SOC and MSP operating models into Turbine playbooks, components, apps, and dashboards that are customer-agnostic and configurable.",
-        "Normalize vendor-specific data into common schemas (OCSF / TEDS and Turbine interfaces) using native actions, JavaScript, and Python.",
-        ". Design workflows that mix deterministic automation with AI-assisted steps — enrichment, summarization, classification — with explicit human-in-the-loop controls.",
-        ". Integrate across the security stack via connectors and APIs: SIEM, EDR/XDR, identity, threat intel, ticketing, and cloud security tools.",
-        "Package, version, and publish Solutions and Components to the Marketplace; own docs, test cases, and release notes.",
-        "Partner with Product, UX, Platform, QA, Sales Engineering, and Professional Services to turn field demand into content that scales.",
-        "Raise the bar on content quality: reuse, testability, failure handling, and operability at enterprise and multi-tenant scale.",
-        "7+ years in software development, solutions architecture, or security automation — with hands-on time building SOC or IR workflows, not only writing code next to a security team.",
-        "Direct experience in a large-enterprise SOC or an MSP / MSSP, including triage, investigation, enrichment, escalation, and response.",
-        "Proficiency in Python and JavaScript, JSON/API integrations, and transforming messy third-party payloads into reliable schemas.",
-        "Hands-on work on at least one SOAR or security automation platform: Swimlane, Cortex XSOAR, Splunk SOAR, Tines, Torq, or equivalent.",
-        "Working knowledge of SIEM and EDR/XDR (for example Splunk, Microsoft Sentinel, CrowdStrike, Defender, SentinelOne) and how analysts actually use them.",
-        "Comfort with ambiguity: you can take an incomplete use case, define the workflow, and ship a maintainable solution.",
-        "Clear written and verbal communication with both engineers and security operators.",
-        "Prior Swimlane Turbine, Marketplace, or content-pack experience. OCSF or similar normalization work; MITRE ATT&CK fluency.",
-        "Building or tuning AI agents / LLM-assisted SOC workflows, including guardrails and confirmation steps.",
-        "Multi-tenant or MSSP service-delivery design.",
-        "HTML/CSS or widget work for analyst-facing layouts and dashboards.",
-        "Security certifications (GCIH, GCIA, CISSP) or SOAR platform certifications.",
-        "Training & Professional Development Opportunities",
-        "Punch above your weight class - We make the most of our circumstances and constantly surprise and impress with our ability to deliver.",
-        "Be a happy innovator - The hard problems are the fun problems to solve, we’re excited to take on difficult challenges and find creative solutions.",
-        "Always be leveling up - We are continuously improving, embracing change, and consuming information to better ourselves and each other.",
-        "Move at the speed of WOW - We work with an extreme sense of urgency, but we never compromise quality.",
-        "Have honesty and integrity in ‘all the things’ doing what is right for as many stakeholders as possible.",
-        "We make decisions with the best of intenti"
-      ],
-      "apply_url": "https://himalayas.app/companies/swimlane-llc/jobs/senior-security-solutions-engineer",
-      "source_url": "https://himalayas.app/companies/swimlane-llc/jobs/senior-security-solutions-engineer",
-      "source_name": "Himalayas",
-      "api_employment_type": "Full Time",
-      "api_date_posted": 1795711946,
-      "api_valid_through": 1800895946,
-      "company": "Swimlane LLC",
-      "location": "Remote India",
-      "description": "Who we are and What we can offe r Swimlane is a rapidly growing, innovative startup that provides cloud-scale, low-code security automation for organizations of all industries and sizes. Our technology is relied upon by major security-forward companies around…",
-      "responsibilities": [
-        "Solutions — end-to-end Turbine packages for high-value use cases (SIEM/EDR alert triage, phishing, vulnerability operations, identity…",
-        "Components — reusable ingestion and enrichment building blocks with clean interfaces, so playbooks compose instead of being rewritten per…",
-        ". Marketplace quality — versioned, documented, tested content that deploys cleanly across tenants."
-      ],
-      "requirements": [
-        "7+ years in software development, solutions architecture, or security automation — with hands-on time building SOC or IR workflows, not…",
-        "Direct experience in a large-enterprise SOC or an MSP / MSSP, including triage, investigation, enrichment, escalation, and response.",
-        "Prior Swimlane Turbine, Marketplace, or content-pack experience. OCSF or similar normalization work; MITRE ATT&CK fluency."
-      ],
-      "skills": [
-        "Splunk",
-        "SOAR",
-        "SIEM",
-        "Microsoft Sentinel",
-        "CrowdStrike",
-        "normalization",
-        "cloud security",
-        "Python",
-        "EDR",
-        "XDR"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "Full Time",
-      "experience": "Not specified",
-      "date_posted": "2026-11-26",
-      "valid_through": "2027-01-25",
-      "source_domain": "himalayas.app",
-      "page_status": "Listed in Himalayas API",
-      "apply_link_type": "job_board",
-      "apply_link_label": "Apply / view on Himalayas",
-      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
-      "experience_fit": "Not specified",
-      "freshness_points": 9,
-      "score": 78,
-      "relevance_tier": "Tier 1 · Strong match",
-      "fit_reasons": [
-        "Recently posted; freshness boost applied",
-        "Direct SIEM/SOAR platform alignment",
-        "Log onboarding and telemetry engineering alignment",
-        "Remote India eligibility indicated"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "External discovery",
-      "tracked_company": false,
-      "tracked_company_name": "",
-      "watchlist_company": false,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas",
-      "location_eligible": true,
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
     }
   ],
   "discovery_quality": {
     "employer_search_providers_required": [
       "Bing RSS",
-      "Brave Search"
+      "Google Search"
     ],
     "verified_employer_postings": 2,
-    "tracked_employer_candidates": 7,
+    "tracked_employer_candidates": 11,
     "published_verified_employer_postings": 2,
-    "published_tracked_employer_postings": 6
+    "published_tracked_employer_postings": 10
   },
   "disclaimer": "Employer searches use two independent providers per query. Only a fetched individual vacancy with structured JobPosting metadata and a matching hiring organisation is marked employer-verified. Search results and job-board listings remain leads, not confirmed vacancies.",
   "run_status": "completed"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 14:31 UTC",
+  "generated_at": "2026-11-30 14:32 UTC",
   "source_health": {
     "RemoteOK": {
       "status": "ok",
@@ -28,81 +28,77 @@
       "note": "Direct Hyderabad listings are re-fetched and enriched each scheduled run."
     },
     "Employer-by-employer search": {
-      "status": "partial",
+      "status": "ok",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_provider_errors": 85,
-      "companies_with_matches": 51,
-      "candidate_links": 193,
-      "matching_jobs": 193,
-      "raw_results_seen": 805,
+      "companies_with_provider_errors": 0,
+      "companies_with_matches": 66,
+      "candidate_links": 330,
+      "matching_jobs": 330,
+      "raw_results_seen": 1146,
       "providers_used": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ],
       "primary_providers_required": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 869,
-        "Brave Search": 0
+        "Bing RSS": 880,
+        "Google Search": 434
       },
       "backend_probe": {
         "status": "ok",
         "providers": [
           "Bing RSS",
-          "Brave Search"
+          "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 869,
-          "Brave Search": 0
+          "Bing RSS": 880,
+          "Google Search": 434
         },
-        "provider_errors": [
-          "Brave Search: No results found."
-        ],
-        "note": "Bing RSS and Brave Search are independently attempted for every employer and broad query."
+        "provider_errors": [],
+        "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       },
-      "note": "Bing RSS and Brave Search are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
+      "note": "Bing RSS and Google Search are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
     },
     "Employer metasearch": {
-      "status": "partial",
-      "raw_results_seen": 805,
-      "candidate_links": 193,
-      "matching_jobs": 193,
+      "status": "ok",
+      "raw_results_seen": 1146,
+      "candidate_links": 330,
+      "matching_jobs": 330,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 869,
-        "Brave Search": 0
+        "Bing RSS": 880,
+        "Google Search": 434
       },
       "backend_probe": {
         "status": "ok",
         "providers": [
           "Bing RSS",
-          "Brave Search"
+          "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 869,
-          "Brave Search": 0
+          "Bing RSS": 880,
+          "Google Search": 434
         },
-        "provider_errors": [
-          "Brave Search: No results found."
-        ],
-        "note": "Bing RSS and Brave Search are independently attempted for every employer and broad query."
+        "provider_errors": [],
+        "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       }
     },
     "Broad market discovery": {
-      "status": "partial",
+      "status": "ok",
       "queries_attempted": 6,
-      "raw_results_seen": 80,
-      "matching_jobs": 6,
+      "raw_results_seen": 129,
+      "matching_jobs": 13,
       "providers_used": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     }
   },
@@ -114,19 +110,17 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -134,27 +128,45 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 12,
       "candidate_links": 8,
       "matching_jobs": 8,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "Brave Search": 0
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Microsoft Security",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Google Cloud Security",
+      "category": "Cybersecurity vendor",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
@@ -162,37 +174,13 @@
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "Google Cloud Security",
-      "category": "Cybersecurity vendor",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Brave Search": 0
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -200,21 +188,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 15,
       "candidate_links": 9,
       "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -228,15 +214,13 @@
       "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -244,21 +228,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -266,65 +248,59 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Check Point Software",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "IBM Security",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -332,21 +308,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -354,21 +328,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -376,21 +348,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 14,
+      "matching_jobs": 14,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -404,15 +374,13 @@
       "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -420,21 +388,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -442,21 +408,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 12,
+      "matching_jobs": 12,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Brave Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -464,21 +428,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 11,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 11
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -486,21 +448,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 15,
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -508,21 +468,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -530,21 +488,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -553,20 +509,18 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -574,21 +528,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -596,21 +548,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 13,
       "candidate_links": 6,
       "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -620,19 +570,17 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -640,21 +588,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -662,21 +608,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -684,21 +628,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 10,
-      "matching_jobs": 10,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -707,20 +649,18 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 11,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 10,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 11
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -728,21 +668,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -752,19 +690,17 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -772,21 +708,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 11,
+      "matching_jobs": 11,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -794,21 +728,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -816,43 +748,39 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Cybereason",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -862,19 +790,17 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -882,21 +808,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -909,38 +833,34 @@
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Dropzone AI",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -948,21 +868,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -970,87 +888,79 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Prophet Security",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Radiant Security",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Stellar Cyber",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1058,21 +968,19 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1085,38 +993,34 @@
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1124,43 +1028,39 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Robust Intelligence",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1168,43 +1068,39 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 9,
       "matching_jobs": 9,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 9
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1212,21 +1108,19 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1234,65 +1128,59 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 16,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Charles Schwab",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "UBS",
+      "category": "GCC",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "UBS",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1300,25 +1188,103 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 15,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Voya Financial",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "T-Mobile",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Billtrust",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Sanofi",
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
@@ -1327,148 +1293,54 @@
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "T-Mobile",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "DoorDash",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "Billtrust",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "Sanofi",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "JLL",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Acumatica",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 1,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 1
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1477,64 +1349,58 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 7,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Regeneron",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Amgen",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1542,43 +1408,39 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Citizens Financial Group",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1588,239 +1450,217 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "HCA Healthcare",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Western Union",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Costco",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Marriott",
       "category": "GCC",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
-      "backends_tested": [
-        "Bing RSS",
-        "Brave Search"
-      ]
-    },
-    {
-      "company": "DAZN",
-      "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 7,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
+      ]
+    },
+    {
+      "company": "DAZN",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
       ]
     },
     {
       "company": "Agilent",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "McDonald's",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Micron",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Mattel",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 13,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "S&P Global",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
@@ -1828,161 +1668,147 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Wells Fargo",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Synchrony",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Salesforce",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Google",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10,
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Amazon",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     },
     {
       "company": "Microsoft",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Brave Search": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [
-        "Brave Search: No results found."
-      ],
-      "error": "Brave Search: No results found.",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
-        "Brave Search"
+        "Google Search"
       ]
     }
   ],
-  "candidate_count": 241,
-  "qualified_count": 46,
+  "candidate_count": 390,
+  "qualified_count": 51,
   "published_count": 15,
   "verified_employer_postings": 2,
-  "tracked_employer_candidates": 7,
+  "tracked_employer_candidates": 11,
   "published_verified_employer_postings": 2,
-  "published_tracked_employer_postings": 6
+  "published_tracked_employer_postings": 10
 }
