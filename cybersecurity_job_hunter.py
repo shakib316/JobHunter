@@ -241,7 +241,8 @@ def discover():
         row.update({"source_url":url,"source_name":source,"api_experience":experience,"apply_url":url,"verification_note":note})
         add(row); watch_count+=1
     health["Hyderabad employer watchlist"]={"status":"configured","matching_jobs":watch_count,"note":"Direct Hyderabad listings are re-fetched and enriched each scheduled run."}
-    # Search all 85 named employers. Probe independent HTTP search endpoints
+    # Search all 85 named employers with four independent role-family query variants each.
+    # Search-engine coverage is a discovery mechanism, not proof of vacancy absence.
     # first; DDGS is a last-resort fallback because all of its backends recently
     # returned "No results found" even for a broad connectivity query.
     employer_coverage=[]
@@ -608,7 +609,8 @@ def main():
         print("Published an empty, timestamped snapshot; see source health for discovery status.")
         return
     # Enrich only the strongest 60 leads to keep scheduled runs predictable.
-    raw=sorted(raw,key=lambda r:(bool(company_classification({"company":r.get("api_company") or "","target_employer":r.get("target_employer","")})["tracked_company"]),rough_score(r)),reverse=True)[:100]
+    # Enrich every discovered candidate; dashboard display remains capped at MAX_RESULTS.
+    raw=sorted(raw,key=lambda r:(bool(company_classification({"company":r.get("api_company") or "","target_employer":r.get("target_employer","")})["tracked_company"]),rough_score(r)),reverse=True)
     enriched=[rank(enrich(x)) for x in raw]
     for item in enriched:
         item.update(company_classification(item))
@@ -634,22 +636,19 @@ def main():
         try:
             if valid and valid!="Not specified" and datetime.fromisoformat(valid[:10]).date()<today: return False
         except ValueError: pass
-        # Keep still-live vacancies for up to 30 days: active employer pages can remain open
-        # beyond 10 days. The dashboard labels age explicitly; expired/404 roles are excluded above.
-        posted=x.get("date_posted","")
-        try:
-            age_days=(today-datetime.strptime(posted[:10],"%Y-%m-%d").date()).days
-            if age_days>30: return False
-        except (TypeError,ValueError):
-            pass
-        return x["score"]>=50
+        # Do not reject a vacancy solely because its posting date is old or unavailable.
+        # Explicit expiry dates and confirmed 404/410 responses remain hard exclusions.
+        return x["score"]>=35
     enriched=[x for x in enriched if is_current(x)]
+    # Persist every enriched candidate (including lower-ranked leads) for audit and later review.
+    inventory_payload={"generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"total_candidates":discovered_count,"enriched_candidates":len(enriched),"candidates":enriched}
+    (DATA/"candidates.json").write_text(json.dumps(inventory_payload,indent=2,ensure_ascii=False),encoding="utf-8")
     if not enriched:
         health_payload["qualified_count"]=0
         health_payload["published_count"]=0
         health_payload["run_status"]="completed_no_qualified_matches"
         (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
-        payload={"project":"CyberJobHunter","generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"generated_at_iso":now.isoformat(),"run_status":"completed_no_qualified_matches","total_candidates":discovered_count,"candidates_enriched":min(discovered_count,100),"qualified_count":0,"count":0,"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"disclaimer":"No candidates met the relevance threshold in this run. Check source health and employer career pages."}
+        payload={"project":"CyberJobHunter","generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"generated_at_iso":now.isoformat(),"run_status":"completed_no_qualified_matches","total_candidates":discovered_count,"candidates_enriched":discovered_count,"qualified_count":0,"count":0,"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"disclaimer":"No candidates met the relevance threshold in this run. Check source health and employer career pages."}
         publish_snapshot(payload,[])
         print("Published a timestamped zero-result snapshot; previous listings are not shown as current.")
         return
@@ -675,7 +674,7 @@ def main():
     stamp=now.strftime("%Y-%m-%d %H:%M UTC")
     health_payload["qualified_count"]=len(enriched); health_payload["published_count"]=len(chosen)
     (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
-    payload={"project":"CyberJobHunter","generated_at":stamp,"generated_at_iso":now.isoformat(),"total_candidates":discovered_count,"candidates_enriched":min(discovered_count,100),"qualified_count":len(enriched),"count":len(chosen),"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"results":chosen,"disclaimer":"Search-engine discovery can miss vacancies or surface stale listings. Confirm status, location, eligibility and details on the employer's official careers page."}
+    payload={"project":"CyberJobHunter","generated_at":stamp,"generated_at_iso":now.isoformat(),"total_candidates":discovered_count,"candidates_enriched":discovered_count,"qualified_count":len(enriched),"count":len(chosen),"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"results":chosen,"disclaimer":"Search-engine discovery can miss vacancies or surface stale listings. Confirm status, location, eligibility and details on the employer's official careers page."}
     payload["run_status"]="completed"
     publish_snapshot(payload,chosen)
     print(f"Published {len(chosen)} ranked jobs to docs/data at {stamp}")
