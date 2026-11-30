@@ -30,7 +30,7 @@ HYDERABAD_WATCHLIST=[
     ("S&P Global","Network Security Engineer","Hyderabad, Telangana, India","https://careers.spglobal.com/jobs/332726?lang=en-us","Employer careers","7+ years","Official S&P Global vacancy; posted 5 Nov 2026; enterprise firewalls, VPN, segmentation and incident response."),
 
 ]
-BAD=re.compile(r"documentation|product overview|pricing|course|certification|tutorial|complete guide|how[- ]to|interview questions|salary guide|what is |definition|career opportunities|careers(?: in| at)?$|job portal|job search|open positions|job openings|linkedin\\.com/(in|company)/",re.I)
+BAD=re.compile(r"documentation|product overview|pricing|course|certification|tutorial|complete guide|how[- ]to|interview questions|salary guide|what is |definition|career opportunities|job portal|job search|open positions|job openings|announces intent to acquire|acquisition|press release|linkedin\.com/(in|company)/",re.I)
 def clean(s): return re.sub(r"\s+"," ",str(s or "")).strip()
 def format_posted_date(value):
     """Normalize source-provided dates without guessing missing publication dates."""
@@ -97,10 +97,11 @@ def location_allowed(location, description=""):
 def valid_search_hit(title,url):
     title=clean(title); path=urlparse(url).path.lower().rstrip("/")
     if not title or GENERIC_PAGE.search(title) or re.search(r"\b(?:jobs?|vacancies)\s+(?:in|for|at)\b",title,re.I): return False
+    if re.search(r"^(?:hyderabad|india|remote|gurugram|gurgaon|delhi|noida)\s*\|\s*.+\s+careers$",title,re.I): return False
     if re.search(r"/(?:jobs?|careers?|search|job-search|job-categories|category)(?:/(?:technology|engineering|security|search|openings|all))?$",path): return False
+    if re.search(r"/(?:blogs?|news|press|company|about)(?:/|$)",path): return False
     if re.search(r"(?:jobs-in-|job-search|search-results|category=|/category/)",path): return False
     return True
-
 def search_queries():
     # One canonical employer entry even when the same parent company appears
     # in more than one configured list. Each employer receives several distinct
@@ -321,7 +322,8 @@ def discover():
             title=clean(hit.get("title"))
             snippet=clean(hit.get("body") or hit.get("snippet"))
             if not url or not title or BAD.search(title+" "+url) or not valid_search_hit(title,url): continue
-            role_signal=r"security|cyber|infosec|information security|siem|soar|detection|threat|incident response|soc|devsecops|identity|iam|vulnerability|cyber defense|cyber defence"
+            role_signal=r"security|cyber|infosec|information security|siem|soar|splunk|chronicle|detection|threat|incident response|soc|devsecops|identity|iam|vulnerability|cyber defense|cyber defence"
+            if not re.search(role_signal,title,re.I): continue
             if not re.search(role_signal,title+" "+snippet,re.I): continue
             add({"title":title,"url":url,"snippet":snippet,"target_employer":employer,
                  "search_query":query_by_company[employer],"api_location":"Not specified",
