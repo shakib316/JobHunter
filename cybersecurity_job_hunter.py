@@ -611,11 +611,12 @@ def main():
         try:
             if valid and valid!="Not specified" and datetime.fromisoformat(valid[:10]).date()<today: return False
         except ValueError: pass
-        # Exclude clearly stale postings; retain undated leads but label them as unverified.
+        # Keep still-live vacancies for up to 30 days: active employer pages can remain open
+        # beyond 10 days. The dashboard labels age explicitly; expired/404 roles are excluded above.
         posted=x.get("date_posted","")
         try:
             age_days=(today-datetime.strptime(posted[:10],"%Y-%m-%d").date()).days
-            if age_days>10: return False
+            if age_days>30: return False
         except (TypeError,ValueError):
             pass
         return x["score"]>=50
