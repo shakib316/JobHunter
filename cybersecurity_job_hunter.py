@@ -253,7 +253,7 @@ def discover():
     employer_coverage=[]
     broad_coverage=[]
     all_queries=search_queries()
-    primary_providers=["Bing RSS","Google Search"]
+    primary_providers=["Bing RSS","DDGS Metasearch"]
     provider_counts_global={p:0 for p in primary_providers}
     provider_errors_global=[]
     backend_probe={"status":"pending","providers":primary_providers,"attempts":[]}
@@ -262,8 +262,8 @@ def discover():
             local_session=requests.Session()
             local_session.headers.update(HEADERS)
             return bing_rss_search(local_session,query,timeout=8)
-        # Use the independent Google backend through DDGS. Retry one transient
-        # transport failure; a genuine empty result is not retried.
+        # Use DDGS metasearch (its selected backend may fall back across engines).
+        # Retry one transient transport failure; genuine empty results are not retried.
         for attempt in range(2):
             try:
                 with DDGS(timeout=8) as search_client:
@@ -287,9 +287,10 @@ def discover():
         for provider in primary_providers:
             tasks.append(("broad",label,q,provider))
     results_by_key={}
-    # 24 concurrent HTTP requests, each bounded to 8 seconds. Even a slow provider
-    # cannot serialize the 85-employer scan.
-    with ThreadPoolExecutor(max_workers=24) as pool:
+    # Keep provider concurrency bounded: DDGS can fan out to multiple engines,
+    # and excessive parallel HTTP/2 sessions trigger connection resets.
+    # Eight workers retain parallel discovery while reducing upstream pressure.
+    with ThreadPoolExecutor(max_workers=8) as pool:
         future_map={pool.submit(run_provider,provider,q):(kind,label,q,provider)
                     for kind,label,q,provider in tasks}
         for future in as_completed(future_map):
@@ -312,7 +313,7 @@ def discover():
                    "providers":primary_providers,
                    "provider_result_counts":provider_counts_global,
                    "provider_errors":list(dict.fromkeys(provider_errors_global))[:12],
-                   "note":"Bing RSS and Google Search are independently attempted for every employer and broad query."}
+                   "note":"Bing RSS and DDGS Metasearch are independently attempted for every employer and broad query."}
     for employer,_ in all_queries:
         category="Cybersecurity vendor" if employer in VENDORS else "GCC"
         bucket=results_by_key.get(("employer",employer),{"hits":[],"counts":{},"errors":[],"providers":[]})
@@ -375,7 +376,7 @@ def discover():
         "matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"raw_results_seen":raw_seen,
         "providers_used":providers_used,"primary_providers_required":primary_providers,
         "provider_result_counts":provider_counts_global,"backend_probe":backend_probe,
-        "note":"Bing RSS and Google Search are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."}
+        "note":"Bing RSS and DDGS Metasearch are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."}
     health["Employer metasearch"]={"status":"ok" if checked==len(all_queries) and not provider_errors_global else "partial",
         "raw_results_seen":raw_seen,"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),
         "matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),
@@ -797,7 +798,7 @@ def main():
     health_payload["published_verified_employer_postings"]=sum(1 for x in chosen if x.get("employer_verified"))
     health_payload["published_tracked_employer_postings"]=sum(1 for x in chosen if x.get("tracked_company"))
     (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
-    payload={"project":"CyberJobHunter","generated_at":stamp,"generated_at_iso":now.isoformat(),"total_candidates":discovered_count,"candidates_enriched":discovered_count,"qualified_count":len(enriched),"count":len(chosen),"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"results":chosen,"discovery_quality":{"employer_search_providers_required":["Bing RSS","Google Search"],"verified_employer_postings":sum(1 for x in enriched if x.get("employer_verified")),"tracked_employer_candidates":sum(1 for x in enriched if x.get("tracked_company")),"published_verified_employer_postings":sum(1 for x in chosen if x.get("employer_verified")),"published_tracked_employer_postings":sum(1 for x in chosen if x.get("tracked_company"))},"disclaimer":"Employer searches use two independent providers per query. Only a fetched individual vacancy with structured JobPosting metadata and a matching hiring organisation is marked employer-verified. Search results and job-board listings remain leads, not confirmed vacancies."}
+    payload={"project":"CyberJobHunter","generated_at":stamp,"generated_at_iso":now.isoformat(),"total_candidates":discovered_count,"candidates_enriched":discovered_count,"qualified_count":len(enriched),"count":len(chosen),"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"results":chosen,"discovery_quality":{"employer_search_providers_required":["Bing RSS","DDGS Metasearch"],"verified_employer_postings":sum(1 for x in enriched if x.get("employer_verified")),"tracked_employer_candidates":sum(1 for x in enriched if x.get("tracked_company")),"published_verified_employer_postings":sum(1 for x in chosen if x.get("employer_verified")),"published_tracked_employer_postings":sum(1 for x in chosen if x.get("tracked_company"))},"disclaimer":"Employer searches use two independent providers per query. Only a fetched individual vacancy with structured JobPosting metadata and a matching hiring organisation is marked employer-verified. Search results and job-board listings remain leads, not confirmed vacancies."}
     payload["run_status"]="completed"
     publish_snapshot(payload,chosen)
     print(f"Published {len(chosen)} ranked jobs to docs/data at {stamp}")
