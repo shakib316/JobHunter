@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 14:37 UTC",
+  "generated_at": "2026-11-30 14:38 UTC",
   "source_health": {
     "RemoteOK": {
       "status": "ok",
@@ -31,11 +31,11 @@
       "status": "partial",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_provider_errors": 3,
-      "companies_with_matches": 58,
-      "candidate_links": 149,
-      "matching_jobs": 149,
-      "raw_results_seen": 734,
+      "companies_with_provider_errors": 17,
+      "companies_with_matches": 50,
+      "candidate_links": 151,
+      "matching_jobs": 151,
+      "raw_results_seen": 1219,
       "providers_used": [
         "Bing RSS",
         "Google Search"
@@ -45,8 +45,8 @@
         "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 726,
-        "Google Search": 378
+        "Bing RSS": 890,
+        "Google Search": 511
       },
       "backend_probe": {
         "status": "ok",
@@ -55,12 +55,22 @@
           "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 726,
-          "Google Search": 378
+          "Bing RSS": 890,
+          "Google Search": 511
         },
         "provider_errors": [
-          "Google Search: RequestError: RequestError('error sending request for url (https://search.yahoo.com/search;_ylt=XFA96YMAmUvThIrYWzu1boA9;_ylu=CnmbY3KDJUR9pt9KhhZRKfxPmeaH1jfpkkLVz6JxJkPQIzo?p=%22G",
-          "Google Search: error decoding response body > request or response body error > operation timed out"
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Microsoft+Security%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Trellix%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chro",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Zscaler%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chro",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22SentinelOne%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Arctic+Wolf%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Palo+Alto+Networks%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22BlackBerry+Cylance%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Netskope%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chr",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Radiant+Security%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun",
+          "Google Search: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chr",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chronic"
         ],
         "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       },
@@ -68,17 +78,17 @@
     },
     "Employer metasearch": {
       "status": "partial",
-      "raw_results_seen": 734,
-      "candidate_links": 149,
-      "matching_jobs": 149,
+      "raw_results_seen": 1219,
+      "candidate_links": 151,
+      "matching_jobs": 151,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
         "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 726,
-        "Google Search": 378
+        "Bing RSS": 890,
+        "Google Search": 511
       },
       "backend_probe": {
         "status": "ok",
@@ -87,21 +97,31 @@
           "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 726,
-          "Google Search": 378
+          "Bing RSS": 890,
+          "Google Search": 511
         },
         "provider_errors": [
-          "Google Search: RequestError: RequestError('error sending request for url (https://search.yahoo.com/search;_ylt=XFA96YMAmUvThIrYWzu1boA9;_ylu=CnmbY3KDJUR9pt9KhhZRKfxPmeaH1jfpkkLVz6JxJkPQIzo?p=%22G",
-          "Google Search: error decoding response body > request or response body error > operation timed out"
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Microsoft+Security%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Trellix%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chro",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Zscaler%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chro",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22SentinelOne%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Arctic+Wolf%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Palo+Alto+Networks%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22BlackBerry+Cylance%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Netskope%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chr",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Radiant+Security%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun",
+          "Google Search: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chr",
+          "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chronic"
         ],
         "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       }
     },
     "Broad market discovery": {
-      "status": "ok",
+      "status": "partial",
       "queries_attempted": 6,
-      "raw_results_seen": 111,
-      "matching_jobs": 12,
+      "raw_results_seen": 129,
+      "matching_jobs": 11,
       "providers_used": [
         "Bing RSS",
         "Google Search"
@@ -112,18 +132,20 @@
     {
       "company": "Palo Alto Networks",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 8,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Palo+Alto+Networks%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Palo+Alto+Networks%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -134,13 +156,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -152,12 +174,34 @@
     {
       "company": "Microsoft Security",
       "category": "Cybersecurity vendor",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Microsoft+Security%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Microsoft+Security%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Google Cloud Security",
+      "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 17,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -170,42 +214,22 @@
       ]
     },
     {
-      "company": "Google Cloud Security",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 9,
-      "matching_jobs": 9,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
-      },
-      "provider_errors": [
-        "Google Search: RequestError: RequestError('error sending request for url (https://search.yahoo.com/search;_ylt=XFA96YMAmUvThIrYWzu1boA9;_ylu=CnmbY3KDJUR9pt9KhhZRKfxPmeaH1jfpkkLVz6JxJkPQIzo?p=%22G"
-      ],
-      "error": "Google Search: RequestError: RequestError('error sending request for url (https://search.yahoo.com/search;_ylt=XFA96YMAmUvThIrYWzu1boA9;_ylu=CnmbY3KDJUR9pt9KhhZRKfxPmeaH1jfpkkLVz6JxJkPQIzo?p=%22G",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
       "company": "SentinelOne",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 10,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22SentinelOne%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22SentinelOne%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -217,11 +241,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 14,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -236,13 +260,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 15,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -256,13 +280,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -277,11 +301,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 17,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -296,13 +320,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -318,14 +342,16 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Zscaler%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chro"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Zscaler%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chro",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -337,11 +363,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 16,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -356,13 +382,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 11,
+      "matching_jobs": 11,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -376,13 +402,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -394,12 +420,12 @@
     {
       "company": "Cloudflare",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 16,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -417,11 +443,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 16,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -438,14 +464,16 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Trellix%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chro"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Trellix%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chro",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -456,28 +484,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Rapid7",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 11,
+      "results_seen": 15,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -492,16 +500,36 @@
       ]
     },
     {
-      "company": "Elastic",
+      "company": "Rapid7",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 16,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Elastic",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -516,16 +544,18 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Arctic+Wolf%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Arctic+Wolf%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -536,13 +566,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -557,9 +587,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 17,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -576,13 +606,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 13,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -597,11 +627,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 16,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -616,13 +646,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -636,13 +666,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 16,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -656,13 +686,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 13,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -676,13 +706,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -697,7 +727,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 16,
+      "results_seen": 14,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -717,9 +747,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 14,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -737,9 +767,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 11,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 17,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -754,18 +784,20 @@
     {
       "company": "BlackBerry Cylance",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22BlackBerry+Cylance%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22BlackBerry+Cylance%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -776,13 +808,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -797,11 +829,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 14,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -816,13 +848,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -837,7 +869,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 11,
+      "results_seen": 17,
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
@@ -856,13 +888,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 8,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 1,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -877,11 +909,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 6,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 14,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -896,16 +928,18 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "Google Search: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -917,29 +951,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 9,
-      "candidate_links": 6,
-      "matching_jobs": 6,
-      "provider_result_counts": {
-        "Bing RSS": 9,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Radiant Security",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 11,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 17,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -952,16 +966,38 @@
       ]
     },
     {
+      "company": "Radiant Security",
+      "category": "Cybersecurity vendor",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Radiant+Security%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Radiant+Security%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
       "company": "Stellar Cyber",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 12,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 17,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 9,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -977,11 +1013,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 17,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -997,11 +1033,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 17,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1017,11 +1053,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 8,
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 1,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1036,13 +1072,13 @@
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1054,15 +1090,15 @@
     {
       "company": "Robust Intelligence",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1076,16 +1112,18 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Netskope%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chr"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Netskope%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chr",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1094,15 +1132,15 @@
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1116,13 +1154,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1136,13 +1174,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1154,14 +1192,36 @@
     {
       "company": "Charles Schwab",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [
+        "Google Search: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "Google Search: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "UBS",
+      "category": "GCC",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 15,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1172,42 +1232,22 @@
       ]
     },
     {
-      "company": "UBS",
+      "company": "HSBC",
       "category": "GCC",
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 0
       },
       "provider_errors": [
-        "Google Search: error decoding response body > request or response body error > operation timed out"
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chronic"
       ],
-      "error": "Google Search: error decoding response body > request or response body error > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "HSBC",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chronic",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1219,11 +1259,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1236,18 +1276,20 @@
     {
       "company": "T-Mobile",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 6,
+      "queries_with_results": 1,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chr"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chr",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1258,13 +1300,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 15,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1276,20 +1318,18 @@
     {
       "company": "Billtrust",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
-      "provider_errors": [
-        "Google Search: error decoding response body > request or response body error > operation timed out"
-      ],
-      "error": "Google Search: error decoding response body > request or response body error > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1300,13 +1340,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 15,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1321,11 +1361,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 14,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1341,11 +1381,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 6,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1361,11 +1401,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 11,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 13,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 8,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1378,18 +1418,20 @@
     {
       "company": "Regeneron",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Regeneron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Ch"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Regeneron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Ch",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1398,12 +1440,34 @@
     {
       "company": "Amgen",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Amgen%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chroni"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22Amgen%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+OR+Chroni",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Eli Lilly",
+      "category": "GCC",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 17,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1416,40 +1480,22 @@
       ]
     },
     {
-      "company": "Eli Lilly",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
       "company": "Citizens Financial Group",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "Google Search: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1460,13 +1506,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1478,18 +1524,20 @@
     {
       "company": "HCA Healthcare",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22HCA+Healthcare%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+"
+      ],
+      "error": "Google Search: error sending request for url (https://www.mojeek.com/search?q=%22HCA+Healthcare%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1501,11 +1549,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1518,12 +1566,12 @@
     {
       "company": "Costco",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 12,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 15,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1541,11 +1589,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 12,
+      "results_seen": 15,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1561,11 +1609,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 15,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 6,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1578,12 +1626,12 @@
     {
       "company": "Agilent",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 12,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 14,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1601,11 +1649,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1621,7 +1669,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 11,
+      "results_seen": 14,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1641,11 +1689,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 8,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 13,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1661,11 +1709,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 8,
+      "results_seen": 16,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1681,11 +1729,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1698,14 +1746,14 @@
     {
       "company": "Wells Fargo",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 17,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1720,13 +1768,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1741,11 +1789,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1761,9 +1809,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 16,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 15,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1780,13 +1828,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1801,11 +1849,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 15,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1816,11 +1864,11 @@
       ]
     }
   ],
-  "candidate_count": 203,
-  "qualified_count": 50,
+  "candidate_count": 208,
+  "qualified_count": 49,
   "published_count": 15,
-  "verified_employer_postings": 3,
-  "tracked_employer_candidates": 10,
-  "published_verified_employer_postings": 3,
-  "published_tracked_employer_postings": 8
+  "verified_employer_postings": 2,
+  "tracked_employer_candidates": 8,
+  "published_verified_employer_postings": 2,
+  "published_tracked_employer_postings": 7
 }
