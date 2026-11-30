@@ -262,10 +262,14 @@ def discover():
             local_session=requests.Session()
             local_session.headers.update(HEADERS)
             return bing_rss_search(local_session,query,timeout=8)
-        # DuckDuckGo HTML and Brave return no usable results in GitHub-hosted runners.
-        # Use the independent Google backend through DDGS instead.
-        with DDGS(timeout=8) as search_client:
-            return list(search_client.text(query,max_results=10,region="in-en",backend="google") or [])
+        # Use the independent Google backend through DDGS. Retry one transient
+        # transport failure; a genuine empty result is not retried.
+        for attempt in range(2):
+            try:
+                with DDGS(timeout=8) as search_client:
+                    return list(search_client.text(query,max_results=10,region="in-en",backend="google") or [])
+            except Exception as exc:
+                if attempt or "no results found" in str(exc).lower(): raise
     tasks=[]
     query_by_company={}
     for employer,_ in all_queries:
