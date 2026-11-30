@@ -10,8 +10,8 @@ on:
       - "tests/**"
       - ".github/workflows/jobhunter.yml"
   schedule:
-    # Primary run: Monday and Thursday at 09:00 IST.
-    - cron: "30 3 * * 1,4"
+    # Twice-daily discovery: 05:30 and 17:30 IST.
+    - cron: "0 0,12 * * *"
 permissions:
   contents: write
   actions: read
