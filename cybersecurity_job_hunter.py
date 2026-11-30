@@ -101,12 +101,16 @@ def valid_search_hit(title,url):
     return True
 
 def search_queries():
+    # One canonical employer entry even when the same parent company appears
+    # in more than one configured list. Each employer receives several distinct
+    # searches covering engineering, operations, cloud, identity and threat roles.
     qs=[]
-    role=' OR '.join('"'+r+'"' for r in ROLES[:9])
-    for c in VENDORS:
-        qs.append((c,f'"{c}" ({role}) (Hyderabad OR Gurugram OR Gurgaon OR Delhi OR Noida OR "Pan India" OR "All India" OR remote) jobs'))
-    for c in GCCS:
-        qs.append((c,f'"{c}" (security OR SIEM OR SOAR OR detection OR SOC) (Hyderabad OR Gurugram OR Gurgaon OR Delhi OR Noida OR "Pan India" OR "All India" OR remote) careers jobs'))
+    seen=set()
+    for c in VENDORS+GCCS:
+        key=norm_company(c)
+        if key in seen: continue
+        seen.add(key)
+        qs.append((c,f'"{c}" security cybersecurity information security infosec careers jobs India Hyderabad remote'))
     return qs
 
 def broad_search_queries():
@@ -290,38 +294,62 @@ def discover():
                     category="Cybersecurity vendor" if employer in VENDORS else "GCC"
                     hits=[]; provider_errors=[]
                     query_variants=[
-                        f'"{employer}" security engineer careers India',
-                        f'"{employer}" cybersecurity jobs Hyderabad OR India',
-                        f'"{employer}" SIEM OR SOAR OR SOC OR detection jobs India',
-                        f'"{employer}" information security OR cyber security careers India'
+                        f'"{employer}" ("security engineer" OR "cybersecurity engineer" OR "information security engineer" OR "security platform engineer") (Hyderabad OR India OR remote) jobs',
+                        f'"{employer}" (SIEM OR SOAR OR Splunk OR Chronicle OR "security operations" OR SOC OR "detection engineer") (Hyderabad OR India OR remote) careers',
+                        f'"{employer}" ("cloud security" OR "identity security" OR IAM OR "incident response" OR "threat detection" OR "cyber defense") (India OR Hyderabad OR remote) jobs',
+                        f'"{employer}" ("product security" OR "application security" OR DevSecOps OR "vulnerability management" OR "security analyst" OR "security lead") (India OR Hyderabad OR remote) careers'
                     ]
                     collected={}
                     providers_tried=[]
+                    provider_counts={}
+                    query_result_counts=[]
+                    primary_providers=["Bing RSS","DuckDuckGo HTML"]
+                    fallback_providers=[x for x in provider_order if x not in primary_providers]
                     for search_q in query_variants:
                         query_hits=[]
-                        for provider in [selected_backend]+[x for x in provider_order if x!=selected_backend]:
+                        # Always query two independent search providers for every
+                        # employer/query. A hit from Bing must never suppress DDG.
+                        for provider in primary_providers:
                             try:
                                 provider_hits=run_provider(provider,search_q)
                                 providers_tried.append(provider)
-                                query_hits=provider_hits
-                                if provider_hits: break
+                                provider_counts[provider]=provider_counts.get(provider,0)+len(provider_hits)
+                                query_hits.extend(provider_hits)
                             except Exception as search_error:
                                 message=str(search_error)[:180]
-                                if "no results found" not in message.lower(): provider_errors.append(provider+": "+message)
+                                if "no results found" not in message.lower():
+                                    provider_errors.append(provider+": "+message)
+                        # Use additional DDGS backends only when both independent
+                        # primary providers return no hits for this query.
+                        if not query_hits:
+                            for provider in fallback_providers:
+                                try:
+                                    provider_hits=run_provider(provider,search_q)
+                                    providers_tried.append(provider)
+                                    provider_counts[provider]=provider_counts.get(provider,0)+len(provider_hits)
+                                    query_hits.extend(provider_hits)
+                                    if provider_hits: break
+                                except Exception as search_error:
+                                    message=str(search_error)[:180]
+                                    if "no results found" not in message.lower():
+                                        provider_errors.append(provider+": "+message)
+                        query_result_counts.append(len(query_hits))
                         for hit in query_hits:
                             hit_url=clean(hit.get("href") or hit.get("url"))
                             if hit_url: collected.setdefault(hit_url.split("?")[0].rstrip("/").lower(),hit)
                     hits=list(collected.values()); seen=len(hits); matched=0
-                    error="; ".join(provider_errors[:2]) if not hits and provider_errors else ""
+                    error="; ".join(dict.fromkeys(provider_errors))[:500] if provider_errors else ""
                     for hit in hits:
                         url=clean(hit.get("href") or hit.get("url")); title=clean(hit.get("title")); snippet=clean(hit.get("body") or hit.get("snippet"))
                         if not url or not title or BAD.search(title+" "+url) or not valid_search_hit(title,url): continue
-                        # Search snippets are incomplete: defer employer/location confirmation to page enrichment.
-                        if not re.search(r"security|cyber|siem|soar|detection|threat|incident|soc|devsecops",title+" "+snippet,re.I): continue
-                        add({"title":title,"url":url,"snippet":snippet,"target_employer":employer,"search_query":q,"api_location":"Not specified","search_query_location":"India priority; full page location check","discovery_source":"Employer search"})
+                        # Include role-family language beyond literal "security engineer";
+                        # the full page is subsequently checked for location and fit.
+                        role_signal=r"security|cyber|infosec|information security|siem|soar|detection|threat|incident response|soc|devsecops|identity|iam|vulnerability|cyber defense|cyber defence"
+                        if not re.search(role_signal,title+" "+snippet,re.I): continue
+                        add({"title":title,"url":url,"snippet":snippet,"target_employer":employer,"search_query":q,"api_location":"Not specified","search_query_location":"India priority; full page location check","discovery_source":"Employer search","search_providers":list(dict.fromkeys(providers_tried))})
                         matched+=1
-                    status="error" if error else ("match" if matched else ("no_results_returned" if seen==0 else "results_filtered_out"))
-                    employer_coverage.append({"company":employer,"category":category,"status":status,"results_seen":seen,"candidate_links":matched,"matching_jobs":matched,"error":error,"backends_tested":list(dict.fromkeys(providers_tried)) or [selected_backend]})
+                    status="match" if matched else ("partial" if error else ("no_results_returned" if seen==0 else "results_filtered_out"))
+                    employer_coverage.append({"company":employer,"category":category,"status":status,"queries_attempted":len(query_variants),"queries_with_results":sum(1 for n in query_result_counts if n),"results_seen":seen,"candidate_links":matched,"matching_jobs":matched,"provider_result_counts":provider_counts,"provider_errors":list(dict.fromkeys(provider_errors))[:8],"error":error,"backends_tested":list(dict.fromkeys(providers_tried)) or primary_providers})
                     time.sleep(.12)
                 for label,q in broad_search_queries():
                     seen=0; matched=0; error=""
@@ -339,10 +367,14 @@ def discover():
                         if "no results found" not in message.lower(): error=message
                     broad_coverage.append({"query":label,"status":"error" if error else ("match" if matched else ("no_results_returned" if seen==0 else "results_filtered_out")),"results_seen":seen,"matching_jobs":matched,"error":error})
                     time.sleep(.12)
-        checked=sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"})
+        # Coverage is measured by unique configured employers, not by raw rows.
+        unique_coverage={norm_company(x["company"]):x for x in employer_coverage}
+        employer_coverage=list(unique_coverage.values())
+        checked=sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable","partial"})
         raw_seen=sum(x["results_seen"] for x in employer_coverage)
         provider_ready=selected_backend is not None
-        health["Employer-by-employer search"]={"status":"ok" if provider_ready and checked==len(all_queries) else ("partial" if provider_ready else "degraded"),"companies_configured":len(all_queries),"companies_checked":checked,"companies_with_matches":sum(1 for x in employer_coverage if x["matching_jobs"]),"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),"matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"raw_results_seen":raw_seen,"selected_backend":selected_backend,"backend_probe":backend_probe,"note":"candidate_links are search-result URLs passing role-title/snippet filters; they are not confirmed active vacancies. no_results_returned is not proof that an employer has no vacancy."}
+        providers_used=sorted({p for x in employer_coverage for p in x.get("backends_tested",[])})
+        health["Employer-by-employer search"]={"status":"ok" if provider_ready and checked==len(all_queries) else ("partial" if provider_ready else "degraded"),"companies_configured":len(all_queries),"companies_checked":checked,"companies_with_matches":sum(1 for x in employer_coverage if x["matching_jobs"]),"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),"matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"raw_results_seen":raw_seen,"providers_used":providers_used,"primary_providers_required":["Bing RSS","DuckDuckGo HTML"],"selected_backend":selected_backend,"backend_probe":backend_probe,"note":"Two independent search providers are queried for every employer query. candidate_links remain unverified leads until the employer posting is fetched and validated; no_results_returned is not proof that an employer has no vacancy."}
         health["Employer metasearch"]={"status":"ok" if provider_ready else "degraded","raw_results_seen":raw_seen,"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),"matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"queries_attempted":len(employer_coverage),"selected_backend":selected_backend,"backend_probe":backend_probe}
         health["Broad market discovery"]={"status":"ok" if provider_ready and all(x["status"] not in {"error","search_unavailable"} for x in broad_coverage) else "degraded","queries_attempted":len(broad_coverage),"raw_results_seen":sum(x["results_seen"] for x in broad_coverage),"matching_jobs":sum(x["matching_jobs"] for x in broad_coverage),"selected_backend":selected_backend}
     except Exception as e:
@@ -373,6 +405,25 @@ def company_classification(result):
     if watch_match:
         return {"company_tracking":"Hyderabad watchlist","tracked_company":False,"tracked_company_name":"","watchlist_company":True}
     return {"company_tracking":"External discovery","tracked_company":False,"tracked_company_name":"","watchlist_company":False}
+
+def employer_identity_matches(actual, target):
+    actual_key=norm_company(actual)
+    target_key=norm_company(target)
+    if not actual_key or not target_key: return False
+    aliases={
+        "microsoftsecurity":"microsoft","microsoft":"microsoftsecurity",
+        "googlecloudsecurity":"googlecloud","googlecloud":"googlecloudsecurity",
+        "deutscheborsegroup":"deutscheborse","deutscheborse":"deutscheborsegroup",
+        "spglobal":"spglobalinc","spglobalinc":"spglobal",
+        "paloaltonetworks":"paloaltonetworksinc","paloaltonetworksinc":"paloaltonetworks",
+        "crowdstrike":"crowdstrikeinc","crowdstrikeinc":"crowdstrike"
+    }
+    return actual_key==target_key or aliases.get(actual_key)==target_key or aliases.get(target_key)==actual_key
+
+def is_known_ats_host(host):
+    host=(host or "").lower().split(":")[0]
+    ats=("greenhouse.io","lever.co","myworkdayjobs.com","ashbyhq.com","smartrecruiters.com","icims.com","workable.com","jobvite.com","bamboohr.com","recruitee.com","workday.com","successfactors.com","oraclecloud.com","phenompeople.com","taleo.net")
+    return any(host==domain or host.endswith("."+domain) for domain in ats)
 
 def find_jobposting(obj):
     if isinstance(obj,dict):
@@ -457,10 +508,14 @@ def enrich(row):
                     if job: break
                 except Exception: pass
             if job:
+                result["structured_jobposting_found"]=True
                 result["page_status"]="Structured JobPosting found; check closing date"
-                result["verification_note"]="Structured JobPosting metadata was found. Confirm validThrough and the employer application page before applying."
+                result["verification_note"]="Structured JobPosting metadata was found. Employer identity and vacancy dates are checked separately."
                 org=job.get("hiringOrganization",{})
-                if isinstance(org,dict) and org.get("name"): result["company"]=clean(org["name"])
+                org_name=clean(org.get("name")) if isinstance(org,dict) else ""
+                result["structured_hiring_organization"]=org_name
+                result["structured_employer_match"]=employer_identity_matches(org_name,row.get("target_employer","")) if org_name else False
+                if org_name: result["company"]=org_name
                 result["date_posted"]=format_posted_date(job.get("datePosted"))
                 result["valid_through"]=clean(job.get("validThrough") or "Not specified")
                 result["employment_type"]=clean(job.get("employmentType") or "Not specified")
@@ -623,17 +678,22 @@ def main():
         item.update(company_classification(item))
         page_status=str(item.get("page_status",""))
         apply_type=str(item.get("apply_link_type",""))
-        official_source=item.get("source_name")=="Employer careers" and "Structured JobPosting found" in page_status
+        source_host=urlparse(item.get("url","")).hostname or ""
+        target_host_match=bool(norm_company(item.get("target_employer","")) and norm_company(item.get("target_employer","")) in norm_company(source_host))
+        official_source=bool(item.get("structured_jobposting_found") and item.get("structured_employer_match") and (is_known_ats_host(source_host) or target_host_match or item.get("source_name")=="Employer careers"))
         ats_destination=apply_type=="direct" and urlparse(item.get("apply_url","")).netloc.lower() not in {"himalayas.app","linkedin.com"}
-        item["employer_verified"]=bool(official_source)
+        item["employer_verified"]=official_source
         item["application_link_verified"]=bool(official_source or ats_destination)
-        item["employer_verification_status"]="Official employer listing verified" if official_source else ("Employer application link found; listing not independently verified" if ats_destination else "Employer not independently verified")
+        item["employer_verification_status"]="Official employer posting verified (structured vacancy + matching hiring organisation)" if official_source else ("Employer application link found; posting not independently verified" if ats_destination else "Employer not independently verified")
         if item["company_tracking"]=="Tracked company":
             item["score"]=min(100,item["score"]+6)
-            item["fit_reasons"].append("Employer belongs to the configured 85-company target list")
+            item["fit_reasons"].append("Employer belongs to the configured target list")
         elif item["company_tracking"]=="Tracked target · employer unverified":
             item["score"]=min(100,item["score"]+3)
             item["fit_reasons"].append("Search was run for a configured target; employer identity still needs confirmation")
+        if item["employer_verified"]:
+            item["score"]=min(100,item["score"]+10)
+            item["fit_reasons"].append("Official employer vacancy independently verified")
         item["source_label"]=item.get("source_name") or item.get("discovery_source","Job source")
     today=now.date()
     def is_current(x):
@@ -665,7 +725,10 @@ def main():
         print("Published a timestamped zero-result snapshot; previous listings are not shown as current.")
         return
     # Freshness is the primary ordering key; relevance breaks ties.
-    enriched.sort(key=lambda x:(x["score"],x.get("freshness_points",0),"hyderabad" in x["location"].lower(),"remote" in x["location"].lower()),reverse=True)
+    # Prefer confirmed employer vacancies, then jobs from the 85 tracked employers,
+    # then profile fit and freshness. This prevents third-party remote feeds from
+    # crowding every tracked-company posting out of the shortlist.
+    enriched.sort(key=lambda x:(bool(x.get("employer_verified")),bool(x.get("tracked_company")),x["score"],x.get("freshness_points",0),"hyderabad" in x["location"].lower(),"remote india" in x["location"].lower()),reverse=True)
     # Deduplicate canonical URLs and near-identical titles at the same employer.
     from difflib import SequenceMatcher
     chosen=[]; seen_urls=set()
@@ -685,8 +748,12 @@ def main():
         if len(chosen)>=MAX_RESULTS: break
     stamp=now.strftime("%Y-%m-%d %H:%M UTC")
     health_payload["qualified_count"]=len(enriched); health_payload["published_count"]=len(chosen)
+    health_payload["verified_employer_postings"]=sum(1 for x in enriched if x.get("employer_verified"))
+    health_payload["tracked_employer_candidates"]=sum(1 for x in enriched if x.get("tracked_company"))
+    health_payload["published_verified_employer_postings"]=sum(1 for x in chosen if x.get("employer_verified"))
+    health_payload["published_tracked_employer_postings"]=sum(1 for x in chosen if x.get("tracked_company"))
     (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
-    payload={"project":"CyberJobHunter","generated_at":stamp,"generated_at_iso":now.isoformat(),"total_candidates":discovered_count,"candidates_enriched":discovered_count,"qualified_count":len(enriched),"count":len(chosen),"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"results":chosen,"disclaimer":"Search-engine discovery can miss vacancies or surface stale listings. Confirm status, location, eligibility and details on the employer's official careers page."}
+    payload={"project":"CyberJobHunter","generated_at":stamp,"generated_at_iso":now.isoformat(),"total_candidates":discovered_count,"candidates_enriched":discovered_count,"qualified_count":len(enriched),"count":len(chosen),"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"results":chosen,"discovery_quality":{"employer_search_providers_required":["Bing RSS","DuckDuckGo HTML"],"verified_employer_postings":sum(1 for x in enriched if x.get("employer_verified")),"tracked_employer_candidates":sum(1 for x in enriched if x.get("tracked_company")),"published_verified_employer_postings":sum(1 for x in chosen if x.get("employer_verified")),"published_tracked_employer_postings":sum(1 for x in chosen if x.get("tracked_company"))},"disclaimer":"Employer searches use two independent providers per query. Only a fetched individual vacancy with structured JobPosting metadata and a matching hiring organisation is marked employer-verified. Search results and job-board listings remain leads, not confirmed vacancies."}
     payload["run_status"]="completed"
     publish_snapshot(payload,chosen)
     print(f"Published {len(chosen)} ranked jobs to docs/data at {stamp}")
