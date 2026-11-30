@@ -10,7 +10,10 @@ on:
       - "tests/**"
       - ".github/workflows/jobhunter.yml"
   schedule:
+    # Primary run: Monday and Thursday at 09:00 IST.
     - cron: "30 3 * * 1,4"
+    # Backup trigger: a second scheduled event if GitHub drops the primary event.
+    - cron: "0 4 * * 1,4"
 permissions:
   contents: write
   actions: read
@@ -18,7 +21,7 @@ permissions:
   id-token: write
 concurrency:
   group: cyberjobhunter-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   search-and-publish:
     runs-on: ubuntu-latest
