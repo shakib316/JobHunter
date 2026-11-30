@@ -500,7 +500,7 @@ def main():
         posted=x.get("date_posted","")
         try:
             age_days=(today-datetime.strptime(posted[:10],"%Y-%m-%d").date()).days
-            if age_days>30: return False
+            if age_days>10: return False
         except (TypeError,ValueError):
             pass
         return x["score"]>=50
@@ -510,7 +510,8 @@ def main():
         (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
         print("No candidates met the minimum 50/100 relevance threshold; preserving the last published snapshot.")
         return
-    enriched.sort(key=lambda x:(x["score"],"hyderabad" in x["location"].lower(),"remote" in x["location"].lower()),reverse=True)
+    # Freshness is the primary ordering key; relevance breaks ties.
+    enriched.sort(key=lambda x:(x.get("freshness_points",0),x["score"],"hyderabad" in x["location"].lower(),"remote" in x["location"].lower()),reverse=True)
     # Deduplicate on canonical URL and similar role+company.
     chosen=[]; seen=set()
     for x in enriched:
