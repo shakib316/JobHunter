@@ -257,8 +257,12 @@ def discover():
     provider_errors_global=[]
     backend_probe={"status":"pending","providers":primary_providers,"attempts":[]}
     def run_provider(provider, query):
-        if provider=="Bing RSS": return bing_rss_search(session,query,timeout=8)
-        return duckduckgo_html_search(session,query,timeout=8)
+        # Isolate HTTP sessions per worker; requests.Session is not guaranteed
+        # thread-safe when shared across concurrent provider calls.
+        local_session=requests.Session()
+        local_session.headers.update(HEADERS)
+        if provider=="Bing RSS": return bing_rss_search(local_session,query,timeout=8)
+        return duckduckgo_html_search(local_session,query,timeout=8)
     tasks=[]
     query_by_company={}
     for employer,_ in all_queries:
@@ -351,11 +355,12 @@ def discover():
             "provider_errors":errors[:6],"backends_tested":primary_providers})
     unique_coverage={norm_company(x["company"]):x for x in employer_coverage}
     employer_coverage=list(unique_coverage.values())
-    checked=sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable","partial"})
+    checked=len(employer_coverage)
+    companies_with_provider_errors=sum(1 for x in employer_coverage if x.get("provider_errors"))
     raw_seen=sum(x["results_seen"] for x in employer_coverage)
     providers_used=primary_providers
     health["Employer-by-employer search"]={"status":"ok" if checked==len(all_queries) and not provider_errors_global else "partial",
-        "companies_configured":len(all_queries),"companies_checked":checked,
+        "companies_configured":len(all_queries),"companies_checked":checked,"companies_with_provider_errors":companies_with_provider_errors,
         "companies_with_matches":sum(1 for x in employer_coverage if x["matching_jobs"]),
         "candidate_links":sum(x["matching_jobs"] for x in employer_coverage),
         "matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"raw_results_seen":raw_seen,
