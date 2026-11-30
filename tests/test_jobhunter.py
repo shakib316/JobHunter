@@ -2,7 +2,7 @@ import unittest
 
 from cybersecurity_job_hunter import (
     location_allowed, normalize_salary, search_queries,
-    employer_identity_matches, is_known_ats_host,
+    employer_identity_matches, is_known_ats_host, employer_host_matches,
 )
 
 
@@ -63,6 +63,11 @@ class EmployerDiscoveryIntegrityTests(unittest.TestCase):
         self.assertTrue(is_known_ats_host("company.myworkdayjobs.com"))
         self.assertTrue(is_known_ats_host("boards.greenhouse.io"))
         self.assertFalse(is_known_ats_host("himalayas.app"))
+
+    def test_official_employer_domains_match_structured_company(self):
+        self.assertTrue(employer_host_matches("careers.microsoft.com", "Microsoft Corporation"))
+        self.assertTrue(employer_host_matches("careers.spglobal.com", "S&P Global Inc."))
+        self.assertFalse(employer_host_matches("himalayas.app", "Microsoft Corporation"))
 
 if __name__ == "__main__":
     unittest.main()
