@@ -1,9 +1,9 @@
 {
   "project": "CyberJobHunter",
-  "generated_at": "2026-11-30 14:28 UTC",
-  "generated_at_iso": "2026-11-30T14:28:55.238140+00:00",
-  "total_candidates": 236,
-  "candidates_enriched": 236,
+  "generated_at": "2026-11-30 14:29 UTC",
+  "generated_at_iso": "2026-11-30T14:29:57.648613+00:00",
+  "total_candidates": 243,
+  "candidates_enriched": 243,
   "qualified_count": 46,
   "count": 15,
   "profile": {
@@ -47,8 +47,8 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DuckDuckGo HTML": 0
@@ -66,11 +66,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 7,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [],
@@ -106,11 +106,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [],
@@ -127,11 +127,11 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -187,8 +187,8 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DuckDuckGo HTML": 0
@@ -203,15 +203,15 @@
     {
       "company": "Check Point Software",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -267,11 +267,11 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -287,11 +287,11 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -310,8 +310,8 @@
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -327,11 +327,11 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -347,11 +347,11 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -366,12 +366,12 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 11,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "results_seen": 10,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
-        "Bing RSS": 11
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -387,8 +387,8 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
         "Bing RSS": 10
@@ -446,12 +446,12 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7
       },
       "provider_errors": [],
       "error": "",
@@ -486,12 +486,12 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 7,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7
       },
       "provider_errors": [],
       "error": "",
@@ -503,12 +503,12 @@
     {
       "company": "Securonix",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
         "Bing RSS": 10
@@ -527,8 +527,8 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
         "Bing RSS": 10
@@ -542,166 +542,6 @@
     },
     {
       "company": "Recorded Future",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DuckDuckGo HTML"
-      ]
-    },
-    {
-      "company": "Tenable",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 10,
-      "matching_jobs": 10,
-      "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DuckDuckGo HTML"
-      ]
-    },
-    {
-      "company": "Qualys",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 11,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 11
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DuckDuckGo HTML"
-      ]
-    },
-    {
-      "company": "Wiz",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
-      "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DuckDuckGo HTML"
-      ]
-    },
-    {
-      "company": "Akamai",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
-      "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DuckDuckGo HTML"
-      ]
-    },
-    {
-      "company": "Bitdefender",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
-      "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DuckDuckGo HTML"
-      ]
-    },
-    {
-      "company": "Trend Micro",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DuckDuckGo HTML"
-      ]
-    },
-    {
-      "company": "BlackBerry Cylance",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DuckDuckGo HTML"
-      ]
-    },
-    {
-      "company": "Cybereason",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
       "queries_attempted": 1,
@@ -721,7 +561,47 @@
       ]
     },
     {
-      "company": "eSentire",
+      "company": "Tenable",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
+    },
+    {
+      "company": "Qualys",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
+    },
+    {
+      "company": "Wiz",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
@@ -729,6 +609,126 @@
       "results_seen": 10,
       "candidate_links": 6,
       "matching_jobs": 6,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
+    },
+    {
+      "company": "Akamai",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
+    },
+    {
+      "company": "Bitdefender",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
+    },
+    {
+      "company": "Trend Micro",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
+    },
+    {
+      "company": "BlackBerry Cylance",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
+    },
+    {
+      "company": "Cybereason",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 9,
+      "matching_jobs": 9,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
+    },
+    {
+      "company": "eSentire",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
         "Bing RSS": 10
@@ -783,15 +783,15 @@
     {
       "company": "Dropzone AI",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -806,12 +806,12 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 9,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
-        "Bing RSS": 7
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -883,15 +883,15 @@
     {
       "company": "Stellar Cyber",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7
       },
       "provider_errors": [],
       "error": "",
@@ -943,6 +943,26 @@
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
+    },
+    {
+      "company": "Mindgard",
+      "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
@@ -961,34 +981,14 @@
       ]
     },
     {
-      "company": "Mindgard",
-      "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DuckDuckGo HTML"
-      ]
-    },
-    {
       "company": "Robust Intelligence",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
         "Bing RSS": 10
@@ -1006,12 +1006,12 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 9,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 10,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
-        "Bing RSS": 9
+        "Bing RSS": 10
       },
       "provider_errors": [],
       "error": "",
@@ -1023,12 +1023,12 @@
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "DuckDuckGo HTML": 0,
         "Bing RSS": 10
@@ -1043,18 +1043,20 @@
     {
       "company": "Deutsche Börse Group",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1074,9 +1076,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1096,9 +1098,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1110,17 +1112,17 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22UBS%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22UBS%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1133,16 +1135,16 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1162,9 +1164,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1176,7 +1178,7 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 9,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1184,9 +1186,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1206,9 +1208,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1228,9 +1230,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1239,20 +1241,20 @@
     {
       "company": "Sanofi",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1264,17 +1266,17 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22JLL%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22JLL%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1286,17 +1288,17 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 1,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 1,
+        "Bing RSS": 10,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Acumatica%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Acumatica%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1308,17 +1310,17 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 7,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Blackbaud%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Blackbaud%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1330,17 +1332,17 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Regeneron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Regeneron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1360,9 +1362,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Amgen%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Amgen%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1382,9 +1384,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Eli+Lilly%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Eli+Lilly%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1404,9 +1406,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Citizens+Financial+Group%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIE"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Citizens+Financial+Group%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIE",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1426,9 +1428,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Nationwide%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+S"
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Nationwide%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+S",
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1462,7 +1464,7 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 9,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1488,8 +1490,8 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
         "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
@@ -1503,15 +1505,15 @@
     {
       "company": "Marriott",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 7
       },
       "provider_errors": [
         "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
@@ -1528,12 +1530,12 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "DuckDuckGo HTML": 0
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
         "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
@@ -1558,9 +1560,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Agilent%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infos"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Agilent%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infos",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1569,20 +1571,20 @@
     {
       "company": "McDonald's",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22McDonald%27s%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22McDonald%27s%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1602,9 +1604,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Micron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Micron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1624,9 +1626,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Mattel%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Mattel%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1646,9 +1648,9 @@
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22S%26P+Global%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22S%26P+Global%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1661,16 +1663,16 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 7,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22State+Street%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22State+Street%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1679,20 +1681,20 @@
     {
       "company": "Wells Fargo",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Wells+Fargo%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+i"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Wells+Fargo%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+i",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1704,17 +1706,17 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 7,
+        "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Synchrony%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Synchrony%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1730,13 +1732,13 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Salesforce%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+in"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Salesforce%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+in",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1748,17 +1750,17 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Google%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Google%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1774,13 +1776,13 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Amazon%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Amazon%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1796,13 +1798,13 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Microsoft%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf"
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Microsoft%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf",
       "backends_tested": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1814,14 +1816,14 @@
       "query": "New Hyderabad GCCs",
       "status": "error",
       "results_seen": 20,
-      "matching_jobs": 2,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Read timed out. (read timeout=8)"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=new+GCC+Hyderabad+2026+cybersecurity+security+engineer+SIEM+SOAR+jobs (Caused by ",
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Hyderabad+global+capability+centre+expansion+information+security+careers+2026 (C"
       ],
       "backends_tested": [
         "Bing RSS",
@@ -1832,14 +1834,14 @@
       "query": "New Hyderabad GCCs",
       "status": "error",
       "results_seen": 20,
-      "matching_jobs": 2,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Read timed out. (read timeout=8)"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=new+GCC+Hyderabad+2026+cybersecurity+security+engineer+SIEM+SOAR+jobs (Caused by ",
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Hyderabad+global+capability+centre+expansion+information+security+careers+2026 (C"
       ],
       "backends_tested": [
         "Bing RSS",
@@ -1869,11 +1871,11 @@
       "results_seen": 10,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Delhi+NCR+Gurgaon+Gurugram+Noida+GCC+security+operations+SIEM+SOAR+detection+care"
       ],
       "backends_tested": [
         "Bing RSS",
@@ -1884,7 +1886,7 @@
       "query": "Hyderabad discovery",
       "status": "error",
       "results_seen": 10,
-      "matching_jobs": 1,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DuckDuckGo HTML": 0
@@ -1901,7 +1903,7 @@
       "query": "Pan-India discovery",
       "status": "error",
       "results_seen": 10,
-      "matching_jobs": 1,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DuckDuckGo HTML": 0
@@ -1945,11 +1947,12 @@
     "Employer-by-employer search": {
       "status": "partial",
       "companies_configured": 85,
-      "companies_checked": 61,
-      "companies_with_matches": 48,
-      "candidate_links": 187,
-      "matching_jobs": 187,
-      "raw_results_seen": 805,
+      "companies_checked": 85,
+      "companies_with_provider_errors": 35,
+      "companies_with_matches": 49,
+      "candidate_links": 189,
+      "matching_jobs": 189,
+      "raw_results_seen": 817,
       "providers_used": [
         "Bing RSS",
         "DuckDuckGo HTML"
@@ -1959,7 +1962,7 @@
         "DuckDuckGo HTML"
       ],
       "provider_result_counts": {
-        "Bing RSS": 869,
+        "Bing RSS": 880,
         "DuckDuckGo HTML": 0
       },
       "backend_probe": {
@@ -1969,22 +1972,22 @@
           "DuckDuckGo HTML"
         ],
         "provider_result_counts": {
-          "Bing RSS": 869,
+          "Bing RSS": 880,
           "DuckDuckGo HTML": 0
         },
         "provider_errors": [
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22UBS%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22JLL%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Acumatica%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Blackbaud%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+          "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Wells+Fargo%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+i",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Google%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Micron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Mattel%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22State+Street%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Synchrony%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22McDonald%27s%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22S%26P+Global%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Agilent%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infos",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Salesforce%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+in",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Amazon%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
         ],
         "note": "Both independent providers are attempted for every employer and broad query."
       },
@@ -1992,16 +1995,16 @@
     },
     "Employer metasearch": {
       "status": "partial",
-      "raw_results_seen": 805,
-      "candidate_links": 187,
-      "matching_jobs": 187,
+      "raw_results_seen": 817,
+      "candidate_links": 189,
+      "matching_jobs": 189,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
         "DuckDuckGo HTML"
       ],
       "provider_result_counts": {
-        "Bing RSS": 869,
+        "Bing RSS": 880,
         "DuckDuckGo HTML": 0
       },
       "backend_probe": {
@@ -2011,22 +2014,22 @@
           "DuckDuckGo HTML"
         ],
         "provider_result_counts": {
-          "Bing RSS": 869,
+          "Bing RSS": 880,
           "DuckDuckGo HTML": 0
         },
         "provider_errors": [
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22UBS%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22JLL%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Acumatica%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
-          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Blackbaud%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+          "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Wells+Fargo%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+i",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Google%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Micron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Mattel%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22State+Street%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Synchrony%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22McDonald%27s%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22S%26P+Global%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Agilent%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infos",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Salesforce%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+in",
+          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Amazon%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
         ],
         "note": "Both independent providers are attempted for every employer and broad query."
       }
@@ -2035,7 +2038,7 @@
       "status": "partial",
       "queries_attempted": 6,
       "raw_results_seen": 80,
-      "matching_jobs": 6,
+      "matching_jobs": 4,
       "providers_used": [
         "Bing RSS",
         "DuckDuckGo HTML"
