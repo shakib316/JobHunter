@@ -1,10 +1,10 @@
 {
   "project": "CyberJobHunter",
-  "generated_at": "2026-11-30 14:32 UTC",
-  "generated_at_iso": "2026-11-30T14:32:51.850625+00:00",
-  "total_candidates": 390,
-  "candidates_enriched": 390,
-  "qualified_count": 51,
+  "generated_at": "2026-11-30 14:34 UTC",
+  "generated_at_iso": "2026-11-30T14:34:58.253072+00:00",
+  "total_candidates": 411,
+  "candidates_enriched": 411,
+  "qualified_count": 53,
   "count": 15,
   "profile": {
     "title": "Security Engineer",
@@ -45,13 +45,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -66,11 +66,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 12,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 15,
+      "candidate_links": 11,
+      "matching_jobs": 11,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -83,15 +83,15 @@
     {
       "company": "Microsoft Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -126,9 +126,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 17,
+      "candidate_links": 15,
+      "matching_jobs": 15,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -145,13 +145,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 13,
+      "matching_jobs": 13,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -165,13 +165,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -186,7 +186,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
+      "results_seen": 16,
       "candidate_links": 9,
       "matching_jobs": 9,
       "provider_result_counts": {
@@ -223,15 +223,15 @@
     {
       "company": "IBM Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -242,66 +242,6 @@
     },
     {
       "company": "Zscaler",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 7,
-      "matching_jobs": 7,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Vectra AI",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 16,
-      "candidate_links": 9,
-      "matching_jobs": 9,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "CyberArk",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 14,
-      "matching_jobs": 14,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Okta",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
@@ -321,14 +261,14 @@
       ]
     },
     {
-      "company": "Cloudflare",
+      "company": "Vectra AI",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 16,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -341,7 +281,7 @@
       ]
     },
     {
-      "company": "Proofpoint",
+      "company": "CyberArk",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
@@ -361,12 +301,12 @@
       ]
     },
     {
-      "company": "Trellix",
+      "company": "Okta",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
+      "results_seen": 16,
       "candidate_links": 6,
       "matching_jobs": 6,
       "provider_result_counts": {
@@ -381,17 +321,77 @@
       ]
     },
     {
-      "company": "Sophos",
+      "company": "Cloudflare",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 15,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Proofpoint",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 12,
+      "matching_jobs": 12,
+      "provider_result_counts": {
+        "Bing RSS": 10,
         "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Trellix",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 11,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 11,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Sophos",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -405,13 +405,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 16,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "queries_with_results": 1,
+      "results_seen": 9,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -426,9 +426,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 16,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -445,30 +445,10 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "ReliaQuest",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 17,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -481,27 +461,7 @@
       ]
     },
     {
-      "company": "Exabeam",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 6,
-      "matching_jobs": 6,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Securonix",
+      "company": "ReliaQuest",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
@@ -521,14 +481,54 @@
       ]
     },
     {
+      "company": "Exabeam",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Securonix",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
       "company": "Abnormal Security",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 16,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 17,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -565,13 +565,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 16,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -582,6 +582,26 @@
     },
     {
       "company": "Qualys",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 18,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 11,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Wiz",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
@@ -601,34 +621,14 @@
       ]
     },
     {
-      "company": "Wiz",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 9,
-      "matching_jobs": 9,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
       "company": "Akamai",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 0
@@ -645,13 +645,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 11,
-      "matching_jobs": 11,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -665,13 +665,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -686,11 +686,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 13,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -705,13 +705,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -725,13 +725,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -747,8 +747,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 17,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -786,11 +786,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 16,
+      "results_seen": 14,
       "candidate_links": 6,
       "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -806,11 +806,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 13,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -827,8 +827,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 17,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -843,15 +843,15 @@
     {
       "company": "Prophet Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -863,15 +863,15 @@
     {
       "company": "Radiant Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -885,13 +885,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -906,7 +906,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 16,
+      "results_seen": 15,
       "candidate_links": 10,
       "matching_jobs": 10,
       "provider_result_counts": {
@@ -933,8 +933,10 @@
         "Bing RSS": 10,
         "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error decoding response body > request or response body error > operation timed out"
+      ],
+      "error": "Google Search: error decoding response body > request or response body error > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -943,15 +945,15 @@
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
+        "Bing RSS": 9,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -967,8 +969,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 17,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -985,13 +987,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1006,11 +1008,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 16,
+      "candidate_links": 14,
+      "matching_jobs": 14,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 9,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1023,12 +1025,12 @@
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 0
@@ -1065,13 +1067,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 16,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1087,8 +1089,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 16,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1103,15 +1105,15 @@
     {
       "company": "UBS",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 13,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
+        "Bing RSS": 7,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1147,8 +1149,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 16,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1165,13 +1167,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1186,7 +1188,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
+      "results_seen": 16,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -1223,15 +1225,15 @@
     {
       "company": "Sanofi",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1246,11 +1248,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
+      "results_seen": 12,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1263,14 +1265,14 @@
     {
       "company": "Acumatica",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 8,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 1,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1285,13 +1287,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1303,18 +1305,20 @@
     {
       "company": "Regeneron",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
+        "Bing RSS": 7,
+        "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error decoding response body > request or response body error > operation timed out"
+      ],
+      "error": "Google Search: error decoding response body > request or response body error > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1363,12 +1367,12 @@
     {
       "company": "Citizens Financial Group",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 17,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1385,13 +1389,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1403,12 +1407,12 @@
     {
       "company": "HCA Healthcare",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 15,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1423,12 +1427,12 @@
     {
       "company": "Western Union",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1463,30 +1467,10 @@
     {
       "company": "Marriott",
       "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "DAZN",
-      "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
+      "results_seen": 17,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -1501,16 +1485,16 @@
       ]
     },
     {
-      "company": "Agilent",
+      "company": "DAZN",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 11,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1521,7 +1505,7 @@
       ]
     },
     {
-      "company": "McDonald's",
+      "company": "Agilent",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
@@ -1541,17 +1525,37 @@
       ]
     },
     {
+      "company": "McDonald's",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
       "company": "Micron",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1566,9 +1570,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 15,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1583,15 +1587,15 @@
     {
       "company": "S&P Global",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1607,8 +1611,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 14,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 7,
         "Google Search": 7
@@ -1623,14 +1627,14 @@
     {
       "company": "Wells Fargo",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 17,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1645,13 +1649,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1666,9 +1670,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 17,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1682,6 +1686,46 @@
     },
     {
       "company": "Google",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Amazon",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Microsoft",
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
@@ -1699,46 +1743,6 @@
         "Bing RSS",
         "Google Search"
       ]
-    },
-    {
-      "company": "Amazon",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Microsoft",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
     }
   ],
   "broad_search_coverage": [
@@ -1746,7 +1750,7 @@
       "query": "New Hyderabad GCCs",
       "status": "match",
       "results_seen": 34,
-      "matching_jobs": 4,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1761,7 +1765,7 @@
       "query": "New Hyderabad GCCs",
       "status": "match",
       "results_seen": 34,
-      "matching_jobs": 4,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1774,12 +1778,12 @@
     },
     {
       "query": "Delhi NCR discovery",
-      "status": "match",
-      "results_seen": 17,
-      "matching_jobs": 1,
+      "status": "results_filtered_out",
+      "results_seen": 10,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "backends_tested": [
@@ -1790,11 +1794,11 @@
     {
       "query": "Delhi NCR GCC discovery",
       "status": "results_filtered_out",
-      "results_seen": 10,
+      "results_seen": 17,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "backends_tested": [
@@ -1820,11 +1824,11 @@
     {
       "query": "Pan-India discovery",
       "status": "match",
-      "results_seen": 17,
-      "matching_jobs": 2,
+      "results_seen": 10,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "backends_tested": [
@@ -1861,14 +1865,14 @@
       "note": "Direct Hyderabad listings are re-fetched and enriched each scheduled run."
     },
     "Employer-by-employer search": {
-      "status": "ok",
+      "status": "partial",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_provider_errors": 0,
-      "companies_with_matches": 66,
-      "candidate_links": 330,
-      "matching_jobs": 330,
-      "raw_results_seen": 1146,
+      "companies_with_provider_errors": 2,
+      "companies_with_matches": 68,
+      "candidate_links": 358,
+      "matching_jobs": 358,
+      "raw_results_seen": 1143,
       "providers_used": [
         "Bing RSS",
         "Google Search"
@@ -1878,8 +1882,8 @@
         "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 880,
-        "Google Search": 434
+        "Bing RSS": 874,
+        "Google Search": 406
       },
       "backend_probe": {
         "status": "ok",
@@ -1888,27 +1892,29 @@
           "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 880,
-          "Google Search": 434
+          "Bing RSS": 874,
+          "Google Search": 406
         },
-        "provider_errors": [],
+        "provider_errors": [
+          "Google Search: error decoding response body > request or response body error > operation timed out"
+        ],
         "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       },
       "note": "Bing RSS and Google Search are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
     },
     "Employer metasearch": {
-      "status": "ok",
-      "raw_results_seen": 1146,
-      "candidate_links": 330,
-      "matching_jobs": 330,
+      "status": "partial",
+      "raw_results_seen": 1143,
+      "candidate_links": 358,
+      "matching_jobs": 358,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
         "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 880,
-        "Google Search": 434
+        "Bing RSS": 874,
+        "Google Search": 406
       },
       "backend_probe": {
         "status": "ok",
@@ -1917,17 +1923,19 @@
           "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 880,
-          "Google Search": 434
+          "Bing RSS": 874,
+          "Google Search": 406
         },
-        "provider_errors": [],
+        "provider_errors": [
+          "Google Search: error decoding response body > request or response body error > operation timed out"
+        ],
         "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       }
     },
     "Broad market discovery": {
       "status": "ok",
       "queries_attempted": 6,
-      "raw_results_seen": 129,
+      "raw_results_seen": 122,
       "matching_jobs": 13,
       "providers_used": [
         "Bing RSS",
@@ -2050,6 +2058,62 @@
       "application_link_verified": true,
       "employer_verification_status": "Official employer posting verified (structured vacancy + matching hiring organisation)",
       "source_label": "Employer careers",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Senior Anti-Piracy Specialist - India - Hyderabad | DAZN Careers",
+      "url": "https://careers.dazn.com/postings/5f8fdea6-2df5-44a6-8417-fb47c39ae91b",
+      "snippet": "If you want to be responsible for supporting the strategic vision, adding value to the development of the enterprise risk strategy and orchestrate the maturity of risk management in support of our Information Security Risk and IT Risk Management program then apply to join our GRC department today.",
+      "target_employer": "DAZN",
+      "search_query": "\"DAZN\" (security OR cybersecurity OR \"information security\" OR infosec OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR \"security operations\" OR \"detection engineer\" OR \"cloud security\" OR IAM OR \"incident response\" OR \"threat detection\" OR DevSecOps OR \"product security\" OR \"application security\") (Hyderabad OR India OR remote) (jobs OR careers)",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Employer search",
+      "search_providers": [
+        "Bing RSS",
+        "Google Search"
+      ],
+      "company": "DAZN",
+      "location": "Hyderabad Knowledge city,, TSIIC, Raidurg,, IN",
+      "description": "Senior Anti-Piracy Specialist Department: 61-543 - Technology Operations - Technology Governance Employment Type: Permanent - Full Time Location: India - Hyderabad Reporting To: anil Aal Description Are you ready to take the challenge to be involved among the…",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [],
+      "salary": "Not disclosed",
+      "employment_type": "FULL_TIME",
+      "experience": "Not specified",
+      "date_posted": "2026-09-11",
+      "valid_through": "Not specified",
+      "apply_url": "https://careers.dazn.com/postings/5f8fdea6-2df5-44a6-8417-fb47c39ae91b",
+      "source_url": "https://careers.dazn.com/postings/5f8fdea6-2df5-44a6-8417-fb47c39ae91b",
+      "source_name": "Employer search",
+      "source_domain": "careers.dazn.com",
+      "page_status": "Structured JobPosting found; check closing date",
+      "structured_jobposting_found": true,
+      "verification_note": "Structured JobPosting metadata was found. Employer identity and vacancy dates are checked separately.",
+      "structured_hiring_organization": "DAZN",
+      "structured_employer_match": true,
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 51,
+      "relevance_tier": "Tier 3 · Stretch opportunity",
+      "fit_reasons": [
+        "Preferred Hyderabad location",
+        "Employer belongs to the configured target list",
+        "Official employer vacancy independently verified"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "DAZN",
+      "watchlist_company": false,
+      "employer_verified": true,
+      "application_link_verified": true,
+      "employer_verification_status": "Official employer posting verified (structured vacancy + matching hiring organisation)",
+      "source_label": "Employer search",
       "location_eligible": true,
       "active_status_check": "not_confirmed_active",
       "dashboard_eligible": true,
@@ -2368,61 +2432,71 @@
       "exclusion_reason": ""
     },
     {
-      "title": "Application & Cloud Security Lead in Multiple Locations | S&P ...",
-      "url": "https://careers.spglobal.com/jobs/329736?lang=en-us",
-      "snippet": "Partner with engineering, product, architecture, cloud, and business teams to embed security requirements into solution design, development, deployment, and operations.",
-      "target_employer": "Hyderabad discovery",
-      "search_query": "Hyderabad security engineer cloud security SIEM SOAR jobs",
+      "title": "SOC Analyst – Security Operations Center at Mattel, Inc ...",
+      "url": "https://in.linkedin.com/jobs/view/soc-analyst-–-security-operations-center-at-mattel-inc-4493620905",
+      "snippet": "Nov 23, 2026 · Monitor security alerts and events from SIEM, EDR, cloud security, email security, and network security platforms. Perform alert triage and initial investigation to determine severity,...",
+      "target_employer": "Mattel",
+      "search_query": "\"Mattel\" (security OR cybersecurity OR \"information security\" OR infosec OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR \"security operations\" OR \"detection engineer\" OR \"cloud security\" OR IAM OR \"incident response\" OR \"threat detection\" OR DevSecOps OR \"product security\" OR \"application security\") (Hyderabad OR India OR remote) (jobs OR careers)",
       "api_location": "Not specified",
       "search_query_location": "India priority; full page location check",
-      "discovery_source": "Broad search",
+      "discovery_source": "Employer search",
       "search_providers": [
         "Bing RSS",
         "Google Search"
       ],
-      "company": "S&P Global",
-      "location": "Hyderabad, Telangāna, India, Gurgaon, Haryāna, Mumbai, Mahārāshtra",
-      "description": "About the Role: Grade Level (for internal use): 11 Role Summary The Application & Cloud Security Lead will serve as a key security leader within the S&P Global Energy Division BISO team, responsible for coordinating security initiatives across application…",
-      "responsibilities": [
-        "UNAVAILABLE"
-      ],
-      "requirements": [
-        "UNAVAILABLE"
-      ],
+      "company": "Employer not verified",
+      "location": "Hyderabad",
+      "description": "Nov 23, 2026 · Monitor security alerts and events from SIEM, EDR, cloud security, email security, and network security platforms. Perform alert triage and initial investigation to determine severity,...",
+      "responsibilities": [],
+      "requirements": [],
       "skills": [
-        "cloud security"
+        "Chronicle",
+        "Splunk",
+        "SIEM",
+        "Microsoft Sentinel",
+        "CrowdStrike",
+        "detection rules",
+        "incident response",
+        "vulnerability management",
+        "cloud security",
+        "threat hunting",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Python",
+        "EDR",
+        "XDR"
       ],
       "salary": "Not disclosed",
-      "employment_type": "FULL_TIME",
+      "employment_type": "Not specified",
       "experience": "Not specified",
-      "date_posted": "2026-07-08",
-      "valid_through": "2027-07-08T07:04:58.000Z",
-      "apply_url": "https://careers.spglobal.com/jobs/329736?lang=en-us",
-      "source_url": "https://careers.spglobal.com/jobs/329736?lang=en-us",
-      "source_name": "Broad search",
-      "source_domain": "careers.spglobal.com",
-      "page_status": "Structured JobPosting found; check closing date",
-      "structured_jobposting_found": true,
-      "verification_note": "Structured JobPosting metadata was found. Employer identity and vacancy dates are checked separately.",
-      "structured_hiring_organization": "S&P Global",
-      "structured_employer_match": false,
+      "date_posted": "2026-11-02",
+      "valid_through": "Not specified",
+      "apply_url": "https://in.linkedin.com/jobs/view/soc-analyst-–-security-operations-center-at-mattel-inc-4493620905",
+      "source_url": "https://in.linkedin.com/jobs/view/soc-analyst-–-security-operations-center-at-mattel-inc-4493620905",
+      "source_name": "Employer search",
+      "source_domain": "in.linkedin.com",
+      "page_status": "HTTP 200; vacancy not independently verified",
+      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
       "experience_fit": "Not specified",
       "freshness_points": 0,
-      "score": 57,
-      "relevance_tier": "Tier 2 · Adjacent match",
+      "score": 78,
+      "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
+        "Direct SIEM/SOAR platform alignment",
+        "Detection, investigation and response engineering alignment",
         "Preferred Hyderabad location",
-        "Employer belongs to the configured target list"
+        "Search was run for a configured target; employer identity still needs confirmation"
       ],
       "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "Tracked company",
+      "company_tracking": "Tracked target · employer unverified",
       "tracked_company": true,
-      "tracked_company_name": "S&P Global",
-      "watchlist_company": true,
+      "tracked_company_name": "Mattel",
+      "watchlist_company": false,
       "employer_verified": false,
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
-      "source_label": "Broad search",
+      "source_label": "Employer search",
       "location_eligible": true,
       "active_status_check": "not_confirmed_active",
       "dashboard_eligible": true,
@@ -2521,11 +2595,74 @@
       "exclusion_reason": ""
     },
     {
-      "title": "CyberArk Tutorial 2026: Complete Guide to PAM ... - MindMajix",
-      "url": "https://mindmajix.com/cyberark-tutorial",
-      "snippet": "Nov 16, 2026 · According to 6figr, CyberArk and IAM engineers in India can get paid around 10-23 LPA, and experienced individuals can command an even higher package. In this CyberArk tutorial, we will learn from core concepts to hands-on configuration.",
-      "target_employer": "CyberArk",
-      "search_query": "\"CyberArk\" (security OR cybersecurity OR \"information security\" OR infosec OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR \"security operations\" OR \"detection engineer\" OR \"cloud security\" OR IAM OR \"incident response\" OR \"threat detection\" OR DevSecOps OR \"product security\" OR \"application security\") (Hyderabad OR India OR remote) (jobs OR careers)",
+      "title": "Securonix - LinkedIn",
+      "url": "https://www.linkedin.com/company/securonix",
+      "snippet": "Our Unified Defense SIEM combines SIEM, UEBA, SOAR, TIP, and TDIR in a single cloud-native platform that helps security teams detect threats faster, investigate with context, and respond with...",
+      "target_employer": "Securonix",
+      "search_query": "\"Securonix\" (security OR cybersecurity OR \"information security\" OR infosec OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR \"security operations\" OR \"detection engineer\" OR \"cloud security\" OR IAM OR \"incident response\" OR \"threat detection\" OR DevSecOps OR \"product security\" OR \"application security\") (Hyderabad OR India OR remote) (jobs OR careers)",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Employer search",
+      "search_providers": [
+        "Bing RSS",
+        "Google Search"
+      ],
+      "company": "Employer not verified",
+      "location": "New Delhi",
+      "description": "Securonix | 76,285 followers on LinkedIn. Breach Ready. Board Ready. AI-Powered. | Securonix is transforming how security operations are delivered, measured, and scaled. Our Unified Defense SIEM combines SIEM, UEBA, SOAR, TIP, and TDIR in a single…",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "SOAR",
+        "SIEM",
+        "CrowdStrike",
+        "NG SIEM",
+        "incident response",
+        "cloud security",
+        "threat hunting",
+        "AWS",
+        "Python"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "Not specified",
+      "date_posted": "Not specified",
+      "valid_through": "Not specified",
+      "apply_url": "https://www.linkedin.com/company/securonix",
+      "source_url": "https://www.linkedin.com/company/securonix",
+      "source_name": "Employer search",
+      "source_domain": "www.linkedin.com",
+      "page_status": "HTTP 200; vacancy not independently verified",
+      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 49,
+      "relevance_tier": "Tier 3 · Stretch opportunity",
+      "fit_reasons": [
+        "Direct SIEM/SOAR platform alignment",
+        "Detection, investigation and response engineering alignment",
+        "Search was run for a configured target; employer identity still needs confirmation"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked target · employer unverified",
+      "tracked_company": true,
+      "tracked_company_name": "Securonix",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer search",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Fortifying the future of Security for AI: Cisco Announces ...",
+      "url": "https://blogs.cisco.com/news/fortifying-the-future-of-security-for-ai-cisco-announces-intent-to-acquire-robust-intelligence",
+      "snippet": "Aug 26, 2024 · Cisco announces a significant step in securing the AI-driven enterprise with intent to acquire Robust Intelligence, Inc., a trailblazing company at the forefront of AI security solutions.",
+      "target_employer": "Robust Intelligence",
+      "search_query": "\"Robust Intelligence\" (security OR cybersecurity OR \"information security\" OR infosec OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR \"security operations\" OR \"detection engineer\" OR \"cloud security\" OR IAM OR \"incident response\" OR \"threat detection\" OR DevSecOps OR \"product security\" OR \"application security\") (Hyderabad OR India OR remote) (jobs OR careers)",
       "api_location": "Not specified",
       "search_query_location": "India priority; full page location check",
       "discovery_source": "Employer search",
@@ -2535,39 +2672,36 @@
       ],
       "company": "Employer not verified",
       "location": "Hyderabad",
-      "description": "Nov 16, 2026 · According to 6figr, CyberArk and IAM engineers in India can get paid around 10-23 LPA, and experienced individuals can command an even higher package. In this CyberArk tutorial, we will learn from core concepts to hands-on configuration.",
+      "description": "Aug 26, 2024 · Cisco announces a significant step in securing the AI-driven enterprise with intent to acquire Robust Intelligence, Inc., a trailblazing company at the forefront of AI security solutions.",
       "responsibilities": [],
       "requirements": [],
       "skills": [
-        "cloud infrastructure",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Python"
+        "Splunk"
       ],
       "salary": "Not disclosed",
       "employment_type": "Not specified",
       "experience": "Not specified",
-      "date_posted": "Not specified",
+      "date_posted": "2024-08-26",
       "valid_through": "Not specified",
-      "apply_url": "https://mindmajix.com/cyberark-tutorial",
-      "source_url": "https://mindmajix.com/cyberark-tutorial",
+      "apply_url": "https://blogs.cisco.com/news/fortifying-the-future-of-security-for-ai-cisco-announces-intent-to-acquire-robust-intelligence",
+      "source_url": "https://blogs.cisco.com/news/fortifying-the-future-of-security-for-ai-cisco-announces-intent-to-acquire-robust-intelligence",
       "source_name": "Employer search",
-      "source_domain": "mindmajix.com",
+      "source_domain": "blogs.cisco.com",
       "page_status": "HTTP 200; vacancy not independently verified",
       "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
       "experience_fit": "Not specified",
       "freshness_points": 0,
-      "score": 53,
-      "relevance_tier": "Tier 2 · Adjacent match",
+      "score": 41,
+      "relevance_tier": "Tier 3 · Stretch opportunity",
       "fit_reasons": [
+        "Direct SIEM/SOAR platform alignment",
         "Preferred Hyderabad location",
         "Search was run for a configured target; employer identity still needs confirmation"
       ],
       "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
       "company_tracking": "Tracked target · employer unverified",
       "tracked_company": true,
-      "tracked_company_name": "CyberArk",
+      "tracked_company_name": "Robust Intelligence",
       "watchlist_company": false,
       "employer_verified": false,
       "application_link_verified": false,
@@ -2622,61 +2756,6 @@
       "company_tracking": "Tracked company",
       "tracked_company": true,
       "tracked_company_name": "DAZN",
-      "watchlist_company": false,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "Employer search",
-      "location_eligible": true,
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
-      "title": "Careers in Technology | Group Infrastructure | HSBC",
-      "url": "https://www.hsbc.com/careers/technology",
-      "snippet": "Oct 9, 2026 · Tomorrow’s bank is digital, and we’re looking for innovative and creative software engineers, data analysts, solutions architects and cyber security specialists to help us deliver the next generation of digital banking.",
-      "target_employer": "HSBC",
-      "search_query": "\"HSBC\" (security OR cybersecurity OR \"information security\" OR infosec OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR \"security operations\" OR \"detection engineer\" OR \"cloud security\" OR IAM OR \"incident response\" OR \"threat detection\" OR DevSecOps OR \"product security\" OR \"application security\") (Hyderabad OR India OR remote) (jobs OR careers)",
-      "api_location": "Not specified",
-      "search_query_location": "India priority; full page location check",
-      "discovery_source": "Employer search",
-      "search_providers": [
-        "Bing RSS",
-        "Google Search"
-      ],
-      "company": "HSBC",
-      "location": "Hyderabad",
-      "description": "Oct 9, 2026 · Tomorrow’s bank is digital, and we’re looking for innovative and creative software engineers, data analysts, solutions architects and cyber security specialists to help us deliver the next generation of digital banking.",
-      "responsibilities": [],
-      "requirements": [],
-      "skills": [
-        "incident response"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "Not specified",
-      "experience": "Not specified",
-      "date_posted": "Not specified",
-      "valid_through": "Not specified",
-      "apply_url": "https://www.hsbc.com/careers/technology",
-      "source_url": "https://www.hsbc.com/careers/technology",
-      "source_name": "Employer search",
-      "source_domain": "www.hsbc.com",
-      "page_status": "HTTP 200; vacancy not independently verified",
-      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
-      "experience_fit": "Not specified",
-      "freshness_points": 0,
-      "score": 37,
-      "relevance_tier": "Tier 3 · Stretch opportunity",
-      "fit_reasons": [
-        "Detection, investigation and response engineering alignment",
-        "Preferred Hyderabad location",
-        "Employer belongs to the configured target list"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "Tracked company",
-      "tracked_company": true,
-      "tracked_company_name": "HSBC",
       "watchlist_company": false,
       "employer_verified": false,
       "application_link_verified": false,
@@ -2973,68 +3052,6 @@
       "exclusion_reason": ""
     },
     {
-      "title": "TC-CS-CDR-SIEM SOAR Platform Engineer-Senior (Big4jobs)",
-      "url": "https://www.jobaaj.com/job/ey-big4job-tc-cs-cdr-siem-soar-platform-engineer-senior-hyderabad-tg-india-5-to-10-years-1861135",
-      "snippet": "SIEM SOAR/Platform Engineer The ideal candidate will have extensive experience with Palo Alto Cortex XSOAR (formerly Demisto) and a strong background in security automation and orchestration.",
-      "target_employer": "Hyderabad discovery",
-      "search_query": "Hyderabad security engineer cloud security SIEM SOAR jobs",
-      "api_location": "Not specified",
-      "search_query_location": "India priority; full page location check",
-      "discovery_source": "Broad search",
-      "search_providers": [
-        "Bing RSS",
-        "Google Search"
-      ],
-      "company": "Employer not verified",
-      "location": "Hyderabad",
-      "description": "You can apply now for TC-CS-CDR-SIEM SOAR Platform Engineer-Senior Job at Hyderabad, TG, India and explore the world of opportunities with Jobaaj. Only thing required is having expreience in IT / Software Development & Related and easily target good salary in…",
-      "responsibilities": [],
-      "requirements": [],
-      "skills": [
-        "SOAR",
-        "SIEM",
-        "incident response",
-        "cloud security",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Python"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "Not specified",
-      "experience": "Not specified",
-      "date_posted": "Not specified",
-      "valid_through": "Not specified",
-      "apply_url": "https://www.jobaaj.com/job/ey-big4job-tc-cs-cdr-siem-soar-platform-engineer-senior-hyderabad-tg-india-5-to-10-years-1861135",
-      "source_url": "https://www.jobaaj.com/job/ey-big4job-tc-cs-cdr-siem-soar-platform-engineer-senior-hyderabad-tg-india-5-to-10-years-1861135",
-      "source_name": "Broad search",
-      "source_domain": "www.jobaaj.com",
-      "page_status": "HTTP 200; vacancy not independently verified",
-      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
-      "experience_fit": "Not specified",
-      "freshness_points": 0,
-      "score": 84,
-      "relevance_tier": "Tier 1 · Strong match",
-      "fit_reasons": [
-        "Direct SIEM/SOAR platform alignment",
-        "Detection, investigation and response engineering alignment",
-        "Preferred Hyderabad location"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "External discovery",
-      "tracked_company": false,
-      "tracked_company_name": "",
-      "watchlist_company": false,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "Broad search",
-      "location_eligible": true,
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
       "title": "Cloud Infrastructure Security Engineer",
       "url": "https://himalayas.app/companies/bjak/jobs/cloud-infrastructure-security-engineer-5216619808",
       "snippet": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role Protect BJAK's cloud environments, networks, compute platforms, and core infrastructure across AWS and GCP. Strengthen configuration, access controls, monitoring, resilience, and technology risk management. What You Will Build Design and maintain security controls across AWS and GCP infrastructure, networks, compute, storage, and platform services. Review cloud configurations and infrastructure changes for misconfigurations, excessive permissions, exposure, and resilience risks. Manage IAM, privileged access, network segmentation, encryption, key management, secrets, and secure connectivity. Improve cloud security monitoring, logging, alerting, threat detection, and incident response. Own cloud and infrastructure controls for SC TRM and BNM RMiT, including evidence, testing, remediation, and audit support. Automate security checks and infrastructure guardrails using infrastructure-as-code and scripting tools. Improve vulnerability management, backup, recovery, business continuity, and secure operations with engineering teams. What We Look For Degree in Computer Science, IT, Cybersecurity, or related field, or equivalent experience. 3+ years in cloud, infrastructure, systems, or security engineering. Experience implementing and owning SC TRM and BNM RMiT controls for cloud and technology infrastructure. Hands-on experience securing AWS and GCP environments and cloud-native architectures. Strong knowledge of IAM, networking, firewalls, encryption, key management, hardening, and cloud security posture management. Experience with infrastructure as code, automation, vulnerability scanning, logging, and incident response. Strong troubleshooting and communication skills across platform, application, and compliance teams. Language English is our main working language across global teams. Strong English communication is required. Originally posted on Himalayas",
@@ -3222,10 +3239,10 @@
       "Bing RSS",
       "Google Search"
     ],
-    "verified_employer_postings": 2,
-    "tracked_employer_candidates": 11,
-    "published_verified_employer_postings": 2,
-    "published_tracked_employer_postings": 10
+    "verified_employer_postings": 3,
+    "tracked_employer_candidates": 13,
+    "published_verified_employer_postings": 3,
+    "published_tracked_employer_postings": 11
   },
   "disclaimer": "Employer searches use two independent providers per query. Only a fetched individual vacancy with structured JobPosting metadata and a matching hiring organisation is marked employer-verified. Search results and job-board listings remain leads, not confirmed vacancies.",
   "run_status": "completed"

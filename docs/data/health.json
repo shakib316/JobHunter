@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 14:32 UTC",
+  "generated_at": "2026-11-30 14:34 UTC",
   "source_health": {
     "RemoteOK": {
       "status": "ok",
@@ -28,14 +28,14 @@
       "note": "Direct Hyderabad listings are re-fetched and enriched each scheduled run."
     },
     "Employer-by-employer search": {
-      "status": "ok",
+      "status": "partial",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_provider_errors": 0,
-      "companies_with_matches": 66,
-      "candidate_links": 330,
-      "matching_jobs": 330,
-      "raw_results_seen": 1146,
+      "companies_with_provider_errors": 2,
+      "companies_with_matches": 68,
+      "candidate_links": 358,
+      "matching_jobs": 358,
+      "raw_results_seen": 1143,
       "providers_used": [
         "Bing RSS",
         "Google Search"
@@ -45,8 +45,8 @@
         "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 880,
-        "Google Search": 434
+        "Bing RSS": 874,
+        "Google Search": 406
       },
       "backend_probe": {
         "status": "ok",
@@ -55,27 +55,29 @@
           "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 880,
-          "Google Search": 434
+          "Bing RSS": 874,
+          "Google Search": 406
         },
-        "provider_errors": [],
+        "provider_errors": [
+          "Google Search: error decoding response body > request or response body error > operation timed out"
+        ],
         "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       },
       "note": "Bing RSS and Google Search are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
     },
     "Employer metasearch": {
-      "status": "ok",
-      "raw_results_seen": 1146,
-      "candidate_links": 330,
-      "matching_jobs": 330,
+      "status": "partial",
+      "raw_results_seen": 1143,
+      "candidate_links": 358,
+      "matching_jobs": 358,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
         "Google Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 880,
-        "Google Search": 434
+        "Bing RSS": 874,
+        "Google Search": 406
       },
       "backend_probe": {
         "status": "ok",
@@ -84,17 +86,19 @@
           "Google Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 880,
-          "Google Search": 434
+          "Bing RSS": 874,
+          "Google Search": 406
         },
-        "provider_errors": [],
+        "provider_errors": [
+          "Google Search: error decoding response body > request or response body error > operation timed out"
+        ],
         "note": "Bing RSS and Google Search are independently attempted for every employer and broad query."
       }
     },
     "Broad market discovery": {
       "status": "ok",
       "queries_attempted": 6,
-      "raw_results_seen": 129,
+      "raw_results_seen": 122,
       "matching_jobs": 13,
       "providers_used": [
         "Bing RSS",
@@ -108,13 +112,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -129,11 +133,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 12,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 15,
+      "candidate_links": 11,
+      "matching_jobs": 11,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -146,15 +150,15 @@
     {
       "company": "Microsoft Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -189,9 +193,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 17,
+      "candidate_links": 15,
+      "matching_jobs": 15,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -208,13 +212,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 13,
+      "matching_jobs": 13,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -228,13 +232,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -249,7 +253,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
+      "results_seen": 16,
       "candidate_links": 9,
       "matching_jobs": 9,
       "provider_result_counts": {
@@ -286,15 +290,15 @@
     {
       "company": "IBM Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -305,66 +309,6 @@
     },
     {
       "company": "Zscaler",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 7,
-      "matching_jobs": 7,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Vectra AI",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 16,
-      "candidate_links": 9,
-      "matching_jobs": 9,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "CyberArk",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 14,
-      "matching_jobs": 14,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Okta",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
@@ -384,14 +328,14 @@
       ]
     },
     {
-      "company": "Cloudflare",
+      "company": "Vectra AI",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 16,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -404,7 +348,7 @@
       ]
     },
     {
-      "company": "Proofpoint",
+      "company": "CyberArk",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
@@ -424,12 +368,12 @@
       ]
     },
     {
-      "company": "Trellix",
+      "company": "Okta",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
+      "results_seen": 16,
       "candidate_links": 6,
       "matching_jobs": 6,
       "provider_result_counts": {
@@ -444,17 +388,77 @@
       ]
     },
     {
-      "company": "Sophos",
+      "company": "Cloudflare",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 15,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Proofpoint",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 12,
+      "matching_jobs": 12,
+      "provider_result_counts": {
+        "Bing RSS": 10,
         "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Trellix",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 11,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 11,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Sophos",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -468,13 +472,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 16,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "queries_with_results": 1,
+      "results_seen": 9,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -489,9 +493,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 16,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -508,30 +512,10 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "ReliaQuest",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 17,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -544,27 +528,7 @@
       ]
     },
     {
-      "company": "Exabeam",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 6,
-      "matching_jobs": 6,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Securonix",
+      "company": "ReliaQuest",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
@@ -584,14 +548,54 @@
       ]
     },
     {
+      "company": "Exabeam",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Securonix",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
       "company": "Abnormal Security",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 16,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 17,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -628,13 +632,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 16,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -645,6 +649,26 @@
     },
     {
       "company": "Qualys",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 18,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 11,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Wiz",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
@@ -664,34 +688,14 @@
       ]
     },
     {
-      "company": "Wiz",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 9,
-      "matching_jobs": 9,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
       "company": "Akamai",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 0
@@ -708,13 +712,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 15,
-      "candidate_links": 11,
-      "matching_jobs": 11,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -728,13 +732,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -749,11 +753,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 13,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -768,13 +772,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -788,13 +792,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -810,8 +814,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 17,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -849,11 +853,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 16,
+      "results_seen": 14,
       "candidate_links": 6,
       "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -869,11 +873,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 13,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -890,8 +894,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 17,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -906,15 +910,15 @@
     {
       "company": "Prophet Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -926,15 +930,15 @@
     {
       "company": "Radiant Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -948,13 +952,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -969,7 +973,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 16,
+      "results_seen": 15,
       "candidate_links": 10,
       "matching_jobs": 10,
       "provider_result_counts": {
@@ -996,8 +1000,10 @@
         "Bing RSS": 10,
         "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error decoding response body > request or response body error > operation timed out"
+      ],
+      "error": "Google Search: error decoding response body > request or response body error > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1006,15 +1012,15 @@
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 15,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
+        "Bing RSS": 9,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1030,8 +1036,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 17,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1048,13 +1054,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 17,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1069,11 +1075,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 16,
+      "candidate_links": 14,
+      "matching_jobs": 14,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 9,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1086,12 +1092,12 @@
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 0
@@ -1128,13 +1134,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 16,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1150,8 +1156,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 16,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1166,15 +1172,15 @@
     {
       "company": "UBS",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 13,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
+        "Bing RSS": 7,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1210,8 +1216,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 16,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1228,13 +1234,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 14,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1249,7 +1255,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 15,
+      "results_seen": 16,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -1286,15 +1292,15 @@
     {
       "company": "Sanofi",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 14,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1309,11 +1315,11 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
+      "results_seen": 12,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1326,14 +1332,14 @@
     {
       "company": "Acumatica",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 8,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 1,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1348,13 +1354,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
+        "Bing RSS": 10,
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1366,18 +1372,20 @@
     {
       "company": "Regeneron",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 7
+        "Bing RSS": 7,
+        "Google Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Google Search: error decoding response body > request or response body error > operation timed out"
+      ],
+      "error": "Google Search: error decoding response body > request or response body error > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "Google Search"
@@ -1426,12 +1434,12 @@
     {
       "company": "Citizens Financial Group",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 17,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1448,13 +1456,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1466,12 +1474,12 @@
     {
       "company": "HCA Healthcare",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 15,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1486,12 +1494,12 @@
     {
       "company": "Western Union",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 17,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1526,30 +1534,10 @@
     {
       "company": "Marriott",
       "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "DAZN",
-      "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
+      "results_seen": 17,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -1564,16 +1552,16 @@
       ]
     },
     {
-      "company": "Agilent",
+      "company": "DAZN",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 11,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 10,
+        "Bing RSS": 7,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1584,7 +1572,7 @@
       ]
     },
     {
-      "company": "McDonald's",
+      "company": "Agilent",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
@@ -1604,17 +1592,37 @@
       ]
     },
     {
+      "company": "McDonald's",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
       "company": "Micron",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 7
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1629,9 +1637,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 15,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1646,15 +1654,15 @@
     {
       "company": "S&P Global",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 9,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "Google Search": 0
+        "Google Search": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1670,8 +1678,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 14,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 7,
         "Google Search": 7
@@ -1686,14 +1694,14 @@
     {
       "company": "Wells Fargo",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 17,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
+        "Bing RSS": 10,
         "Google Search": 7
       },
       "provider_errors": [],
@@ -1708,13 +1716,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 14,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "Google Search": 7
+        "Bing RSS": 10,
+        "Google Search": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1729,9 +1737,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 14,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 17,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
         "Google Search": 7
@@ -1745,6 +1753,46 @@
     },
     {
       "company": "Google",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Amazon",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "Google Search": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "Google Search"
+      ]
+    },
+    {
+      "company": "Microsoft",
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
@@ -1762,53 +1810,13 @@
         "Bing RSS",
         "Google Search"
       ]
-    },
-    {
-      "company": "Amazon",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
-    },
-    {
-      "company": "Microsoft",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "Google Search": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "Google Search"
-      ]
     }
   ],
-  "candidate_count": 390,
-  "qualified_count": 51,
+  "candidate_count": 411,
+  "qualified_count": 53,
   "published_count": 15,
-  "verified_employer_postings": 2,
-  "tracked_employer_candidates": 11,
-  "published_verified_employer_postings": 2,
-  "published_tracked_employer_postings": 10
+  "verified_employer_postings": 3,
+  "tracked_employer_candidates": 13,
+  "published_verified_employer_postings": 3,
+  "published_tracked_employer_postings": 11
 }
