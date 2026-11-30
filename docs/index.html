@@ -98,7 +98,8 @@ function render(){
  const skills=(x.skills||[]).map(s=>'<span class="chip">'+esc(s)+'</span>').join("");
  const url=esc(x.apply_url||x.url||"#"),sourceUrl=esc(x.source_url||x.url||"#"),sourceLabel=esc(x.source_name||x.source_domain||"Original source"),applyLabel=esc(x.apply_link_label||(x.source_name==="LinkedIn"?"View on LinkedIn":"Open vacancy / apply"));
  const trackingLabel=x.company_tracking||"External discovery",sourceBadge=x.source_label||x.source_name||x.discovery_source||"Source not specified";
- const trackingClass=x.tracked_company?"tracked":(x.watchlist_company?"watchlist":"external");\n const postedRaw=String(x.date_posted||"Not specified"),postedMs=dateValue(postedRaw),ageDays=postedMs?Math.floor((Date.now()-postedMs)/86400000):null;
+ const trackingClass=x.tracked_company?"tracked":(x.watchlist_company?"watchlist":"external");
+ const postedRaw=String(x.date_posted||"Not specified"),postedMs=dateValue(postedRaw),ageDays=postedMs?Math.floor((Date.now()-postedMs)/86400000):null;
  const postedClass=ageDays===null?"unknown":ageDays<=3&&ageDays>=0?"fresh":ageDays<=7&&ageDays>=0?"recent":"older";
  const postedLabel=ageDays===null?"Posted date not provided":ageDays===0?"Posted today · "+postedRaw:ageDays===1?"Posted yesterday · "+postedRaw:"Posted "+postedRaw;
  const expiry=(x.valid_through&&x.valid_through!=="Not specified")?'<span class="date-badge expiry">Apply by '+esc(x.valid_through)+'</span>':"";
