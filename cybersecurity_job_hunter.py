@@ -616,7 +616,6 @@ def main():
         publish_snapshot(payload,[])
         print("Published an empty, timestamped snapshot; see source health for discovery status.")
         return
-    # Enrich only the strongest 60 leads to keep scheduled runs predictable.
     # Enrich every discovered candidate; dashboard display remains capped at MAX_RESULTS.
     raw=sorted(raw,key=lambda r:(bool(company_classification({"company":r.get("api_company") or "","target_employer":r.get("target_employer","")})["tracked_company"]),rough_score(r)),reverse=True)
     enriched=[rank(enrich(x)) for x in raw]
@@ -666,7 +665,7 @@ def main():
         print("Published a timestamped zero-result snapshot; previous listings are not shown as current.")
         return
     # Freshness is the primary ordering key; relevance breaks ties.
-    enriched.sort(key=lambda x:(x.get("freshness_points",0),x["score"],"hyderabad" in x["location"].lower(),"remote" in x["location"].lower()),reverse=True)
+    enriched.sort(key=lambda x:(x["score"],x.get("freshness_points",0),"hyderabad" in x["location"].lower(),"remote" in x["location"].lower()),reverse=True)
     # Deduplicate canonical URLs and near-identical titles at the same employer.
     from difflib import SequenceMatcher
     chosen=[]; seen_urls=set()
