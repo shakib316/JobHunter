@@ -1,6 +1,6 @@
 import unittest
 
-from cybersecurity_job_hunter import location_allowed, normalize_salary
+from cybersecurity_job_hunter import (\n    location_allowed, normalize_salary, search_queries,\n    employer_identity_matches, is_known_ats_host,\n)
 
 
 class LocationEligibilityTests(unittest.TestCase):
@@ -33,6 +33,33 @@ class LocationEligibilityTests(unittest.TestCase):
     def test_zero_salary_is_not_disclosed(self):
         self.assertEqual(normalize_salary("0"), "Not disclosed")
 
+
+
+class EmployerDiscoveryIntegrityTests(unittest.TestCase):
+    def test_all_85_employers_have_one_search_entry(self):
+        queries = search_queries()
+        names = [name for name, _ in queries]
+        self.assertEqual(len(names), 85)
+        self.assertEqual(len({name.casefold() for name in names}), 85)
+
+    def test_search_queries_cover_all_employer_categories(self):
+        names = {name for name, _ in search_queries()}
+        self.assertIn("Palo Alto Networks", names)
+        self.assertIn("Deutsche Börse Group", names)
+        self.assertIn("Microsoft", names)
+
+    def test_legal_employer_names_match_tracked_company(self):
+        self.assertTrue(employer_identity_matches("S&P Global Inc.", "S&P Global"))
+        self.assertTrue(employer_identity_matches("Microsoft Corporation", "Microsoft Security"))
+        self.assertTrue(employer_identity_matches("Google LLC", "Google Cloud Security"))
+
+    def test_unrelated_employer_does_not_match(self):
+        self.assertFalse(employer_identity_matches("Acme Security Ltd", "S&P Global"))
+
+    def test_known_ats_hosts_are_recognized(self):
+        self.assertTrue(is_known_ats_host("company.myworkdayjobs.com"))
+        self.assertTrue(is_known_ats_host("boards.greenhouse.io"))
+        self.assertFalse(is_known_ats_host("himalayas.app"))
 
 if __name__ == "__main__":
     unittest.main()
