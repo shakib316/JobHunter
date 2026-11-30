@@ -27,6 +27,25 @@ HYDERABAD_WATCHLIST=[
 ]
 BAD=re.compile(r"documentation|product overview|pricing|course|certification|interview questions|salary guide|what is |definition|linkedin\.com/(in|company)/",re.I)
 def clean(s): return re.sub(r"\s+"," ",str(s or "")).strip()
+def format_posted_date(value):
+    """Normalize source-provided dates without guessing missing publication dates."""
+    if value in (None, "", "Not specified"): return "Not specified"
+    try:
+        if isinstance(value, (int, float)) or (isinstance(value, str) and value.strip().isdigit()):
+            stamp=float(value)
+            if stamp > 10_000_000_000: stamp /= 1000
+            if stamp > 0: return datetime.fromtimestamp(stamp, timezone.utc).strftime("%Y-%m-%d")
+    except (ValueError, OverflowError, OSError): pass
+    raw=clean(value)
+    try:
+        parsed=datetime.fromisoformat(raw.replace("Z","+00:00"))
+        return parsed.date().isoformat()
+    except ValueError: pass
+    for fmt in ("%Y-%m-%d","%d %b %Y","%b %d, %Y","%d/%m/%Y"):
+        try: return datetime.strptime(raw[:32],fmt).date().isoformat()
+        except ValueError: continue
+    return "Not specified"
+
 def concise(text, limit=260):
     text=clean(BeautifulSoup(str(text or ""), "html.parser").get_text(" ", strip=True))
     if len(text)<=limit: return text
@@ -332,7 +351,7 @@ def find_jobposting(obj):
             if found: return found
     return None
 def enrich(row):
-    result={**row,"company":row.get("api_company") or "Employer not verified","location":row.get("api_location") or "Not specified","description":row["snippet"],"responsibilities":[],"requirements":[],"skills":[],"salary":row.get("api_salary") or "Not disclosed","employment_type":row.get("api_employment_type") or "Not specified","experience":row.get("api_experience") or "Not specified","date_posted":datetime.fromtimestamp(row["api_date_posted"],timezone.utc).strftime("%Y-%m-%d") if row.get("api_date_posted") else "Not specified","valid_through":datetime.fromtimestamp(row["api_valid_through"],timezone.utc).strftime("%Y-%m-%d") if row.get("api_valid_through") else "Not specified","apply_url":row.get("apply_url") or row["url"],"source_url":row.get("source_url") or row["url"],"source_name":row.get("source_name") or row.get("discovery_source","Job source"),"source_domain":urlparse(row["url"]).netloc,"page_status":"Search result only","discovery_source":row.get("discovery_source","DuckDuckGo")}
+    result={**row,"company":row.get("api_company") or "Employer not verified","location":row.get("api_location") or "Not specified","description":row["snippet"],"responsibilities":[],"requirements":[],"skills":[],"salary":row.get("api_salary") or "Not disclosed","employment_type":row.get("api_employment_type") or "Not specified","experience":row.get("api_experience") or "Not specified","date_posted":format_posted_date(row.get("api_date_posted")),"valid_through":datetime.fromtimestamp(row["api_valid_through"],timezone.utc).strftime("%Y-%m-%d") if row.get("api_valid_through") else "Not specified","apply_url":row.get("apply_url") or row["url"],"source_url":row.get("source_url") or row["url"],"source_name":row.get("source_name") or row.get("discovery_source","Job source"),"source_domain":urlparse(row["url"]).netloc,"page_status":"Search result only","discovery_source":row.get("discovery_source","DuckDuckGo")}
     if row.get("source_name")=="Himalayas":
         for skill in SKILLS:
             if re.search(re.escape(skill),result["description"],re.I): result["skills"].append(skill)
@@ -366,7 +385,7 @@ def enrich(row):
                 result["verification_note"]="Structured JobPosting metadata was found. Confirm validThrough and the employer application page before applying."
                 org=job.get("hiringOrganization",{})
                 if isinstance(org,dict) and org.get("name"): result["company"]=clean(org["name"])
-                result["date_posted"]=clean(job.get("datePosted") or "Not specified")
+                result["date_posted"]=format_posted_date(job.get("datePosted"))
                 result["valid_through"]=clean(job.get("validThrough") or "Not specified")
                 result["employment_type"]=clean(job.get("employmentType") or "Not specified")
                 jl=job.get("jobLocation")
@@ -396,6 +415,14 @@ def enrich(row):
                 if sal: result["salary"]=clean(json.dumps(sal,ensure_ascii=False))
                 desc=job.get("description")
                 if desc: result["description"]=clean(BeautifulSoup(str(desc),"html.parser").get_text(" ",strip=True))[:2400]
+            if result["date_posted"]=="Not specified":
+                published=None
+                for selector,attr in [('meta[property="article:published_time"]',"content"),('meta[itemprop="datePosted"]',"content"),('meta[name="date"]',"content"),('time[datetime]',"datetime")]:
+                    tag=soup.select_one(selector)
+                    if tag and tag.get(attr):
+                        published=format_posted_date(tag.get(attr))
+                        if published!="Not specified": break
+                if published: result["date_posted"]=published
             if not job and r.status_code==200:
                 result["page_status"]="HTTP 200; vacancy not independently verified"
                 result["verification_note"]="The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying."
@@ -474,7 +501,21 @@ def rank(x):
 def rough_score(x):
     title=x["title"].lower(); blob=(title+" "+x["snippet"]).lower()
     return min(35,10+sum(5 for k in ["security engineer","siem","soar","detection","security platform","security lead"] if k in title))+min(35,sum(4 for k in ["google secops","chronicle","splunk","soar","siem","yara-l","bindplane","cribl","sentinel","crowdstrike","detection engineering"] if k in blob))+ (15 if "hyderabad" in blob else 10 if "remote india" in blob else 5 if "india" in blob else 0)
+def publish_snapshot(payload, results):
+    payload["results"]=results
+    payload["count"]=len(results)
+    DATA.mkdir(parents=True,exist_ok=True); ARCHIVE.mkdir(parents=True,exist_ok=True)
+    (DATA/"latest.json").write_text(json.dumps(payload,indent=2,ensure_ascii=False),encoding="utf-8")
+    dated=datetime.fromisoformat(payload["generated_at_iso"]).strftime("%Y-%m-%d")
+    (ARCHIVE/f"{dated}.json").write_text(json.dumps(payload,indent=2,ensure_ascii=False),encoding="utf-8")
+    archive_dates=sorted([p.stem for p in ARCHIVE.glob("*.json") if p.name!="index.json"],reverse=True)
+    (ARCHIVE/"index.json").write_text(json.dumps({"dates":archive_dates},indent=2),encoding="utf-8")
+    fields=["score","title","company","location","salary","employment_type","experience","date_posted","valid_through","url","apply_url","source_url","source_name","description","skills","fit_reasons","page_status"]
+    with (DATA/"latest.csv").open("w",newline="",encoding="utf-8-sig") as f:
+        w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader()
+        for x in results: w.writerow({**x,"skills":"; ".join(x.get("skills",[])),"fit_reasons":"; ".join(x.get("fit_reasons",[]))})
 def main():
+
     now=datetime.now(timezone.utc); print("Searching target vendors, GCCs and wider India market…")
     raw,source_health=discover(); discovered_count=len(raw); print(f"Discovered {discovered_count} candidate links")
     DATA.mkdir(parents=True,exist_ok=True); ARCHIVE.mkdir(parents=True,exist_ok=True)
@@ -483,7 +524,11 @@ def main():
     health_payload={"generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"source_health":source_health,"employer_coverage":employer_coverage,"candidate_count":len(raw),"qualified_count":0,"published_count":0}
     (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
     if not raw:
-        print("No job candidates returned; preserving the last published snapshot.")
+        health_payload["run_status"]="degraded_no_candidates" if all(v.get("status") in {"error","degraded"} for v in source_health.values()) else "completed_no_matches"
+        (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
+        payload={"project":"CyberJobHunter","generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"generated_at_iso":now.isoformat(),"run_status":health_payload["run_status"],"total_candidates":0,"candidates_enriched":0,"qualified_count":0,"count":0,"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"disclaimer":"No matching candidate links were returned in this run. Check source health and employer career pages; no vacancies are inferred."}
+        publish_snapshot(payload,[])
+        print("Published an empty, timestamped snapshot; see source health for discovery status.")
         return
     # Enrich only the strongest 60 leads to keep scheduled runs predictable.
     raw=sorted(raw,key=rough_score,reverse=True)[:60]
@@ -507,8 +552,12 @@ def main():
     enriched=[x for x in enriched if is_current(x)]
     if not enriched:
         health_payload["qualified_count"]=0
+        health_payload["published_count"]=0
+        health_payload["run_status"]="completed_no_qualified_matches"
         (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
-        print("No candidates met the minimum 50/100 relevance threshold; preserving the last published snapshot.")
+        payload={"project":"CyberJobHunter","generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"generated_at_iso":now.isoformat(),"run_status":"completed_no_qualified_matches","total_candidates":discovered_count,"candidates_enriched":min(discovered_count,60),"qualified_count":0,"count":0,"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"disclaimer":"No candidates met the relevance threshold in this run. Check source health and employer career pages."}
+        publish_snapshot(payload,[])
+        print("Published a timestamped zero-result snapshot; previous listings are not shown as current.")
         return
     # Freshness is the primary ordering key; relevance breaks ties.
     enriched.sort(key=lambda x:(x.get("freshness_points",0),x["score"],"hyderabad" in x["location"].lower(),"remote" in x["location"].lower()),reverse=True)
@@ -523,15 +572,7 @@ def main():
     health_payload["qualified_count"]=len(enriched); health_payload["published_count"]=len(chosen)
     (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
     payload={"project":"CyberJobHunter","generated_at":stamp,"generated_at_iso":now.isoformat(),"total_candidates":discovered_count,"candidates_enriched":min(discovered_count,60),"qualified_count":len(enriched),"count":len(chosen),"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"results":chosen,"disclaimer":"Search-engine discovery can miss vacancies or surface stale listings. Confirm status, location, eligibility and details on the employer's official careers page."}
-    DATA.mkdir(parents=True,exist_ok=True); ARCHIVE.mkdir(parents=True,exist_ok=True)
-    (DATA/"latest.json").write_text(json.dumps(payload,indent=2,ensure_ascii=False),encoding="utf-8")
-    dated=now.strftime("%Y-%m-%d")
-    (ARCHIVE/f"{dated}.json").write_text(json.dumps(payload,indent=2,ensure_ascii=False),encoding="utf-8")
-    archive_dates=sorted([p.stem for p in ARCHIVE.glob("*.json") if p.name!="index.json"],reverse=True)
-    (ARCHIVE/"index.json").write_text(json.dumps({"dates":archive_dates},indent=2),encoding="utf-8")
-    fields=["score","title","company","location","salary","employment_type","experience","date_posted","valid_through","url","apply_url","source_url","source_name","description","skills","fit_reasons","page_status"]
-    with (DATA/"latest.csv").open("w",newline="",encoding="utf-8-sig") as f:
-        w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader()
-        for x in chosen: w.writerow({**x,"skills":"; ".join(x["skills"]),"fit_reasons":"; ".join(x["fit_reasons"])})
+    payload["run_status"]="completed"
+    publish_snapshot(payload,chosen)
     print(f"Published {len(chosen)} ranked jobs to docs/data at {stamp}")
 if __name__=="__main__": main()
