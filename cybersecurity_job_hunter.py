@@ -296,14 +296,21 @@ def discover():
                         f'"{employer}" information security OR cyber security careers India'
                     ]
                     collected={}
+                    providers_tried=[]
                     for search_q in query_variants:
-                        try:
-                            for hit in run_provider(selected_backend,search_q):
-                                hit_url=clean(hit.get("href") or hit.get("url"))
-                                if hit_url: collected.setdefault(hit_url.split("?")[0].rstrip("/").lower(),hit)
-                        except Exception as search_error:
-                            message=str(search_error)[:180]
-                            if "no results found" not in message.lower(): provider_errors.append(message)
+                        query_hits=[]
+                        for provider in [selected_backend]+[x for x in provider_order if x!=selected_backend]:
+                            try:
+                                provider_hits=run_provider(provider,search_q)
+                                providers_tried.append(provider)
+                                query_hits=provider_hits
+                                if provider_hits: break
+                            except Exception as search_error:
+                                message=str(search_error)[:180]
+                                if "no results found" not in message.lower(): provider_errors.append(provider+": "+message)
+                        for hit in query_hits:
+                            hit_url=clean(hit.get("href") or hit.get("url"))
+                            if hit_url: collected.setdefault(hit_url.split("?")[0].rstrip("/").lower(),hit)
                     hits=list(collected.values()); seen=len(hits); matched=0
                     error="; ".join(provider_errors[:2]) if not hits and provider_errors else ""
                     for hit in hits:
@@ -314,7 +321,7 @@ def discover():
                         add({"title":title,"url":url,"snippet":snippet,"target_employer":employer,"search_query":q,"api_location":"Not specified","search_query_location":"India priority; full page location check","discovery_source":"Employer search"})
                         matched+=1
                     status="error" if error else ("match" if matched else ("no_results_returned" if seen==0 else "results_filtered_out"))
-                    employer_coverage.append({"company":employer,"category":category,"status":status,"results_seen":seen,"candidate_links":matched,"matching_jobs":matched,"error":error,"backends_tested":[selected_backend]})
+                    employer_coverage.append({"company":employer,"category":category,"status":status,"results_seen":seen,"candidate_links":matched,"matching_jobs":matched,"error":error,"backends_tested":list(dict.fromkeys(providers_tried)) or [selected_backend]})
                     time.sleep(.12)
                 for label,q in broad_search_queries():
                     seen=0; matched=0; error=""
