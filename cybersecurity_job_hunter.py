@@ -429,7 +429,7 @@ def employer_identity_matches(actual, target):
     if actual_key==target_key or aliases.get(actual_key)==target_key or aliases.get(target_key)==actual_key: return True
     # Ignore common legal suffixes and business-unit descriptors while requiring
     # all remaining identity tokens to agree (e.g. "S&P Global Inc." vs "S&P Global").
-    ignored={"inc","incorporated","llc","ltd","limited","plc","corp","corporation","company","co","group","holdings","the","security","cloud"}
+    ignored={"inc","incorporated","llc","ltd","limited","plc","corp","corporation","company","co","group","holdings","the","security","cloud","ag","se","gmbh","sa","bv","nv","pte","pvt","private","systems","technologies","technology"}
     actual_tokens={t for t in re.findall(r"[a-z0-9]+",clean(actual).lower()) if t not in ignored}
     target_tokens={t for t in re.findall(r"[a-z0-9]+",clean(target).lower()) if t not in ignored}
     return bool(actual_tokens and target_tokens and (actual_tokens.issubset(target_tokens) or target_tokens.issubset(actual_tokens)))
