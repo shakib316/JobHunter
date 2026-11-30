@@ -2,7 +2,7 @@ import unittest
 
 from cybersecurity_job_hunter import (
     location_allowed, normalize_salary, search_queries,
-    employer_identity_matches, is_known_ats_host, employer_host_matches,
+    employer_identity_matches, is_known_ats_host, employer_host_matches, employer_search_variants,
 )
 
 
@@ -50,6 +50,21 @@ class EmployerDiscoveryIntegrityTests(unittest.TestCase):
         self.assertIn("Palo Alto Networks", names)
         self.assertIn("Deutsche Börse Group", names)
         self.assertIn("Microsoft", names)
+
+
+    def test_each_employer_has_three_distinct_role_family_queries(self):
+        for employer, _ in search_queries():
+            variants = employer_search_variants(employer)
+            with self.subTest(employer=employer):
+                self.assertEqual(len(variants), 3)
+                self.assertEqual(len(set(variants)), 3)
+                self.assertTrue(any("SIEM" in q or "SOAR" in q for q in variants))
+                self.assertTrue(any("IAM" in q or "cloud security" in q for q in variants))
+
+    def test_audit_employers_are_in_configured_85(self):
+        names = {name for name, _ in search_queries()}
+        for employer in ("Synchrony", "HSBC", "Wells Fargo"):
+            self.assertIn(employer, names)
 
     def test_legal_employer_names_match_tracked_company(self):
         self.assertTrue(employer_identity_matches("S&P Global Inc.", "S&P Global"))
