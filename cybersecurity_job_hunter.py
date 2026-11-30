@@ -412,13 +412,22 @@ def employer_identity_matches(actual, target):
     if not actual_key or not target_key: return False
     aliases={
         "microsoftsecurity":"microsoft","microsoft":"microsoftsecurity",
-        "googlecloudsecurity":"googlecloud","googlecloud":"googlecloudsecurity",
+        "googlecloudsecurity":"google","googlecloud":"google",
         "deutscheborsegroup":"deutscheborse","deutscheborse":"deutscheborsegroup",
         "spglobal":"spglobalinc","spglobalinc":"spglobal",
         "paloaltonetworks":"paloaltonetworksinc","paloaltonetworksinc":"paloaltonetworks",
-        "crowdstrike":"crowdstrikeinc","crowdstrikeinc":"crowdstrike"
+        "crowdstrike":"crowdstrikeinc","crowdstrikeinc":"crowdstrike",
+        "securonix":"securonixinc","securonixinc":"securonix",
+        "fortinet":"fortinetinc","fortinetinc":"fortinet",
+        "cloudflare":"cloudflareinc","cloudflareinc":"cloudflare"
     }
-    return actual_key==target_key or aliases.get(actual_key)==target_key or aliases.get(target_key)==actual_key
+    if actual_key==target_key or aliases.get(actual_key)==target_key or aliases.get(target_key)==actual_key: return True
+    # Ignore common legal suffixes and business-unit descriptors while requiring
+    # all remaining identity tokens to agree (e.g. "S&P Global Inc." vs "S&P Global").
+    ignored={"inc","incorporated","llc","ltd","limited","plc","corp","corporation","company","co","group","holdings","the","security","cloud"}
+    actual_tokens={t for t in re.findall(r"[a-z0-9]+",clean(actual).lower()) if t not in ignored}
+    target_tokens={t for t in re.findall(r"[a-z0-9]+",clean(target).lower()) if t not in ignored}
+    return bool(actual_tokens and target_tokens and (actual_tokens.issubset(target_tokens) or target_tokens.issubset(actual_tokens)))
 
 def is_known_ats_host(host):
     host=(host or "").lower().split(":")[0]
