@@ -225,7 +225,7 @@ def discover():
                 row.update({"snippet":desc[:4500],"api_bullets":bullets,"apply_url":apply_link,"source_url":source_url,"source_name":"Himalayas","api_employment_type":item.get("employmentType") or "Not specified","api_date_posted":item.get("pubDate"),"api_valid_through":expiry})
                 add(row); hcount+=1
         hcount=sum(1 for x in rows.values() if x.get("discovery_source")=="Himalayas")
-        health["Himalayas"]={"status":"ok","matching_jobs":hcount,"note":"India-filtered remote listings; Apply uses the provider-supplied applicationLink."}
+        health["Himalayas"]={"status":"ok","matching_jobs":hcount,"note":"India-filtered remote listings; source listing and employer application links are labelled separately."}
     except Exception as e:
         health["Himalayas"]={"status":"error","error":str(e)[:220]}
         print("Source Himalayas failed:",str(e)[:180])
@@ -285,17 +285,21 @@ def discover():
                     category="Cybersecurity vendor" if employer in VENDORS else "GCC"
                     hits=[]; provider_errors=[]
                     query_variants=[
-                        f'"{employer}" security jobs India',
-                        f'{employer} cybersecurity careers India'
+                        f'"{employer}" security engineer careers India',
+                        f'"{employer}" cybersecurity jobs Hyderabad OR India',
+                        f'"{employer}" SIEM OR SOAR OR SOC OR detection jobs India',
+                        f'"{employer}" information security OR cyber security careers India'
                     ]
+                    collected={}
                     for search_q in query_variants:
                         try:
-                            hits=run_provider(selected_backend,search_q)
-                            if hits: break
+                            for hit in run_provider(selected_backend,search_q):
+                                hit_url=clean(hit.get("href") or hit.get("url"))
+                                if hit_url: collected.setdefault(hit_url.split("?")[0].rstrip("/").lower(),hit)
                         except Exception as search_error:
                             message=str(search_error)[:180]
                             if "no results found" not in message.lower(): provider_errors.append(message)
-                    seen=len(hits); matched=0
+                    hits=list(collected.values()); seen=len(hits); matched=0
                     error="; ".join(provider_errors[:2]) if not hits and provider_errors else ""
                     for hit in hits:
                         url=clean(hit.get("href") or hit.get("url")); title=clean(hit.get("title")); snippet=clean(hit.get("body") or hit.get("snippet"))
@@ -337,6 +341,27 @@ def discover():
     health["_employer_coverage"]=employer_coverage
     print("Source health:",json.dumps({k:v for k,v in health.items() if k!="_employer_coverage"},ensure_ascii=False))
     return list(rows.values()),health
+
+def norm_company(value):
+    value=clean(value).lower().replace("&"," and ")
+    return re.sub(r"[^a-z0-9]","",value)
+def company_classification(result):
+    actual=norm_company(result.get("company",""))
+    target=norm_company(result.get("target_employer",""))
+    tracked={norm_company(v):v for v in VENDORS+GCCS}
+    aliases={"microsoft":"Microsoft Security","google":"Google","googlecloud":"Google Cloud Security","deutscheborse":"Deutsche Börse Group","spglobal":"S&P Global","crowdstrikeinc":"CrowdStrike","paloaltonetworksinc":"Palo Alto Networks"}
+    actual_match=tracked.get(actual) or aliases.get(actual)
+    target_match=tracked.get(target) or aliases.get(target)
+    watch={norm_company(x[0]):x[0] for x in HYDERABAD_WATCHLIST}
+    watch_match=watch.get(actual) or watch.get(target)
+    if actual_match:
+        return {"company_tracking":"Tracked company","tracked_company":True,"tracked_company_name":actual_match,"watchlist_company":bool(watch_match)}
+    if target_match:
+        return {"company_tracking":"Tracked target · employer unverified","tracked_company":True,"tracked_company_name":target_match,"watchlist_company":bool(watch_match)}
+    if watch_match:
+        return {"company_tracking":"Hyderabad watchlist","tracked_company":False,"tracked_company_name":"","watchlist_company":True}
+    return {"company_tracking":"External discovery","tracked_company":False,"tracked_company_name":"","watchlist_company":False}
+
 def find_jobposting(obj):
     if isinstance(obj,dict):
         kind=obj.get("@type",[])
@@ -563,8 +588,8 @@ def main():
         print("Published an empty, timestamped snapshot; see source health for discovery status.")
         return
     # Enrich only the strongest 60 leads to keep scheduled runs predictable.
-    raw=sorted(raw,key=rough_score,reverse=True)[:60]
-    enriched=[rank(enrich(x)) for x in raw]
+    raw=sorted(raw,key=lambda r:(bool(company_classification({"company":r.get("api_company") or "","target_employer":r.get("target_employer","")})["tracked_company"]),rough_score(r)),reverse=True)[:100]
+    enriched=[rank(enrich(x)) for x in raw]\n    for item in enriched:\n        item.update(company_classification(item))\n        item["source_label"]=item.get("source_name") or item.get("discovery_source","Job source")
     enriched=[x for x in enriched if location_allowed(x.get("location",""),x.get("description",""))]
     today=now.date()
     def is_current(x):
@@ -587,7 +612,7 @@ def main():
         health_payload["published_count"]=0
         health_payload["run_status"]="completed_no_qualified_matches"
         (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
-        payload={"project":"CyberJobHunter","generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"generated_at_iso":now.isoformat(),"run_status":"completed_no_qualified_matches","total_candidates":discovered_count,"candidates_enriched":min(discovered_count,60),"qualified_count":0,"count":0,"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"disclaimer":"No candidates met the relevance threshold in this run. Check source health and employer career pages."}
+        payload={"project":"CyberJobHunter","generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"generated_at_iso":now.isoformat(),"run_status":"completed_no_qualified_matches","total_candidates":discovered_count,"candidates_enriched":min(discovered_count,100),"qualified_count":0,"count":0,"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"disclaimer":"No candidates met the relevance threshold in this run. Check source health and employer career pages."}
         publish_snapshot(payload,[])
         print("Published a timestamped zero-result snapshot; previous listings are not shown as current.")
         return
