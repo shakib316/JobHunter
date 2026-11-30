@@ -384,13 +384,13 @@ def enrich(row):
     if row.get("source_name")=="Himalayas":
         for skill in SKILLS:
             if re.search(re.escape(skill),result["description"],re.I): result["skills"].append(skill)
+        bullets=row.get("api_bullets") or []
         exp_text=" ".join(bullets)
         exp_matches=re.findall(r"(?:minimum|min\.?|at least|experience\s*:\s*)\s*(\d{1,2})\s*\+?\s*(?:years|yrs)",exp_text,re.I)
         if not exp_matches:
             exp_matches=re.findall(r"(\d{1,2})\s*\+\s*(?:years|yrs)\s+(?:of\s+)?experience",exp_text,re.I)
         if exp_matches:
             result["experience"]=str(min(map(int,exp_matches)))+"+ years (from requirements)"
-        bullets=row.get("api_bullets") or []
         req_bullets=[b for b in bullets if re.search(r"requirement|qualification|experience|years|must have|you have|we are looking for",b,re.I)][:3]
         result["requirements"]=[concise(b,140) for b in req_bullets]
         result["responsibilities"]=[concise(b,140) for b in bullets if b not in req_bullets and not re.search(r"winning as one team|customer driven innovation|agility in action|our culture|we value collaboration",b,re.I)][:3]
