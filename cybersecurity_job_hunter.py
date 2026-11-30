@@ -4,7 +4,7 @@ from __future__ import annotations
 import csv, json, re, time, hashlib, html
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse, urlencode, parse_qs, unquote
+from urllib.parse import urlparse, urlencode, parse_qs, unquote, urljoin
 import xml.etree.ElementTree as ET
 import requests
 from bs4 import BeautifulSoup
