@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 12:28 UTC",
+  "generated_at": "2026-11-30 13:15 UTC",
   "source_health": {
     "RemoteOK": {
       "status": "ok",
@@ -20,21 +20,21 @@
     "Himalayas": {
       "status": "ok",
       "matching_jobs": 45,
-      "note": "India-filtered remote listings; Apply uses the provider-supplied applicationLink."
+      "note": "India-filtered remote listings; source listing and employer application links are labelled separately."
     },
     "Hyderabad employer watchlist": {
       "status": "configured",
-      "matching_jobs": 3,
+      "matching_jobs": 6,
       "note": "Direct Hyderabad listings are re-fetched and enriched each scheduled run."
     },
     "Employer-by-employer search": {
       "status": "ok",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_matches": 46,
-      "candidate_links": 169,
-      "matching_jobs": 169,
-      "raw_results_seen": 846,
+      "companies_with_matches": 52,
+      "candidate_links": 174,
+      "matching_jobs": 174,
+      "raw_results_seen": 1099,
       "selected_backend": "Bing RSS",
       "backend_probe": {
         "status": "ok",
@@ -53,9 +53,9 @@
     },
     "Employer metasearch": {
       "status": "ok",
-      "raw_results_seen": 846,
-      "candidate_links": 169,
-      "matching_jobs": 169,
+      "raw_results_seen": 1099,
+      "candidate_links": 174,
+      "matching_jobs": 174,
       "queries_attempted": 85,
       "selected_backend": "Bing RSS",
       "backend_probe": {
@@ -241,9 +241,9 @@
       "company": "Okta",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 39,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -301,9 +301,9 @@
       "company": "Rapid7",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "results_seen": 9,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -349,9 +349,9 @@
       "company": "Exabeam",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 39,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -422,8 +422,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -445,9 +445,9 @@
       "company": "Bitdefender",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "results_seen": 20,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -528,10 +528,10 @@
     {
       "company": "Dropzone AI",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 40,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -540,10 +540,10 @@
     {
       "company": "Torq",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 8,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 40,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -601,7 +601,7 @@
       "company": "Lakera",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
-      "results_seen": 10,
+      "results_seen": 40,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -624,10 +624,10 @@
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 40,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -636,10 +636,10 @@
     {
       "company": "Mindgard",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 39,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -673,7 +673,7 @@
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
+      "results_seen": 38,
       "candidate_links": 1,
       "matching_jobs": 1,
       "error": "",
@@ -757,7 +757,7 @@
       "company": "T-Mobile",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -829,9 +829,9 @@
       "company": "Blackbaud",
       "category": "GCC",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 8,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -877,7 +877,7 @@
       "company": "Citizens Financial Group",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 10,
+      "results_seen": 20,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -924,10 +924,10 @@
     {
       "company": "Costco",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -948,10 +948,10 @@
     {
       "company": "DAZN",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -1009,7 +1009,7 @@
       "company": "S&P Global",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -1032,10 +1032,10 @@
     {
       "company": "Wells Fargo",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -1102,7 +1102,8 @@
       ]
     }
   ],
-  "candidate_count": 220,
-  "qualified_count": 12,
-  "published_count": 12
+  "candidate_count": 228,
+  "qualified_count": 0,
+  "published_count": 0,
+  "run_status": "completed_no_qualified_matches"
 }
