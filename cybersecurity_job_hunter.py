@@ -567,6 +567,7 @@ def rank(x):
         age_days=None
     x["freshness_points"]=freshness
     x["score"]=max(0,min(100,title+skill+location+seniority+experience+employer-penalties-experience_penalty+freshness))
+    x["relevance_tier"]="Tier 1 · Strong match" if x["score"]>=70 else ("Tier 2 · Adjacent match" if x["score"]>=50 else "Tier 3 · Stretch opportunity")
     x["fit_reasons"]=[]
     if freshness: x["fit_reasons"].append("Recently posted; freshness boost applied")
     if any(k in blob for k in ["google secops","chronicle","splunk","soar","siem"]): x["fit_reasons"].append("Direct SIEM/SOAR platform alignment")
