@@ -315,9 +315,9 @@ def discover():
                         with ThreadPoolExecutor(max_workers=2) as pool:
                             futures={provider:pool.submit(run_provider,provider,search_q) for provider in primary_providers}
                             for provider in primary_providers:
+                                providers_tried.append(provider)
                                 try:
                                     provider_hits=futures[provider].result()
-                                    providers_tried.append(provider)
                                     provider_counts[provider]=provider_counts.get(provider,0)+len(provider_hits)
                                     query_hits.extend(provider_hits)
                                 except Exception as search_error:
@@ -328,9 +328,9 @@ def discover():
                         # primary providers return no hits for this query.
                         if not query_hits:
                             for provider in fallback_providers:
+                                providers_tried.append(provider)
                                 try:
                                     provider_hits=run_provider(provider,search_q)
-                                    providers_tried.append(provider)
                                     provider_counts[provider]=provider_counts.get(provider,0)+len(provider_hits)
                                     query_hits.extend(provider_hits)
                                     if provider_hits: break
