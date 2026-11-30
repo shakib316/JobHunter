@@ -380,7 +380,7 @@ def discover():
         provider_ready=selected_backend is not None
         providers_used=sorted({p for x in employer_coverage for p in x.get("backends_tested",[])})
         health["Employer-by-employer search"]={"status":"ok" if provider_ready and checked==len(all_queries) else ("partial" if provider_ready else "degraded"),"companies_configured":len(all_queries),"companies_checked":checked,"companies_with_matches":sum(1 for x in employer_coverage if x["matching_jobs"]),"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),"matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"raw_results_seen":raw_seen,"providers_used":providers_used,"primary_providers_required":["Bing RSS","DuckDuckGo HTML"],"selected_backend":selected_backend,"backend_probe":backend_probe,"note":"Two independent search providers are queried for every employer query. candidate_links remain unverified leads until the employer posting is fetched and validated; no_results_returned is not proof that an employer has no vacancy."}
-        health["Employer metasearch"]={"status":"ok" if provider_ready else "degraded","raw_results_seen":raw_seen,"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),"matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"queries_attempted":len(employer_coverage),"selected_backend":selected_backend,"backend_probe":backend_probe}
+        health["Employer metasearch"]={"status":"ok" if provider_ready and checked==len(all_queries) else ("partial" if provider_ready else "degraded"),"raw_results_seen":raw_seen,"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),"matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"queries_attempted":len(employer_coverage),"providers_used":providers_used,"selected_backend":selected_backend,"backend_probe":backend_probe}
         health["Broad market discovery"]={"status":"ok" if provider_ready and all(x["status"] not in {"error","search_unavailable"} for x in broad_coverage) else "degraded","queries_attempted":len(broad_coverage),"raw_results_seen":sum(x["results_seen"] for x in broad_coverage),"matching_jobs":sum(x["matching_jobs"] for x in broad_coverage),"selected_backend":selected_backend}
     except Exception as e:
         health["Employer metasearch"]={"status":"error","error":str(e)[:220],"backend_probe":backend_probe}
@@ -749,11 +749,16 @@ def main():
     for x in enriched:
         canonical=re.sub(r"[?#].*$","",x.get("url","")).rstrip("/").lower()
         if canonical in seen_urls: continue
-        company_key=norm_company(x.get("company",""))
+        # Use the target employer when the hiring organisation is not yet
+        # verified. Otherwise unrelated companies all collapse into the same
+        # "Employer not verified" bucket and legitimate vacancies get discarded.
+        company_identity=x.get("company") if x.get("company")!="Employer not verified" else x.get("target_employer","")
+        company_key=norm_company(company_identity)
         title_key=re.sub(r"[^a-z0-9]+"," ",x.get("title","").lower()).strip()
         duplicate=False
         for kept in chosen:
-            if norm_company(kept.get("company",""))!=company_key: continue
+            kept_identity=kept.get("company") if kept.get("company")!="Employer not verified" else kept.get("target_employer","")
+            if norm_company(kept_identity)!=company_key: continue
             kept_title=re.sub(r"[^a-z0-9]+"," ",kept.get("title","").lower()).strip()
             if title_key==kept_title or SequenceMatcher(None,title_key,kept_title).ratio()>=0.90:
                 duplicate=True; break
