@@ -440,7 +440,7 @@ def is_known_ats_host(host):
     return any(host==domain or host.endswith("."+domain) for domain in ats)
 
 def employer_host_matches(host, employer_name):
-    ignored={"inc","incorporated","llc","ltd","limited","plc","corp","corporation","company","co","group","holdings","the","systems","technologies","technology"}
+    ignored={"inc","incorporated","llc","ltd","limited","plc","corp","corporation","company","co","group","holdings","the","systems","technologies","technology","ag","se","gmbh","sa","bv","nv","pte","pvt","private"}
     host_labels=[p for p in re.split(r"[^a-z0-9]+",(host or "").lower()) if p and p not in {"www","careers","jobs","com","net","org","co","in","uk"}]
     employer_tokens=[p for p in re.findall(r"[a-z0-9]+",clean(employer_name).lower()) if p not in ignored]
     employer_core="".join(employer_tokens)
