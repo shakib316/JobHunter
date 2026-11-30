@@ -614,7 +614,7 @@ def main():
         item.update(company_classification(item))
         page_status=str(item.get("page_status",""))
         apply_type=str(item.get("apply_link_type",""))
-        official_source=item.get("source_name")=="Employer careers" and ("Structured JobPosting" in page_status or page_status.startswith("Fetched (HTTP 200)"))
+        official_source=item.get("source_name")=="Employer careers" and "Structured JobPosting found" in page_status
         ats_destination=apply_type=="direct" and urlparse(item.get("apply_url","")).netloc.lower() not in {"himalayas.app","linkedin.com"}
         item["employer_verified"]=bool(official_source)
         item["application_link_verified"]=bool(official_source or ats_destination)
