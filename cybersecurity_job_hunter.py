@@ -322,11 +322,12 @@ def discover():
         for future in as_completed(future_map):
             kind,label,q,provider=future_map[future]
             key=(kind,label)
-            bucket=results_by_key.setdefault(key,{"hits":[],"counts":{},"errors":[],"providers":[]})
+            bucket=results_by_key.setdefault(key,{"hits":[],"counts":{},"errors":[],"providers":[],"query_hits":set()})
             bucket["providers"].append(provider)
             try:
                 found=future.result()
-                bucket["counts"][provider]=len(found)
+                bucket["counts"][provider]=bucket["counts"].get(provider,0)+len(found)
+                if found: bucket["query_hits"].add(q)
                 bucket["hits"].extend(found)
                 provider_counts_global[provider]+=len(found)
             except Exception as search_error:
@@ -366,7 +367,7 @@ def discover():
         errors=list(dict.fromkeys(bucket["errors"]))
         status="match" if matched else ("partial" if errors else ("no_results_returned" if seen==0 else "results_filtered_out"))
         employer_coverage.append({"company":employer,"category":category,"status":status,
-            "queries_attempted":len(query_by_company[employer]),"queries_with_results":sum(1 for n in bucket["counts"].values() if n),
+            "queries_attempted":len(query_by_company[employer]),"queries_with_results":len(bucket.get("query_hits",set())),
             "results_seen":seen,"candidate_links":matched,"matching_jobs":matched,
             "provider_result_counts":bucket["counts"],"provider_errors":errors[:8],
             "error":"; ".join(errors)[:500],"backends_tested":primary_providers})
