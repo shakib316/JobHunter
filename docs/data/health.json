@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 13:54 UTC",
+  "generated_at": "2026-11-30 14:28 UTC",
   "source_health": {
     "RemoteOK": {
       "status": "ok",
@@ -28,56 +28,103 @@
       "note": "Direct Hyderabad listings are re-fetched and enriched each scheduled run."
     },
     "Employer-by-employer search": {
-      "status": "ok",
+      "status": "partial",
       "companies_configured": 85,
-      "companies_checked": 85,
-      "companies_with_matches": 51,
-      "candidate_links": 185,
-      "matching_jobs": 185,
-      "raw_results_seen": 1053,
-      "selected_backend": "Bing RSS",
+      "companies_checked": 61,
+      "companies_with_matches": 48,
+      "candidate_links": 187,
+      "matching_jobs": 187,
+      "raw_results_seen": 805,
+      "providers_used": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ],
+      "primary_providers_required": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ],
+      "provider_result_counts": {
+        "Bing RSS": 869,
+        "DuckDuckGo HTML": 0
+      },
       "backend_probe": {
         "status": "ok",
-        "selected_backend": "Bing RSS",
-        "probe_query": "security engineer jobs India",
-        "results_seen": 11,
-        "attempts": [
-          {
-            "backend": "Bing RSS",
-            "status": "ok",
-            "results_seen": 11
-          }
-        ]
+        "providers": [
+          "Bing RSS",
+          "DuckDuckGo HTML"
+        ],
+        "provider_result_counts": {
+          "Bing RSS": 869,
+          "DuckDuckGo HTML": 0
+        },
+        "provider_errors": [
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22UBS%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22JLL%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Acumatica%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Blackbaud%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+        ],
+        "note": "Both independent providers are attempted for every employer and broad query."
       },
-      "note": "candidate_links are search-result URLs passing role-title/snippet filters; they are not confirmed active vacancies. no_results_returned is not proof that an employer has no vacancy."
+      "note": "Both independent providers are attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
     },
     "Employer metasearch": {
-      "status": "ok",
-      "raw_results_seen": 1053,
-      "candidate_links": 185,
-      "matching_jobs": 185,
+      "status": "partial",
+      "raw_results_seen": 805,
+      "candidate_links": 187,
+      "matching_jobs": 187,
       "queries_attempted": 85,
-      "selected_backend": "Bing RSS",
+      "providers_used": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ],
+      "provider_result_counts": {
+        "Bing RSS": 869,
+        "DuckDuckGo HTML": 0
+      },
       "backend_probe": {
         "status": "ok",
-        "selected_backend": "Bing RSS",
-        "probe_query": "security engineer jobs India",
-        "results_seen": 11,
-        "attempts": [
-          {
-            "backend": "Bing RSS",
-            "status": "ok",
-            "results_seen": 11
-          }
-        ]
+        "providers": [
+          "Bing RSS",
+          "DuckDuckGo HTML"
+        ],
+        "provider_result_counts": {
+          "Bing RSS": 869,
+          "DuckDuckGo HTML": 0
+        },
+        "provider_errors": [
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22UBS%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22JLL%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Acumatica%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
+          "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Blackbaud%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+        ],
+        "note": "Both independent providers are attempted for every employer and broad query."
       }
     },
     "Broad market discovery": {
-      "status": "ok",
+      "status": "partial",
       "queries_attempted": 6,
-      "raw_results_seen": 60,
-      "matching_jobs": 4,
-      "selected_backend": "Bing RSS"
+      "raw_results_seen": 80,
+      "matching_jobs": 6,
+      "providers_used": [
+        "Bing RSS",
+        "DuckDuckGo HTML"
+      ]
     }
   },
   "employer_coverage": [
@@ -85,1036 +132,1776 @@
       "company": "Palo Alto Networks",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 5,
       "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "CrowdStrike",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 8,
       "matching_jobs": 8,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Microsoft Security",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Google Cloud Security",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "SentinelOne",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 9,
       "matching_jobs": 9,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Darktrace",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 7,
       "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Fortinet",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Cisco Security",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 3,
       "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Check Point Software",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "IBM Security",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
-      "results_seen": 10,
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Zscaler",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 4,
       "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Vectra AI",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "CyberArk",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 8,
       "matching_jobs": 8,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Okta",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Cloudflare",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 5,
       "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Proofpoint",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 7,
       "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Trellix",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 11,
       "candidate_links": 7,
       "matching_jobs": 7,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 11
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Sophos",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Rapid7",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 9,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Elastic",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 2,
       "matching_jobs": 2,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Arctic Wolf",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "ReliaQuest",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Exabeam",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 39,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Securonix",
       "category": "Cybersecurity vendor",
-      "status": "match",
-      "results_seen": 39,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Abnormal Security",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Recorded Future",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Tenable",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 10,
       "matching_jobs": 10,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Qualys",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 11,
       "candidate_links": 2,
       "matching_jobs": 2,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 11
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Wiz",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 3,
       "matching_jobs": 3,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Akamai",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 3,
       "matching_jobs": 3,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Bitdefender",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "candidate_links": 8,
+      "matching_jobs": 8,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Trend Micro",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "BlackBerry Cylance",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 2,
       "matching_jobs": 2,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 7
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Cybereason",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
-      "results_seen": 42,
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "eSentire",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 6,
       "matching_jobs": 6,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Huntress",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 4,
       "matching_jobs": 4,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Expel",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Dropzone AI",
       "category": "Cybersecurity vendor",
-      "status": "match",
-      "results_seen": 40,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 7
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Torq",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 3,
       "matching_jobs": 3,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 7
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Simbian",
       "category": "Cybersecurity vendor",
-      "status": "match",
-      "results_seen": 31,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Prophet Security",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Radiant Security",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Stellar Cyber",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Lakera",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 40,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Protect AI",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 38,
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Mindgard",
       "category": "Cybersecurity vendor",
-      "status": "match",
-      "results_seen": 40,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Robust Intelligence",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Netskope",
       "category": "Cybersecurity vendor",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 9,
       "candidate_links": 9,
       "matching_jobs": 9,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 9
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 41,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Deutsche Börse Group",
       "category": "GCC",
-      "status": "match",
-      "results_seen": 40,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [],
       "error": "",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Vanguard",
       "category": "GCC",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Charles Schwab",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "UBS",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22UBS%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22UBS%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "HSBC",
       "category": "GCC",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "error": "",
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22HSBC%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Voya Financial",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "error": "",
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "T-Mobile",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22T-Mobile%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "DoorDash",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Spl",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Billtrust",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Sanofi",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splun",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "JLL",
       "category": "GCC",
-      "status": "results_filtered_out",
-      "results_seen": 17,
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22JLL%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22JLL%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk+O",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Acumatica",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 1,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 1,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Acumatica%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Acumatica%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Blackbaud",
       "category": "GCC",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 4,
       "matching_jobs": 4,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Blackbaud%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Blackbaud%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Regeneron",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Regeneron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Regeneron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Amgen",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Amgen%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Amgen%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Splunk",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Eli Lilly",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "error": "",
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Eli+Lilly%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Eli+Lilly%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+Sp",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Citizens Financial Group",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Citizens+Financial+Group%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIE"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Citizens+Financial+Group%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIE",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Nationwide",
       "category": "GCC",
       "status": "match",
-      "results_seen": 7,
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Nationwide%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+S"
+      ],
+      "error": "DuckDuckGo HTML: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Nationwide%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infosec+OR+SIEM+OR+SOAR+OR+S",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "HCA Healthcare",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Western Union",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Costco",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Marriott",
       "category": "GCC",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
-      ]
-    },
-    {
-      "company": "Marriott",
-      "category": "GCC",
-      "status": "match",
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "error": "",
-      "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "DAZN",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Agilent",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "McDonald's",
       "category": "GCC",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Micron",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Mattel",
       "category": "GCC",
-      "status": "results_filtered_out",
-      "results_seen": 20,
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "S&P Global",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "State Street",
       "category": "GCC",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 2,
       "matching_jobs": 2,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Wells Fargo",
       "category": "GCC",
       "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Synchrony",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Salesforce",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Google",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DuckDuckGo HTML": 0
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Amazon",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     },
     {
       "company": "Microsoft",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
-      "error": "",
+      "provider_result_counts": {
+        "DuckDuckGo HTML": 0,
+        "Bing RSS": 10
+      },
+      "provider_errors": [
+        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
+      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "backends_tested": [
-        "Bing RSS"
+        "Bing RSS",
+        "DuckDuckGo HTML"
       ]
     }
   ],
-  "candidate_count": 237,
+  "candidate_count": 236,
   "qualified_count": 46,
-  "published_count": 15
+  "published_count": 15,
+  "verified_employer_postings": 2,
+  "tracked_employer_candidates": 7,
+  "published_verified_employer_postings": 2,
+  "published_tracked_employer_postings": 6
 }
