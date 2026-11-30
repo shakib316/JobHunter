@@ -362,9 +362,41 @@ def enrich(row):
         result["requirements"]=[concise(b,140) for b in req_bullets]
         result["responsibilities"]=[concise(b,140) for b in bullets if b not in req_bullets and not re.search(r"winning as one team|customer driven innovation|agility in action|our culture|we value collaboration",b,re.I)][:3]
         result["page_status"]="Listed in Himalayas API"
-        result["verification_note"]="Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas."
         result["salary"]=normalize_salary(result.get("salary"))
         result["description"]=concise(result.get("description") or result.get("snippet"),260)
+        # Never mistake a job-board listing for an employer application URL.
+        result["apply_url"]=result["source_url"]
+        result["apply_link_type"]="job_board"
+        result["apply_link_label"]="Apply / view on Himalayas"
+        result["verification_note"]="Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page."
+        try:
+            page=requests.get(result["source_url"],headers=HEADERS,timeout=12,allow_redirects=True)
+            if page.ok and "text/html" in page.headers.get("content-type",""):
+                soup=BeautifulSoup(page.text[:1_500_000],"html.parser")
+                ats_hosts=("greenhouse.io","lever.co","myworkdayjobs.com","ashbyhq.com","smartrecruiters.com","icims.com","workable.com","jobvite.com","bamboohr.com","recruitee.com","workday.com")
+                excluded_hosts=("himalayas.app","linkedin.com","indeed.com","glassdoor.com","ziprecruiter.com","facebook.com","twitter.com","x.com","instagram.com")
+                candidates=[]
+                for anchor in soup.find_all("a",href=True):
+                    href=urljoin(page.url,anchor.get("href",""))
+                    parsed=urlparse(href)
+                    if parsed.scheme not in ("http","https") or not parsed.netloc: continue
+                    host=parsed.netloc.lower().split(":")[0]
+                    if any(host==d or host.endswith("."+d) for d in excluded_hosts): continue
+                    label=clean(" ".join([anchor.get_text(" ",strip=True),anchor.get("aria-label",""),anchor.get("title","")]))
+                    path=parsed.path.lower()
+                    is_ats=any(host==d or host.endswith("."+d) for d in ats_hosts)
+                    looks_apply=bool(re.search(r"apply|career|job|vacanc|opening",label+" "+path,re.I))
+                    if is_ats or looks_apply:
+                        candidates.append((0 if is_ats else 1,href,label or "Employer application"))
+                if candidates:
+                    candidates.sort(key=lambda item:item[0])
+                    result["apply_url"]=candidates[0][1]
+                    result["apply_link_type"]="direct"
+                    result["apply_link_label"]="Apply on employer website"
+                    result["verification_note"]="A direct external employer/ATS application link was found on the Himalayas listing page."
+                    result["page_status"]="Himalayas listing checked; external application link found"
+        except Exception as e:
+            result["verification_note"]+=" Direct-link check could not be completed: "+str(e)[:120]
         return result
     try:
         r=requests.get(row["url"],headers=HEADERS,timeout=12,allow_redirects=True)
