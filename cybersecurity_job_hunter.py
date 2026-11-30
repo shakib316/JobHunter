@@ -439,6 +439,13 @@ def is_known_ats_host(host):
     ats=("greenhouse.io","lever.co","myworkdayjobs.com","ashbyhq.com","smartrecruiters.com","icims.com","workable.com","jobvite.com","bamboohr.com","recruitee.com","workday.com","successfactors.com","oraclecloud.com","phenompeople.com","taleo.net")
     return any(host==domain or host.endswith("."+domain) for domain in ats)
 
+def employer_host_matches(host, employer_name):
+    ignored={"inc","incorporated","llc","ltd","limited","plc","corp","corporation","company","co","group","holdings","the","systems","technologies","technology"}
+    host_labels=[p for p in re.split(r"[^a-z0-9]+",(host or "").lower()) if p and p not in {"www","careers","jobs","com","net","org","co","in","uk"}]
+    employer_tokens=[p for p in re.findall(r"[a-z0-9]+",clean(employer_name).lower()) if p not in ignored]
+    employer_core="".join(employer_tokens)
+    return bool(employer_core and any(employer_core in label or label in employer_core for label in host_labels))
+
 def find_jobposting(obj):
     if isinstance(obj,dict):
         kind=obj.get("@type",[])
@@ -693,7 +700,8 @@ def main():
         page_status=str(item.get("page_status",""))
         apply_type=str(item.get("apply_link_type",""))
         source_host=urlparse(item.get("url","")).hostname or ""
-        target_host_match=bool(norm_company(item.get("target_employer","")) and norm_company(item.get("target_employer","")) in norm_company(source_host))
+        structured_org=item.get("structured_hiring_organization","")
+        target_host_match=employer_host_matches(source_host,structured_org)
         official_source=bool(item.get("structured_jobposting_found") and item.get("structured_employer_match") and (is_known_ats_host(source_host) or target_host_match or item.get("source_name")=="Employer careers"))
         ats_destination=apply_type=="direct" and urlparse(item.get("apply_url","")).netloc.lower() not in {"himalayas.app","linkedin.com"}
         item["employer_verified"]=official_source
