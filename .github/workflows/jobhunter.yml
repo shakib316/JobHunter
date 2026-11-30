@@ -57,7 +57,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data
           git diff --cached --quiet || git commit -m "Update CyberJobHunter opportunities"
-          git pull --rebase origin main
+          # Concurrent/queued runs may have produced a newer same-day snapshot.
+          # Prefer this run's generated files when replaying onto the latest main.
+          git pull --rebase -X theirs origin main
           git push
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
