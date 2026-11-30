@@ -23,6 +23,10 @@ HYDERABAD_WATCHLIST=[
     ("Providence India","Lead Cybersecurity Engineer / SIEM Lead Engineer","Hyderabad, Telangana, India","https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180","LinkedIn","Not specified","LinkedIn listing surfaced 22 Nov 2026; confirm active status and full requirements."),
     ("HCLTech","Track Manager - Security Investigations, SIEM","Hyderabad, Telangana, India","https://careers.hcltech.com/job/Track-Manager-Security-Investigations%2C-SIEM/175830-en_US/","Employer careers","Not specified","HCLTech employer careers listing; confirm active status and experience requirements."),
     ("S&P Global","Threat Detection Engineer","Hyderabad, Telangana, India","https://careers.spglobal.com/jobs/332493?lang=en-us","Employer careers","5+ years","S&P Global employer careers listing; confirm active status and full requirements."),
+    ("Vanguard","AI Investigations & Enforcement Analyst","Hyderabad, Telangana, India","https://www.vanguardjobs.com/job/24102457/ai-investigations-enforcement-analyst-hyderabad-in/","Employer careers","5+ years","Official Vanguard vacancy; posted 27 Nov 2026; security investigations, telemetry correlation and response."),
+    ("Vanguard","Cloud Security Engineer, Specialist - AWS Cloud Engineer","Hyderabad, Telangana, India","https://www.vanguardjobs.com/job/24253590/cloud-security-engineer-specialist-aws-cloud-engineer-es-f-hyderabad-in/","Employer careers","5+ years","Official Vanguard vacancy; posted 25 Nov 2026; AWS/Azure cloud security, SIEM and incident response."),
+    ("Vanguard","Cloud Security Engineer, Specialist - IAM AWS Cloud Java","Hyderabad, Telangana, India","https://www.vanguardjobs.com/job/24231072/cloud-security-engineer-specialist-iam-aws-cloud-java-hyderabad-in/","Employer careers","Not specified","Official Vanguard vacancy; posted 19 Nov 2026; cloud security platform and IAM."),
+    ("S&P Global","Network Security Engineer","Hyderabad, Telangana, India","https://careers.spglobal.com/jobs/332726?lang=en-us","Employer careers","7+ years","Official S&P Global vacancy; posted 5 Nov 2026; enterprise firewalls, VPN, segmentation and incident response."),
 
 ]
 BAD=re.compile(r"documentation|product overview|pricing|course|certification|interview questions|salary guide|what is |definition|linkedin\.com/(in|company)/",re.I)
@@ -589,7 +593,7 @@ def main():
         return
     # Enrich only the strongest 60 leads to keep scheduled runs predictable.
     raw=sorted(raw,key=lambda r:(bool(company_classification({"company":r.get("api_company") or "","target_employer":r.get("target_employer","")})["tracked_company"]),rough_score(r)),reverse=True)[:100]
-    enriched=[rank(enrich(x)) for x in raw]\n    for item in enriched:\n        item.update(company_classification(item))\n        item["source_label"]=item.get("source_name") or item.get("discovery_source","Job source")
+    enriched=[rank(enrich(x)) for x in raw]\n    for item in enriched:\n        item.update(company_classification(item))\n        if item["company_tracking"]=="Tracked company":\n            item["score"]=min(100,item["score"]+6)\n            item["fit_reasons"].append("Employer belongs to the configured 85-company target list")\n        elif item["company_tracking"]=="Tracked target · employer unverified":\n            item["score"]=min(100,item["score"]+3)\n            item["fit_reasons"].append("Search was run for a configured target; employer identity still needs confirmation")\n        item["source_label"]=item.get("source_name") or item.get("discovery_source","Job source")
     enriched=[x for x in enriched if location_allowed(x.get("location",""),x.get("description",""))]
     today=now.date()
     def is_current(x):
