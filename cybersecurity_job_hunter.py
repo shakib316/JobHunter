@@ -384,8 +384,12 @@ def enrich(row):
     if row.get("source_name")=="Himalayas":
         for skill in SKILLS:
             if re.search(re.escape(skill),result["description"],re.I): result["skills"].append(skill)
-        exp=re.search(r"(\d{1,2})\s*\+?\s*(?:years|yrs)",result["description"],re.I)
-        if exp: result["experience"]=exp.group(1)+"+ years (from job description)"
+        exp_text=" ".join(bullets)
+        exp_matches=re.findall(r"(?:minimum|min\.?|at least|experience\s*:\s*)\s*(\d{1,2})\s*\+?\s*(?:years|yrs)",exp_text,re.I)
+        if not exp_matches:
+            exp_matches=re.findall(r"(\d{1,2})\s*\+\s*(?:years|yrs)\s+(?:of\s+)?experience",exp_text,re.I)
+        if exp_matches:
+            result["experience"]=str(min(map(int,exp_matches)))+"+ years (from requirements)"
         bullets=row.get("api_bullets") or []
         req_bullets=[b for b in bullets if re.search(r"requirement|qualification|experience|years|must have|you have|we are looking for",b,re.I)][:3]
         result["requirements"]=[concise(b,140) for b in req_bullets]
@@ -529,7 +533,12 @@ def rank(x):
     loc=x["location"].lower()
     location=20 if "hyderabad" in loc else 18 if "remote india" in loc else 16 if any(k in loc for k in ["delhi","gurgaon","gurugram","noida"]) else 15 if "india" in loc else 12 if "remote" in loc else 3
     seniority=5 if re.search(r"senior|lead|staff|principal",t) else 2
-    experience=5 if re.search(r"6\+? years|7\+? years|8\+? years|6-\d+ years|7-\d+ years",x.get("experience","").lower()) or re.search(r"\b(?:6|7|8)\+?\s*(?:years|yrs)",blob) else 0
+    exp_text=x.get("experience","").lower()
+    exp_match=re.search(r"(\d{1,2})\s*\+?\s*(?:years|yrs)",exp_text)
+    required_years=int(exp_match.group(1)) if exp_match else None
+    experience=7 if required_years is not None and required_years<=7 else 0
+    experience_penalty=(min(22,(required_years-7)*7) if required_years is not None and required_years>7 else 0)
+    x["experience_fit"]="Not specified" if required_years is None else ("Within 7-year profile" if required_years<=7 else f"Potential gap: role asks {required_years}+ years; profile has 7 years")
     employer=5 if x["company"]!="Employer not verified" else 0
     penalties=18 if re.search(r"intern|junior|graduate|entry.level|analyst i\b",t) else 0
     # Fresh postings should not be buried below older listings with similar profile fit.
@@ -543,7 +552,7 @@ def rank(x):
     except (TypeError,ValueError):
         age_days=None
     x["freshness_points"]=freshness
-    x["score"]=max(0,min(100,title+skill+location+seniority+experience+employer-penalties+freshness))
+    x["score"]=max(0,min(100,title+skill+location+seniority+experience+employer-penalties-experience_penalty+freshness))
     x["fit_reasons"]=[]
     if freshness: x["fit_reasons"].append("Recently posted; freshness boost applied")
     if any(k in blob for k in ["google secops","chronicle","splunk","soar","siem"]): x["fit_reasons"].append("Direct SIEM/SOAR platform alignment")
@@ -552,7 +561,8 @@ def rank(x):
     if "hyderabad" in loc: x["fit_reasons"].append("Preferred Hyderabad location")
     elif "remote india" in loc: x["fit_reasons"].append("Remote India eligibility indicated")
     elif "remote" in loc: x["fit_reasons"].append("Remote opportunity; country eligibility should be checked")
-    if experience: x["fit_reasons"].append("Experience band aligns with a 7-year profile")
+    if required_years is not None and required_years<=7: x["fit_reasons"].append("Minimum experience requirement is within a 7-year profile")
+    elif required_years is not None: x["fit_reasons"].append(f"Experience gap: vacancy asks {required_years}+ years; profile has 7 years")
     if not x["fit_reasons"]: x["fit_reasons"].append("Relevant security role; validate detailed requirements")
     x["description"]=concise(x.get("description") or x.get("snippet"),260)
     x["salary"]=normalize_salary(x.get("salary"))
@@ -596,6 +606,12 @@ def main():
     enriched=[rank(enrich(x)) for x in raw]
     for item in enriched:
         item.update(company_classification(item))
+        page_status=str(item.get("page_status",""))
+        apply_type=str(item.get("apply_link_type",""))
+        official_source=item.get("source_name")=="Employer careers" and ("Structured JobPosting" in page_status or page_status.startswith("Fetched (HTTP 200)"))
+        ats_destination=apply_type=="direct" and urlparse(item.get("apply_url","")).netloc.lower() not in {"himalayas.app","linkedin.com"}
+        item["employer_verified"]=bool(official_source or ats_destination)
+        item["employer_verification_status"]="Employer listing verified" if official_source else ("Employer application link found" if ats_destination else "Employer not independently verified")
         if item["company_tracking"]=="Tracked company":
             item["score"]=min(100,item["score"]+6)
             item["fit_reasons"].append("Employer belongs to the configured 85-company target list")
@@ -632,17 +648,27 @@ def main():
         return
     # Freshness is the primary ordering key; relevance breaks ties.
     enriched.sort(key=lambda x:(x.get("freshness_points",0),x["score"],"hyderabad" in x["location"].lower(),"remote" in x["location"].lower()),reverse=True)
-    # Deduplicate on canonical URL and similar role+company.
-    chosen=[]; seen=set()
+    # Deduplicate canonical URLs and near-identical titles at the same employer.
+    from difflib import SequenceMatcher
+    chosen=[]; seen_urls=set()
     for x in enriched:
-        k=(re.sub(r"[^a-z0-9]","",x["title"].lower()),x["company"].lower())
-        if k in seen: continue
-        seen.add(k); chosen.append(x)
+        canonical=re.sub(r"[?#].*$","",x.get("url","")).rstrip("/").lower()
+        if canonical in seen_urls: continue
+        company_key=norm_company(x.get("company",""))
+        title_key=re.sub(r"[^a-z0-9]+"," ",x.get("title","").lower()).strip()
+        duplicate=False
+        for kept in chosen:
+            if norm_company(kept.get("company",""))!=company_key: continue
+            kept_title=re.sub(r"[^a-z0-9]+"," ",kept.get("title","").lower()).strip()
+            if title_key==kept_title or SequenceMatcher(None,title_key,kept_title).ratio()>=0.90:
+                duplicate=True; break
+        if duplicate: continue
+        seen_urls.add(canonical); chosen.append(x)
         if len(chosen)>=MAX_RESULTS: break
     stamp=now.strftime("%Y-%m-%d %H:%M UTC")
     health_payload["qualified_count"]=len(enriched); health_payload["published_count"]=len(chosen)
     (DATA/"health.json").write_text(json.dumps(health_payload,indent=2,ensure_ascii=False),encoding="utf-8")
-    payload={"project":"CyberJobHunter","generated_at":stamp,"generated_at_iso":now.isoformat(),"total_candidates":discovered_count,"candidates_enriched":min(discovered_count,60),"qualified_count":len(enriched),"count":len(chosen),"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"results":chosen,"disclaimer":"Search-engine discovery can miss vacancies or surface stale listings. Confirm status, location, eligibility and details on the employer's official careers page."}
+    payload={"project":"CyberJobHunter","generated_at":stamp,"generated_at_iso":now.isoformat(),"total_candidates":discovered_count,"candidates_enriched":min(discovered_count,100),"qualified_count":len(enriched),"count":len(chosen),"profile":{"title":"Security Engineer","experience_years":7,"focus":["Google SecOps","Chronicle","Splunk","SIEM","SOAR","YARA-L","BindPlane","Cribl","Detection Engineering","Cloud Security"]},"search_coverage":{"cybersecurity_vendors":len(VENDORS),"named_gccs":len(GCCS),"employer_searches_configured":len(VENDORS)+len(GCCS),"employer_searches_completed":sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable"}),"broad_discovery_queries":len(broad_search_queries()),"locations_priority":LOCATIONS+["Multi-location roles including any requested city","Pan-India / All-India roles"]},"employer_coverage":employer_coverage,"broad_search_coverage":broad_coverage,"source_health":source_health,"results":chosen,"disclaimer":"Search-engine discovery can miss vacancies or surface stale listings. Confirm status, location, eligibility and details on the employer's official careers page."}
     payload["run_status"]="completed"
     publish_snapshot(payload,chosen)
     print(f"Published {len(chosen)} ranked jobs to docs/data at {stamp}")
