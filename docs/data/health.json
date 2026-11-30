@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 14:41 UTC",
+  "generated_at": "2026-11-30 15:51 UTC",
   "source_health": {
     "RemoteOK": {
       "status": "ok",
@@ -33,9 +33,9 @@
       "companies_checked": 85,
       "companies_with_provider_errors": 0,
       "companies_with_matches": 58,
-      "candidate_links": 145,
-      "matching_jobs": 145,
-      "raw_results_seen": 694,
+      "candidate_links": 163,
+      "matching_jobs": 163,
+      "raw_results_seen": 814,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -46,7 +46,7 @@
       ],
       "provider_result_counts": {
         "Bing RSS": 717,
-        "DDGS Metasearch": 371
+        "DDGS Metasearch": 441
       },
       "backend_probe": {
         "status": "ok",
@@ -56,7 +56,7 @@
         ],
         "provider_result_counts": {
           "Bing RSS": 717,
-          "DDGS Metasearch": 371
+          "DDGS Metasearch": 441
         },
         "provider_errors": [],
         "note": "Bing RSS and DDGS Metasearch are independently attempted for every employer and broad query."
@@ -65,9 +65,9 @@
     },
     "Employer metasearch": {
       "status": "ok",
-      "raw_results_seen": 694,
-      "candidate_links": 145,
-      "matching_jobs": 145,
+      "raw_results_seen": 814,
+      "candidate_links": 163,
+      "matching_jobs": 163,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
@@ -75,7 +75,7 @@
       ],
       "provider_result_counts": {
         "Bing RSS": 717,
-        "DDGS Metasearch": 371
+        "DDGS Metasearch": 441
       },
       "backend_probe": {
         "status": "ok",
@@ -85,7 +85,7 @@
         ],
         "provider_result_counts": {
           "Bing RSS": 717,
-          "DDGS Metasearch": 371
+          "DDGS Metasearch": 441
         },
         "provider_errors": [],
         "note": "Bing RSS and DDGS Metasearch are independently attempted for every employer and broad query."
@@ -95,7 +95,7 @@
       "status": "ok",
       "queries_attempted": 6,
       "raw_results_seen": 111,
-      "matching_jobs": 12,
+      "matching_jobs": 10,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -108,13 +108,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 9,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -128,13 +128,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 9,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -148,13 +148,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "queries_with_results": 2,
+      "results_seen": 12,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -168,13 +168,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
+      "queries_with_results": 2,
       "results_seen": 10,
       "candidate_links": 9,
       "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -188,13 +188,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 9,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -209,9 +209,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 8,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 13,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 7,
         "DDGS Metasearch": 7
@@ -228,13 +228,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 12,
+      "queries_with_results": 1,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -249,9 +249,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 12,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 7,
         "DDGS Metasearch": 7
@@ -269,7 +269,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
@@ -289,7 +289,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 10,
+      "results_seen": 11,
       "candidate_links": 6,
       "matching_jobs": 6,
       "provider_result_counts": {
@@ -308,13 +308,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 12,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -329,7 +329,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 11,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
@@ -349,9 +349,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 11,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 7,
         "DDGS Metasearch": 7
@@ -368,13 +368,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -388,13 +388,13 @@
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 12,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -409,9 +409,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 10,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 7,
         "DDGS Metasearch": 7
@@ -428,13 +428,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 12,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -449,7 +449,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 11,
+      "results_seen": 13,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -468,13 +468,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 11,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -488,13 +488,13 @@
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -509,7 +509,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 12,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -529,7 +529,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 12,
+      "results_seen": 11,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -548,13 +548,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 13,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -589,9 +589,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 13,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 7,
         "DDGS Metasearch": 7
@@ -608,13 +608,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 2,
+      "results_seen": 9,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -628,13 +628,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "queries_with_results": 2,
+      "results_seen": 12,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -688,13 +688,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 11,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -729,7 +729,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 11,
+      "results_seen": 14,
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
@@ -749,7 +749,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 8,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -768,13 +768,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -789,9 +789,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 9,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 7,
         "DDGS Metasearch": 7
@@ -809,7 +809,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 9,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -830,8 +830,8 @@
       "queries_attempted": 1,
       "queries_with_results": 2,
       "results_seen": 11,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DDGS Metasearch": 7
@@ -869,7 +869,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 6,
+      "results_seen": 8,
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
@@ -889,7 +889,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -948,13 +948,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 12,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "queries_with_results": 1,
+      "results_seen": 9,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 9,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -969,7 +969,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 8,
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
@@ -989,7 +989,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 8,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -1009,9 +1009,9 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 8,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 7,
         "DDGS Metasearch": 7
@@ -1025,6 +1025,26 @@
     },
     {
       "company": "Mindgard",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 11,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Robust Intelligence",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
       "queries_attempted": 1,
@@ -1044,32 +1064,12 @@
       ]
     },
     {
-      "company": "Robust Intelligence",
-      "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "DDGS Metasearch": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "Netskope",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 8,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
@@ -1088,13 +1088,13 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 13,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1148,13 +1148,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1168,13 +1168,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1188,13 +1188,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1209,7 +1209,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1229,7 +1229,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 6,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1249,7 +1249,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 9,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -1266,15 +1266,15 @@
     {
       "company": "Billtrust",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "queries_with_results": 1,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1285,146 +1285,6 @@
     },
     {
       "company": "Sanofi",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "JLL",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "DDGS Metasearch": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Acumatica",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 6,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 6,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Blackbaud",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Regeneron",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Amgen",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 13,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 10,
-        "DDGS Metasearch": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Eli Lilly",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 7,
-        "DDGS Metasearch": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Citizens Financial Group",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
@@ -1444,12 +1304,152 @@
       ]
     },
     {
+      "company": "JLL",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 7,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Acumatica",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 6,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Blackbaud",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Regeneron",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 9,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Amgen",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 2,
+      "results_seen": 13,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Eli Lilly",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Citizens Financial Group",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 1,
+      "queries_with_results": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 7,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
       "company": "Nationwide",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 11,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1466,15 +1466,15 @@
     {
       "company": "HCA Healthcare",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "queries_with_results": 2,
+      "results_seen": 9,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1488,13 +1488,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1508,13 +1508,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 13,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1528,13 +1528,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 12,
+      "queries_with_results": 1,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1549,7 +1549,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 8,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1588,13 +1588,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 12,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1648,13 +1648,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
-      "results_seen": 8,
+      "queries_with_results": 1,
+      "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1668,13 +1668,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 2,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1688,13 +1688,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 11,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1708,13 +1708,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 10,
+      "queries_with_results": 2,
+      "results_seen": 13,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1728,13 +1728,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1749,7 +1749,7 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 2,
-      "results_seen": 7,
+      "results_seen": 9,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -1768,13 +1768,13 @@
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 1,
-      "queries_with_results": 1,
-      "results_seen": 7,
+      "queries_with_results": 2,
+      "results_seen": 8,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -1788,13 +1788,13 @@
       "category": "GCC",
       "status": "match",
       "queries_attempted": 1,
-      "queries_with_results": 2,
+      "queries_with_results": 1,
       "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -1804,8 +1804,8 @@
       ]
     }
   ],
-  "candidate_count": 199,
-  "qualified_count": 48,
+  "candidate_count": 219,
+  "qualified_count": 47,
   "published_count": 15,
   "verified_employer_postings": 2,
   "tracked_employer_candidates": 8,
