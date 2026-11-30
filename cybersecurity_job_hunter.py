@@ -678,7 +678,26 @@ def main():
         return
     # Enrich every discovered candidate; dashboard display remains capped at MAX_RESULTS.
     raw=sorted(raw,key=lambda r:(bool(company_classification({"company":r.get("api_company") or "","target_employer":r.get("target_employer","")})["tracked_company"]),rough_score(r)),reverse=True)
-    def safe_enrich(candidate):\n        try: return rank(enrich(candidate))\n        except Exception as exc:\n            fallback={**candidate,"company":candidate.get("api_company") or "Employer not verified","location":candidate.get("api_location") or "Not specified","description":candidate.get("snippet",\"\"),"salary":candidate.get("api_salary") or "Not disclosed","experience":candidate.get("api_experience") or "Not specified","date_posted":format_posted_date(candidate.get("api_date_posted")),"valid_through":"Not specified","apply_url":candidate.get("apply_url") or candidate.get("url",""),"source_url":candidate.get("source_url") or candidate.get("url",""),"source_name":candidate.get("source_name") or candidate.get("discovery_source","Job source"),"page_status":"Enrichment failed: "+str(exc)[:140],"skills":[],"fit_reasons":[],"responsibilities":[],"requirements":[]}\n            return rank(fallback)\n    with ThreadPoolExecutor(max_workers=12) as pool:\n        enriched=list(pool.map(safe_enrich,raw))
+    def safe_enrich(candidate):
+        try:
+            return rank(enrich(candidate))
+        except Exception as exc:
+            fallback={**candidate,
+                "company":candidate.get("api_company") or "Employer not verified",
+                "location":candidate.get("api_location") or "Not specified",
+                "description":candidate.get("snippet",""),
+                "salary":candidate.get("api_salary") or "Not disclosed",
+                "experience":candidate.get("api_experience") or "Not specified",
+                "date_posted":format_posted_date(candidate.get("api_date_posted")),
+                "valid_through":"Not specified",
+                "apply_url":candidate.get("apply_url") or candidate.get("url",""),
+                "source_url":candidate.get("source_url") or candidate.get("url",""),
+                "source_name":candidate.get("source_name") or candidate.get("discovery_source","Job source"),
+                "page_status":"Enrichment failed: "+str(exc)[:140],
+                "skills":[],"fit_reasons":[],"responsibilities":[],"requirements":[]}
+            return rank(fallback)
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        enriched=list(pool.map(safe_enrich,raw))
     for item in enriched:
         item.update(company_classification(item))
         page_status=str(item.get("page_status",""))
