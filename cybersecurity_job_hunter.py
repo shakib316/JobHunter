@@ -2,7 +2,7 @@
 """CyberJobHunter: scheduled discovery, enrichment, scoring and JSON/CSV publishing."""
 from __future__ import annotations
 import csv, json, re, time, hashlib, html
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse, urlencode, parse_qs, unquote, urljoin
@@ -246,146 +246,130 @@ def discover():
         row.update({"source_url":url,"source_name":source,"api_experience":experience,"apply_url":url,"verification_note":note})
         add(row); watch_count+=1
     health["Hyderabad employer watchlist"]={"status":"configured","matching_jobs":watch_count,"note":"Direct Hyderabad listings are re-fetched and enriched each scheduled run."}
-    # Search all 85 named employers with four independent role-family query variants each.
-    # Search-engine coverage is a discovery mechanism, not proof of vacancy absence.
-    # first; DDGS is a last-resort fallback because all of its backends recently
-    # returned "No results found" even for a broad connectivity query.
+    # Search all configured employers with two independent providers in a bounded
+    # global queue. Do not serially wait employer-by-employer or run slow fallback
+    # backends for every empty query: that made a full run take tens of minutes.
     employer_coverage=[]
     broad_coverage=[]
     all_queries=search_queries()
-    provider_order=["Bing RSS","DuckDuckGo HTML","DDGS auto","DDGS bing","DDGS brave","DDGS google","DDGS yahoo"]
-    selected_backend=None
-    backend_probe={"status":"not_tested","selected_backend":None,"results_seen":0,"attempts":[]}
-    try:
-        with DDGS(timeout=6) as ddgs:
-            def run_provider(provider, query):
-                if provider=="Bing RSS": return bing_rss_search(session,query,timeout=6)
-                if provider=="DuckDuckGo HTML": return duckduckgo_html_search(session,query,timeout=6)
-                backend=provider.split(" ",1)[1]
-                return list(ddgs.text(query,max_results=10,region="in-en",backend=backend) or [])
-            probe_query="security engineer jobs India"
-            for provider in provider_order:
-                attempt={"backend":provider,"status":"no_results"}
-                try:
-                    probe_hits=run_provider(provider,probe_query)
-                    attempt["results_seen"]=len(probe_hits)
-                    if probe_hits:
-                        attempt["status"]="ok"
-                        selected_backend=provider
-                        backend_probe={"status":"ok","selected_backend":provider,"probe_query":probe_query,"results_seen":len(probe_hits),"attempts":backend_probe["attempts"]+[attempt]}
-                        break
-                except Exception as probe_error:
-                    message=str(probe_error)[:180]
-                    if "no results found" in message.lower():
-                        attempt["status"]="no_results"
-                    else:
-                        attempt["status"]="error"
-                        attempt["error"]=message
-                backend_probe["attempts"].append(attempt)
-            if not selected_backend:
-                backend_probe["status"]="error" if any(x["status"]=="error" for x in backend_probe["attempts"]) else "no_results"
-                backend_probe["error"]="No HTTP or DDGS search provider returned results for the connectivity probe."
-                for employer,q in all_queries:
-                    category="Cybersecurity vendor" if employer in VENDORS else "GCC"
-                    employer_coverage.append({"company":employer,"category":category,"status":"search_unavailable","results_seen":0,"matching_jobs":0,"error":backend_probe["error"],"backends_tested":provider_order})
-                for label,q in broad_search_queries():
-                    broad_coverage.append({"query":label,"status":"search_unavailable","results_seen":0,"matching_jobs":0,"error":backend_probe["error"]})
-            else:
-                for employer,q in all_queries:
-                    category="Cybersecurity vendor" if employer in VENDORS else "GCC"
-                    hits=[]; provider_errors=[]
-                    query_variants=[
-                        f'"{employer}" ("security engineer" OR "cybersecurity engineer" OR "information security engineer" OR "security platform engineer") (Hyderabad OR India OR remote) jobs',
-                        f'"{employer}" (SIEM OR SOAR OR Splunk OR Chronicle OR "security operations" OR SOC OR "detection engineer") (Hyderabad OR India OR remote) careers',
-                        f'"{employer}" ("cloud security" OR "identity security" OR IAM OR "incident response" OR "threat detection" OR "cyber defense") (India OR Hyderabad OR remote) jobs',
-                        f'"{employer}" ("product security" OR "application security" OR DevSecOps OR "vulnerability management" OR "security analyst" OR "security lead") (India OR Hyderabad OR remote) careers'
-                    ]
-                    collected={}
-                    providers_tried=[]
-                    provider_counts={}
-                    query_result_counts=[]
-                    primary_providers=["Bing RSS","DuckDuckGo HTML"]
-                    fallback_providers=[x for x in provider_order if x not in primary_providers]
-                    for search_q in query_variants:
-                        query_hits=[]
-                        # Always query two independent search providers for every
-                        # employer/query. A hit from Bing must never suppress DDG.
-                        # Run both primary providers concurrently to keep the expanded
-                        # coverage practical within the scheduled workflow timeout.
-                        with ThreadPoolExecutor(max_workers=2) as pool:
-                            futures={provider:pool.submit(run_provider,provider,search_q) for provider in primary_providers}
-                            for provider in primary_providers:
-                                providers_tried.append(provider)
-                                try:
-                                    provider_hits=futures[provider].result()
-                                    provider_counts[provider]=provider_counts.get(provider,0)+len(provider_hits)
-                                    query_hits.extend(provider_hits)
-                                except Exception as search_error:
-                                    message=str(search_error)[:180]
-                                    if "no results found" not in message.lower():
-                                        provider_errors.append(provider+": "+message)
-                        # Use additional DDGS backends only when both independent
-                        # primary providers return no hits for this query.
-                        if not query_hits:
-                            for provider in fallback_providers:
-                                providers_tried.append(provider)
-                                try:
-                                    provider_hits=run_provider(provider,search_q)
-                                    provider_counts[provider]=provider_counts.get(provider,0)+len(provider_hits)
-                                    query_hits.extend(provider_hits)
-                                    if provider_hits: break
-                                except Exception as search_error:
-                                    message=str(search_error)[:180]
-                                    if "no results found" not in message.lower():
-                                        provider_errors.append(provider+": "+message)
-                        query_result_counts.append(len(query_hits))
-                        for hit in query_hits:
-                            hit_url=clean(hit.get("href") or hit.get("url"))
-                            if hit_url: collected.setdefault(hit_url.split("?")[0].rstrip("/").lower(),hit)
-                    hits=list(collected.values()); seen=len(hits); matched=0
-                    error="; ".join(dict.fromkeys(provider_errors))[:500] if provider_errors else ""
-                    for hit in hits:
-                        url=clean(hit.get("href") or hit.get("url")); title=clean(hit.get("title")); snippet=clean(hit.get("body") or hit.get("snippet"))
-                        if not url or not title or BAD.search(title+" "+url) or not valid_search_hit(title,url): continue
-                        # Include role-family language beyond literal "security engineer";
-                        # the full page is subsequently checked for location and fit.
-                        role_signal=r"security|cyber|infosec|information security|siem|soar|detection|threat|incident response|soc|devsecops|identity|iam|vulnerability|cyber defense|cyber defence"
-                        if not re.search(role_signal,title+" "+snippet,re.I): continue
-                        add({"title":title,"url":url,"snippet":snippet,"target_employer":employer,"search_query":q,"api_location":"Not specified","search_query_location":"India priority; full page location check","discovery_source":"Employer search","search_providers":list(dict.fromkeys(providers_tried))})
-                        matched+=1
-                    status="match" if matched else ("partial" if error else ("no_results_returned" if seen==0 else "results_filtered_out"))
-                    employer_coverage.append({"company":employer,"category":category,"status":status,"queries_attempted":len(query_variants),"queries_with_results":sum(1 for n in query_result_counts if n),"results_seen":seen,"candidate_links":matched,"matching_jobs":matched,"provider_result_counts":provider_counts,"provider_errors":list(dict.fromkeys(provider_errors))[:8],"error":error,"backends_tested":list(dict.fromkeys(providers_tried)) or primary_providers})
-                    time.sleep(.12)
-                for label,q in broad_search_queries():
-                    seen=0; matched=0; error=""
-                    try:
-                        hits=run_provider(selected_backend,q)
-                        seen=len(hits)
-                        for hit in hits:
-                            url=clean(hit.get("href") or hit.get("url")); title=clean(hit.get("title")); snippet=clean(hit.get("body") or hit.get("snippet"))
-                            if not url or not title or BAD.search(title+" "+url) or not valid_search_hit(title,url): continue
-                            if not re.search(r"security|cyber|siem|soar|detection|threat|incident|soc|devsecops",title+" "+snippet,re.I): continue
-                            add({"title":title,"url":url,"snippet":snippet,"target_employer":label,"search_query":q,"api_location":"Not specified","search_query_location":"India priority; full page location check","discovery_source":"Broad search"})
-                            matched+=1
-                    except Exception as search_error:
-                        message=str(search_error)[:180]
-                        if "no results found" not in message.lower(): error=message
-                    broad_coverage.append({"query":label,"status":"error" if error else ("match" if matched else ("no_results_returned" if seen==0 else "results_filtered_out")),"results_seen":seen,"matching_jobs":matched,"error":error})
-                    time.sleep(.12)
-        # Coverage is measured by unique configured employers, not by raw rows.
-        unique_coverage={norm_company(x["company"]):x for x in employer_coverage}
-        employer_coverage=list(unique_coverage.values())
-        checked=sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable","partial"})
-        raw_seen=sum(x["results_seen"] for x in employer_coverage)
-        provider_ready=selected_backend is not None
-        providers_used=sorted({p for x in employer_coverage for p in x.get("backends_tested",[])})
-        health["Employer-by-employer search"]={"status":"ok" if provider_ready and checked==len(all_queries) else ("partial" if provider_ready else "degraded"),"companies_configured":len(all_queries),"companies_checked":checked,"companies_with_matches":sum(1 for x in employer_coverage if x["matching_jobs"]),"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),"matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"raw_results_seen":raw_seen,"providers_used":providers_used,"primary_providers_required":["Bing RSS","DuckDuckGo HTML"],"selected_backend":selected_backend,"backend_probe":backend_probe,"note":"Two independent search providers are queried for every employer query. candidate_links remain unverified leads until the employer posting is fetched and validated; no_results_returned is not proof that an employer has no vacancy."}
-        health["Employer metasearch"]={"status":"ok" if provider_ready and checked==len(all_queries) else ("partial" if provider_ready else "degraded"),"raw_results_seen":raw_seen,"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),"matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"queries_attempted":len(employer_coverage),"providers_used":providers_used,"selected_backend":selected_backend,"backend_probe":backend_probe}
-        health["Broad market discovery"]={"status":"ok" if provider_ready and all(x["status"] not in {"error","search_unavailable"} for x in broad_coverage) else "degraded","queries_attempted":len(broad_coverage),"raw_results_seen":sum(x["results_seen"] for x in broad_coverage),"matching_jobs":sum(x["matching_jobs"] for x in broad_coverage),"selected_backend":selected_backend}
-    except Exception as e:
-        health["Employer metasearch"]={"status":"error","error":str(e)[:220],"backend_probe":backend_probe}
-        health["Employer-by-employer search"]={"status":"error","companies_configured":len(all_queries),"companies_checked":0,"raw_results_seen":0,"error":str(e)[:220],"backend_probe":backend_probe}
-        print("Employer search unavailable:",str(e)[:180])
+    primary_providers=["Bing RSS","DuckDuckGo HTML"]
+    provider_counts_global={p:0 for p in primary_providers}
+    provider_errors_global=[]
+    backend_probe={"status":"pending","providers":primary_providers,"attempts":[]}
+    def run_provider(provider, query):
+        if provider=="Bing RSS": return bing_rss_search(session,query,timeout=8)
+        return duckduckgo_html_search(session,query,timeout=8)
+    tasks=[]
+    query_by_company={}
+    for employer,_ in all_queries:
+        # A single high-recall query combines the user's target role families.
+        q=(f'"{employer}" (security OR cybersecurity OR "information security" OR infosec '
+           f'OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR "security operations" '
+           f'OR "detection engineer" OR "cloud security" OR IAM OR "incident response" '
+           f'OR "threat detection" OR DevSecOps OR "product security" OR "application security") '
+           f'(Hyderabad OR India OR remote) (jobs OR careers)')
+        query_by_company[employer]=q
+        for provider in primary_providers:
+            tasks.append(("employer",employer,q,provider))
+    broad_tasks=[]
+    for label,q in broad_search_queries():
+        for provider in primary_providers:
+            tasks.append(("broad",label,q,provider))
+    results_by_key={}
+    # 24 concurrent HTTP requests, each bounded to 8 seconds. Even a slow provider
+    # cannot serialize the 85-employer scan.
+    with ThreadPoolExecutor(max_workers=24) as pool:
+        future_map={pool.submit(run_provider,provider,q):(kind,label,q,provider)
+                    for kind,label,q,provider in tasks}
+        for future in as_completed(future_map):
+            kind,label,q,provider=future_map[future]
+            key=(kind,label)
+            bucket=results_by_key.setdefault(key,{"hits":[],"counts":{},"errors":[],"providers":[]})
+            bucket["providers"].append(provider)
+            try:
+                found=future.result()
+                bucket["counts"][provider]=len(found)
+                bucket["hits"].extend(found)
+                provider_counts_global[provider]+=len(found)
+            except Exception as search_error:
+                message=str(search_error)[:180]
+                bucket["counts"][provider]=0
+                bucket["errors"].append(provider+": "+message)
+                provider_errors_global.append(provider+": "+message)
+    backend_probe={"status":"ok" if any(provider_counts_global.values()) else "no_results",
+                   "providers":primary_providers,
+                   "provider_result_counts":provider_counts_global,
+                   "provider_errors":list(dict.fromkeys(provider_errors_global))[:12],
+                   "note":"Both independent providers are attempted for every employer and broad query."}
+    for employer,_ in all_queries:
+        category="Cybersecurity vendor" if employer in VENDORS else "GCC"
+        bucket=results_by_key.get(("employer",employer),{"hits":[],"counts":{},"errors":[],"providers":[]})
+        collected={}
+        for hit in bucket["hits"]:
+            hit_url=clean(hit.get("href") or hit.get("url"))
+            if hit_url: collected.setdefault(hit_url.split("?")[0].rstrip("/").lower(),hit)
+        matched=0
+        for hit in collected.values():
+            url=clean(hit.get("href") or hit.get("url"))
+            title=clean(hit.get("title"))
+            snippet=clean(hit.get("body") or hit.get("snippet"))
+            if not url or not title or BAD.search(title+" "+url) or not valid_search_hit(title,url): continue
+            role_signal=r"security|cyber|infosec|information security|siem|soar|detection|threat|incident response|soc|devsecops|identity|iam|vulnerability|cyber defense|cyber defence"
+            if not re.search(role_signal,title+" "+snippet,re.I): continue
+            add({"title":title,"url":url,"snippet":snippet,"target_employer":employer,
+                 "search_query":query_by_company[employer],"api_location":"Not specified",
+                 "search_query_location":"India priority; full page location check",
+                 "discovery_source":"Employer search",
+                 "search_providers":list(dict.fromkeys(bucket["providers"]))})
+            matched+=1
+        seen=len(collected)
+        errors=list(dict.fromkeys(bucket["errors"]))
+        status="match" if matched else ("partial" if errors else ("no_results_returned" if seen==0 else "results_filtered_out"))
+        employer_coverage.append({"company":employer,"category":category,"status":status,
+            "queries_attempted":1,"queries_with_results":sum(1 for n in bucket["counts"].values() if n),
+            "results_seen":seen,"candidate_links":matched,"matching_jobs":matched,
+            "provider_result_counts":bucket["counts"],"provider_errors":errors[:8],
+            "error":"; ".join(errors)[:500],"backends_tested":primary_providers})
+    for label,q in broad_search_queries():
+        bucket=results_by_key.get(("broad",label),{"hits":[],"counts":{},"errors":[],"providers":[]})
+        seen=len(bucket["hits"]); matched=0
+        for hit in bucket["hits"]:
+            url=clean(hit.get("href") or hit.get("url"))
+            title=clean(hit.get("title"))
+            snippet=clean(hit.get("body") or hit.get("snippet"))
+            if not url or not title or BAD.search(title+" "+url) or not valid_search_hit(title,url): continue
+            if not re.search(r"security|cyber|siem|soar|detection|threat|incident|soc|devsecops",title+" "+snippet,re.I): continue
+            add({"title":title,"url":url,"snippet":snippet,"target_employer":label,
+                 "search_query":q,"api_location":"Not specified",
+                 "search_query_location":"India priority; full page location check",
+                 "discovery_source":"Broad search",
+                 "search_providers":list(dict.fromkeys(bucket["providers"]))})
+            matched+=1
+        errors=list(dict.fromkeys(bucket["errors"]))
+        broad_coverage.append({"query":label,"status":"error" if errors else ("match" if matched else ("no_results_returned" if seen==0 else "results_filtered_out")),
+            "results_seen":seen,"matching_jobs":matched,"provider_result_counts":bucket["counts"],
+            "provider_errors":errors[:6],"backends_tested":primary_providers})
+    unique_coverage={norm_company(x["company"]):x for x in employer_coverage}
+    employer_coverage=list(unique_coverage.values())
+    checked=sum(1 for x in employer_coverage if x["status"] not in {"error","search_unavailable","partial"})
+    raw_seen=sum(x["results_seen"] for x in employer_coverage)
+    providers_used=primary_providers
+    health["Employer-by-employer search"]={"status":"ok" if checked==len(all_queries) and not provider_errors_global else "partial",
+        "companies_configured":len(all_queries),"companies_checked":checked,
+        "companies_with_matches":sum(1 for x in employer_coverage if x["matching_jobs"]),
+        "candidate_links":sum(x["matching_jobs"] for x in employer_coverage),
+        "matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),"raw_results_seen":raw_seen,
+        "providers_used":providers_used,"primary_providers_required":primary_providers,
+        "provider_result_counts":provider_counts_global,"backend_probe":backend_probe,
+        "note":"Both independent providers are attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."}
+    health["Employer metasearch"]={"status":"ok" if checked==len(all_queries) and not provider_errors_global else "partial",
+        "raw_results_seen":raw_seen,"candidate_links":sum(x["matching_jobs"] for x in employer_coverage),
+        "matching_jobs":sum(x["matching_jobs"] for x in employer_coverage),
+        "queries_attempted":len(employer_coverage),"providers_used":providers_used,
+        "provider_result_counts":provider_counts_global,"backend_probe":backend_probe}
+    health["Broad market discovery"]={"status":"ok" if all(x["status"] not in {"error"} for x in broad_coverage) else "partial",
+        "queries_attempted":len(broad_coverage),"raw_results_seen":sum(x["results_seen"] for x in broad_coverage),
+        "matching_jobs":sum(x["matching_jobs"] for x in broad_coverage),"providers_used":providers_used}
     health["_broad_coverage"]=broad_coverage
     health["_employer_coverage"]=employer_coverage
     print("Source health:",json.dumps({k:v for k,v in health.items() if k!="_employer_coverage"},ensure_ascii=False))
@@ -484,7 +468,7 @@ def enrich(row):
         result["apply_link_label"]="Apply / view on Himalayas"
         result["verification_note"]="Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page."
         try:
-            page=requests.get(result["source_url"],headers=HEADERS,timeout=12,allow_redirects=True)
+            page=requests.get(result["source_url"],headers=HEADERS,timeout=8,allow_redirects=True)
             if page.ok and "text/html" in page.headers.get("content-type",""):
                 soup=BeautifulSoup(page.text[:1_500_000],"html.parser")
                 ats_hosts=("greenhouse.io","lever.co","myworkdayjobs.com","ashbyhq.com","smartrecruiters.com","icims.com","workable.com","jobvite.com","bamboohr.com","recruitee.com","workday.com")
@@ -694,7 +678,7 @@ def main():
         return
     # Enrich every discovered candidate; dashboard display remains capped at MAX_RESULTS.
     raw=sorted(raw,key=lambda r:(bool(company_classification({"company":r.get("api_company") or "","target_employer":r.get("target_employer","")})["tracked_company"]),rough_score(r)),reverse=True)
-    enriched=[rank(enrich(x)) for x in raw]
+    def safe_enrich(candidate):\n        try: return rank(enrich(candidate))\n        except Exception as exc:\n            fallback={**candidate,"company":candidate.get("api_company") or "Employer not verified","location":candidate.get("api_location") or "Not specified","description":candidate.get("snippet",\"\"),"salary":candidate.get("api_salary") or "Not disclosed","experience":candidate.get("api_experience") or "Not specified","date_posted":format_posted_date(candidate.get("api_date_posted")),"valid_through":"Not specified","apply_url":candidate.get("apply_url") or candidate.get("url",""),"source_url":candidate.get("source_url") or candidate.get("url",""),"source_name":candidate.get("source_name") or candidate.get("discovery_source","Job source"),"page_status":"Enrichment failed: "+str(exc)[:140],"skills":[],"fit_reasons":[],"responsibilities":[],"requirements":[]}\n            return rank(fallback)\n    with ThreadPoolExecutor(max_workers=12) as pool:\n        enriched=list(pool.map(safe_enrich,raw))
     for item in enriched:
         item.update(company_classification(item))
         page_status=str(item.get("page_status",""))
