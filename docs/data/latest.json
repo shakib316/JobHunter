@@ -1,8 +1,8 @@
 {
   "project": "CyberJobHunter",
-  "generated_at": "2026-11-30 12:23 UTC",
-  "generated_at_iso": "2026-11-30T12:23:03.178058+00:00",
-  "total_candidates": 189,
+  "generated_at": "2026-11-30 12:27 UTC",
+  "generated_at_iso": "2026-11-30T12:27:21.432372+00:00",
+  "total_candidates": 213,
   "candidates_enriched": 60,
   "qualified_count": 12,
   "count": 12,
@@ -56,9 +56,9 @@
       "company": "CrowdStrike",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 7,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -92,9 +92,9 @@
       "company": "SentinelOne",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 9,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -103,10 +103,10 @@
     {
       "company": "Darktrace",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 9,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 10,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -177,8 +177,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -189,8 +189,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -213,8 +213,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -249,8 +249,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -308,9 +308,9 @@
       "company": "Exabeam",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 7,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -319,10 +319,10 @@
     {
       "company": "Securonix",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -367,18 +367,6 @@
     {
       "company": "Qualys",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "error": "",
-      "backends_tested": [
-        "Bing RSS"
-      ]
-    },
-    {
-      "company": "Wiz",
-      "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
       "candidate_links": 4,
@@ -389,12 +377,24 @@
       ]
     },
     {
+      "company": "Wiz",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "results_seen": 10,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "error": "",
+      "backends_tested": [
+        "Bing RSS"
+      ]
+    },
+    {
       "company": "Akamai",
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -415,10 +415,10 @@
     {
       "company": "Trend Micro",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -428,7 +428,7 @@
       "company": "BlackBerry Cylance",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 2,
       "matching_jobs": 2,
       "error": "",
@@ -439,10 +439,10 @@
     {
       "company": "Cybereason",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -487,10 +487,10 @@
     {
       "company": "Dropzone AI",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -511,10 +511,10 @@
     {
       "company": "Simbian",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -583,10 +583,10 @@
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -596,7 +596,7 @@
       "company": "Mindgard",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -621,8 +621,8 @@
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -643,10 +643,10 @@
     {
       "company": "Deutsche Börse Group",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -655,10 +655,10 @@
     {
       "company": "Vanguard",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -680,7 +680,7 @@
       "company": "UBS",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -728,7 +728,7 @@
       "company": "DoorDash",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -764,7 +764,7 @@
       "company": "JLL",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -788,9 +788,9 @@
       "company": "Blackbaud",
       "category": "GCC",
       "status": "match",
-      "results_seen": 9,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 10,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -811,10 +811,10 @@
     {
       "company": "Amgen",
       "category": "GCC",
-      "status": "match",
-      "results_seen": 11,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "status": "results_filtered_out",
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -931,10 +931,10 @@
     {
       "company": "McDonald's",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -1071,9 +1071,9 @@
     },
     {
       "query": "New Hyderabad GCCs",
-      "status": "match",
+      "status": "results_filtered_out",
       "results_seen": 10,
-      "matching_jobs": 1,
+      "matching_jobs": 0,
       "error": ""
     },
     {
@@ -1092,9 +1092,9 @@
     },
     {
       "query": "Hyderabad discovery",
-      "status": "match",
+      "status": "results_filtered_out",
       "results_seen": 10,
-      "matching_jobs": 1,
+      "matching_jobs": 0,
       "error": ""
     },
     {
@@ -1136,21 +1136,21 @@
       "status": "ok",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_matches": 40,
-      "candidate_links": 139,
-      "matching_jobs": 139,
-      "raw_results_seen": 822,
+      "companies_with_matches": 45,
+      "candidate_links": 163,
+      "matching_jobs": 163,
+      "raw_results_seen": 811,
       "selected_backend": "Bing RSS",
       "backend_probe": {
         "status": "ok",
         "selected_backend": "Bing RSS",
         "probe_query": "security engineer jobs India",
-        "results_seen": 5,
+        "results_seen": 8,
         "attempts": [
           {
             "backend": "Bing RSS",
             "status": "ok",
-            "results_seen": 5
+            "results_seen": 8
           }
         ]
       },
@@ -1158,21 +1158,21 @@
     },
     "Employer metasearch": {
       "status": "ok",
-      "raw_results_seen": 822,
-      "candidate_links": 139,
-      "matching_jobs": 139,
+      "raw_results_seen": 811,
+      "candidate_links": 163,
+      "matching_jobs": 163,
       "queries_attempted": 85,
       "selected_backend": "Bing RSS",
       "backend_probe": {
         "status": "ok",
         "selected_backend": "Bing RSS",
         "probe_query": "security engineer jobs India",
-        "results_seen": 5,
+        "results_seen": 8,
         "attempts": [
           {
             "backend": "Bing RSS",
             "status": "ok",
-            "results_seen": 5
+            "results_seen": 8
           }
         ]
       }
@@ -1181,7 +1181,7 @@
       "status": "ok",
       "queries_attempted": 6,
       "raw_results_seen": 60,
-      "matching_jobs": 4,
+      "matching_jobs": 3,
       "selected_backend": "Bing RSS"
     }
   },
@@ -1212,7 +1212,7 @@
         "Experience with infrastructure as code, automation, vulnerability scanning, logging, and incident response.",
         "Strong troubleshooting and communication skills across platform, application, and compliance teams."
       ],
-      "apply_url": "https://himalayas.app/companies/bjak/jobs/cloud-infrastructure-security-engineer-5216619808?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/bjak/jobs/cloud-infrastructure-security-engineer-5216619808",
       "source_url": "https://himalayas.app/companies/bjak/jobs/cloud-infrastructure-security-engineer-5216619808",
       "source_name": "Himalayas",
       "api_employment_type": "Full Time",
@@ -1245,7 +1245,9 @@
       "valid_through": "2027-01-29",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 12,
       "score": 83,
       "fit_reasons": [
@@ -1281,7 +1283,7 @@
         "Experience securing databases, data pipelines, and AWS or GCP data platforms; familiarity with AI vendor data flows is beneficial.",
         "Familiarity with applicable privacy and security frameworks and ability to collaborate across technical and compliance teams."
       ],
-      "apply_url": "https://himalayas.app/companies/bjak/jobs/data-privacy-security-engineer-6112460792?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/bjak/jobs/data-privacy-security-engineer-6112460792",
       "source_url": "https://himalayas.app/companies/bjak/jobs/data-privacy-security-engineer-6112460792",
       "source_name": "Himalayas",
       "api_employment_type": "Full Time",
@@ -1312,7 +1314,9 @@
       "valid_through": "2027-01-29",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 12,
       "score": 71,
       "fit_reasons": [
@@ -1348,7 +1352,7 @@
         "Experience reviewing TypeScript/Node.js and Python services; familiarity with Swift, Kotlin, AWS, and GCP.",
         "Able to work closely with developers, explain findings, and support remediation."
       ],
-      "apply_url": "https://himalayas.app/companies/bjak/jobs/application-security-engineer-appsec-6543100176?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/bjak/jobs/application-security-engineer-appsec-6543100176",
       "source_url": "https://himalayas.app/companies/bjak/jobs/application-security-engineer-appsec-6543100176",
       "source_name": "Himalayas",
       "api_employment_type": "Full Time",
@@ -1380,7 +1384,9 @@
       "valid_through": "2027-01-29",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 12,
       "score": 71,
       "fit_reasons": [
@@ -1416,7 +1422,7 @@
         "Ability to coordinate assignments within a team and communicate findings to technical and non-technical audiences.",
         "Experience monitoring EDR, XDR, or SIEM solutions is an advantage."
       ],
-      "apply_url": "https://himalayas.app/companies/cynet-com/jobs/incident-response-analyst-1840519332?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/cynet-com/jobs/incident-response-analyst-1840519332",
       "source_url": "https://himalayas.app/companies/cynet-com/jobs/incident-response-analyst-1840519332",
       "source_name": "Himalayas",
       "api_employment_type": "Full Time",
@@ -1449,7 +1455,9 @@
       "valid_through": "2027-01-26",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 12,
       "score": 69,
       "fit_reasons": [
@@ -1486,7 +1494,7 @@
         "Programming or scripting skills, preferably Python and TypeScript/Node.js, plus APIs and AWS or GCP.",
         "Able to collaborate with Product, Legal, Compliance, Data, and Engineering on practical controls and risk communication."
       ],
-      "apply_url": "https://himalayas.app/companies/bjak/jobs/ai-security-engineer-9794154810?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/bjak/jobs/ai-security-engineer-9794154810",
       "source_url": "https://himalayas.app/companies/bjak/jobs/ai-security-engineer-9794154810",
       "source_name": "Himalayas",
       "api_employment_type": "Full Time",
@@ -1517,7 +1525,9 @@
       "valid_through": "2027-01-28",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 12,
       "score": 67,
       "fit_reasons": [
@@ -1567,7 +1577,7 @@
         "Have honesty and integrity in ‘all the things’ doing what is right for as many stakeholders as possible.",
         "We make decisions with the best of intenti"
       ],
-      "apply_url": "https://himalayas.app/companies/swimlane-llc/jobs/senior-security-solutions-engineer?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/swimlane-llc/jobs/senior-security-solutions-engineer",
       "source_url": "https://himalayas.app/companies/swimlane-llc/jobs/senior-security-solutions-engineer",
       "source_name": "Himalayas",
       "api_employment_type": "Full Time",
@@ -1605,7 +1615,9 @@
       "valid_through": "2027-01-25",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 9,
       "score": 83,
       "fit_reasons": [
@@ -1654,7 +1666,7 @@
         "At least 1 year experience in an L3 position",
         "At least 1 year experience in a management/people-leadership role"
       ],
-      "apply_url": "https://himalayas.app/companies/sphera/jobs/supervisor-information-security?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/sphera/jobs/supervisor-information-security",
       "source_url": "https://himalayas.app/companies/sphera/jobs/supervisor-information-security",
       "source_name": "Himalayas",
       "api_employment_type": "Full Time",
@@ -1687,7 +1699,9 @@
       "valid_through": "2027-01-22",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 9,
       "score": 63,
       "fit_reasons": [
@@ -1739,7 +1753,7 @@
         "Bachelor's degree in Computer Science, Information Technology, Information Security, or a related field.",
         "BCA, B.Tech, B.E. in Computer Science/IT, or equivalent technical qualification preferred."
       ],
-      "apply_url": "https://himalayas.app/companies/exo-edge-advantage-india-private-limited/jobs/data-security-engineer-microsoft-purview?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/exo-edge-advantage-india-private-limited/jobs/data-security-engineer-microsoft-purview",
       "source_url": "https://himalayas.app/companies/exo-edge-advantage-india-private-limited/jobs/data-security-engineer-microsoft-purview",
       "source_name": "Himalayas",
       "api_employment_type": "Full Time",
@@ -1768,7 +1782,9 @@
       "valid_through": "2027-01-25",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 9,
       "score": 61,
       "fit_reasons": [
@@ -1810,7 +1826,7 @@
         "Top-of-market new-grad pay plus meaningful ESOPs",
         "A front-row seat to the most important problem in AI: making it safe to deploy"
       ],
-      "apply_url": "https://himalayas.app/companies/accuknox/jobs/ai-security-engineer-trainee?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/accuknox/jobs/ai-security-engineer-trainee",
       "source_url": "https://himalayas.app/companies/accuknox/jobs/ai-security-engineer-trainee",
       "source_name": "Himalayas",
       "api_employment_type": "Intern",
@@ -1835,7 +1851,9 @@
       "valid_through": "2027-01-23",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 9,
       "score": 56,
       "fit_reasons": [
@@ -1899,7 +1917,7 @@
         "Participate in SOC team meetings, training sessions, and exercises.",
         "Desired certifications: CompTIA CySA+, GIAC Certified Incident Handler (GCIH), Blue Team Level 2 (BTL2), or CrowdStrike CCFR."
       ],
-      "apply_url": "https://himalayas.app/companies/owensminor/jobs/soc-analyst?utm_source=api",
+      "apply_url": "https://himalayas.app/companies/owensminor/jobs/soc-analyst",
       "source_url": "https://himalayas.app/companies/owensminor/jobs/soc-analyst",
       "source_name": "Himalayas",
       "api_employment_type": "Full Time",
@@ -1933,7 +1951,9 @@
       "valid_through": "2027-01-25",
       "source_domain": "himalayas.app",
       "page_status": "Listed in Himalayas API",
-      "verification_note": "Listed in the Himalayas India-filtered API. Source link is shown separately; Apply uses the original applicationLink supplied by Himalayas.",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "freshness_points": 9,
       "score": 50,
       "fit_reasons": [
