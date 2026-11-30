@@ -385,13 +385,14 @@ def enrich(row):
         for skill in SKILLS:
             if re.search(re.escape(skill),result["description"],re.I): result["skills"].append(skill)
         bullets=row.get("api_bullets") or []
-        exp_text=" ".join(bullets)
+        req_bullets=[b for b in bullets if re.search(r"requirement|qualification|experience|years|must have|you have|we are looking for",b,re.I)]
+        exp_text=" ".join(req_bullets)
         exp_matches=re.findall(r"(?:minimum|min\.?|at least|experience\s*:\s*)\s*(\d{1,2})\s*\+?\s*(?:years|yrs)",exp_text,re.I)
         if not exp_matches:
             exp_matches=re.findall(r"(\d{1,2})\s*\+\s*(?:years|yrs)\s+(?:of\s+)?experience",exp_text,re.I)
         if exp_matches:
             result["experience"]=str(min(map(int,exp_matches)))+"+ years (from requirements)"
-        req_bullets=[b for b in bullets if re.search(r"requirement|qualification|experience|years|must have|you have|we are looking for",b,re.I)][:3]
+        req_bullets=req_bullets[:3]
         result["requirements"]=[concise(b,140) for b in req_bullets]
         result["responsibilities"]=[concise(b,140) for b in bullets if b not in req_bullets and not re.search(r"winning as one team|customer driven innovation|agility in action|our culture|we value collaboration",b,re.I)][:3]
         result["page_status"]="Listed in Himalayas API"
@@ -418,8 +419,10 @@ def enrich(row):
                     label=clean(" ".join([anchor.get_text(" ",strip=True),anchor.get("aria-label",""),anchor.get("title","")]))
                     path=parsed.path.lower()
                     is_ats=any(host==d or host.endswith("."+d) for d in ats_hosts)
-                    looks_apply=bool(re.search(r"apply|career|job|vacanc|opening",label+" "+path,re.I))
-                    if is_ats or looks_apply:
+                    # Generic /job or /careers links may be navigation or unrelated vacancies.
+                    # Accept known ATS domains, or an explicit apply action in the anchor label.
+                    explicit_apply=bool(re.search(r"\bapply(?:\s+now|\s+for\s+this\s+job)?\b",label,re.I))
+                    if is_ats or explicit_apply:
                         candidates.append((0 if is_ats else 1,href,label or "Employer application"))
                 if candidates:
                     candidates.sort(key=lambda item:item[0])
@@ -497,9 +500,12 @@ def enrich(row):
                 tag=soup.select_one(sel)
                 if tag and tag.get("content") and len(tag["content"])>len(result[field]): result[field]=clean(tag["content"])
             target=clean(row["target_employer"])
-            target_tokens=[t for t in re.findall(r"[a-z0-9]+",target.lower()) if len(t)>3 and t not in {"group","security","cloud","software","technologies","technology","company","holdings"}]
-            page_evidence=(row["title"]+" "+row["snippet"]+" "+urlparse(row["url"]).netloc+" "+text).lower()
-            if result["company"]=="Employer not verified" and target not in ["New Hyderabad GCCs","India discovery","Hyderabad discovery","API discovery","Delhi NCR discovery","Delhi NCR GCC discovery","Pan-India discovery"] and any(t in page_evidence for t in target_tokens):
+            # Search-target mentions in snippets/page text are not proof of the hiring employer.
+            # Only structured hiringOrganization metadata or a clearly matching employer domain
+            # may populate the company field; otherwise keep the target as unverified.
+            target_host=norm_company(urlparse(row["url"]).hostname or "")
+            target_key=norm_company(target)
+            if result["company"]=="Employer not verified" and target_key and target_key in target_host:
                 result["company"]=target
             m=re.search(r"(Hyderabad|Gurugram|Gurgaon|Delhi|New Delhi|Noida)",text,re.I)
             if m and result["location"] in ["Not specified","Remote"]: result["location"]=m.group(1)
