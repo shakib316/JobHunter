@@ -593,7 +593,16 @@ def main():
         return
     # Enrich only the strongest 60 leads to keep scheduled runs predictable.
     raw=sorted(raw,key=lambda r:(bool(company_classification({"company":r.get("api_company") or "","target_employer":r.get("target_employer","")})["tracked_company"]),rough_score(r)),reverse=True)[:100]
-    enriched=[rank(enrich(x)) for x in raw]\n    for item in enriched:\n        item.update(company_classification(item))\n        if item["company_tracking"]=="Tracked company":\n            item["score"]=min(100,item["score"]+6)\n            item["fit_reasons"].append("Employer belongs to the configured 85-company target list")\n        elif item["company_tracking"]=="Tracked target · employer unverified":\n            item["score"]=min(100,item["score"]+3)\n            item["fit_reasons"].append("Search was run for a configured target; employer identity still needs confirmation")\n        item["source_label"]=item.get("source_name") or item.get("discovery_source","Job source")
+    enriched=[rank(enrich(x)) for x in raw]
+    for item in enriched:
+        item.update(company_classification(item))
+        if item["company_tracking"]=="Tracked company":
+            item["score"]=min(100,item["score"]+6)
+            item["fit_reasons"].append("Employer belongs to the configured 85-company target list")
+        elif item["company_tracking"]=="Tracked target · employer unverified":
+            item["score"]=min(100,item["score"]+3)
+            item["fit_reasons"].append("Search was run for a configured target; employer identity still needs confirmation")
+        item["source_label"]=item.get("source_name") or item.get("discovery_source","Job source")
     enriched=[x for x in enriched if location_allowed(x.get("location",""),x.get("description",""))]
     today=now.date()
     def is_current(x):
