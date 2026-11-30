@@ -2,6 +2,7 @@
 """CyberJobHunter: scheduled discovery, enrichment, scoring and JSON/CSV publishing."""
 from __future__ import annotations
 import csv, json, re, time, hashlib, html
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse, urlencode, parse_qs, unquote, urljoin
@@ -258,8 +259,8 @@ def discover():
     try:
         with DDGS(timeout=6) as ddgs:
             def run_provider(provider, query):
-                if provider=="Bing RSS": return bing_rss_search(session,query)
-                if provider=="DuckDuckGo HTML": return duckduckgo_html_search(session,query)
+                if provider=="Bing RSS": return bing_rss_search(session,query,timeout=6)
+                if provider=="DuckDuckGo HTML": return duckduckgo_html_search(session,query,timeout=6)
                 backend=provider.split(" ",1)[1]
                 return list(ddgs.text(query,max_results=10,region="in-en",backend=backend) or [])
             probe_query="security engineer jobs India"
@@ -309,16 +310,20 @@ def discover():
                         query_hits=[]
                         # Always query two independent search providers for every
                         # employer/query. A hit from Bing must never suppress DDG.
-                        for provider in primary_providers:
-                            try:
-                                provider_hits=run_provider(provider,search_q)
-                                providers_tried.append(provider)
-                                provider_counts[provider]=provider_counts.get(provider,0)+len(provider_hits)
-                                query_hits.extend(provider_hits)
-                            except Exception as search_error:
-                                message=str(search_error)[:180]
-                                if "no results found" not in message.lower():
-                                    provider_errors.append(provider+": "+message)
+                        # Run both primary providers concurrently to keep the expanded
+                        # coverage practical within the scheduled workflow timeout.
+                        with ThreadPoolExecutor(max_workers=2) as pool:
+                            futures={provider:pool.submit(run_provider,provider,search_q) for provider in primary_providers}
+                            for provider in primary_providers:
+                                try:
+                                    provider_hits=futures[provider].result()
+                                    providers_tried.append(provider)
+                                    provider_counts[provider]=provider_counts.get(provider,0)+len(provider_hits)
+                                    query_hits.extend(provider_hits)
+                                except Exception as search_error:
+                                    message=str(search_error)[:180]
+                                    if "no results found" not in message.lower():
+                                        provider_errors.append(provider+": "+message)
                         # Use additional DDGS backends only when both independent
                         # primary providers return no hits for this query.
                         if not query_hits:
