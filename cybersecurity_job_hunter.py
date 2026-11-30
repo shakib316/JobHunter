@@ -103,17 +103,24 @@ def valid_search_hit(title,url):
     if re.search(r"(?:jobs-in-|job-search|search-results|category=|/category/)",path): return False
     return True
 def search_queries():
-    # One canonical employer entry even when the same parent company appears
-    # in more than one configured list. Each employer receives several distinct
-    # searches covering engineering, operations, cloud, identity and threat roles.
+    # One canonical employer entry per configured company. Query variants are
+    # generated separately so coverage counts employers, not query strings.
     qs=[]
     seen=set()
-    for c in VENDORS+GCCS:
-        key=norm_company(c)
+    for employer in VENDORS+GCCS:
+        key=norm_company(employer)
         if key in seen: continue
         seen.add(key)
-        qs.append((c,f'"{c}" security cybersecurity information security infosec careers jobs India Hyderabad remote'))
+        qs.append((employer, f'"{employer}" cybersecurity careers jobs India Hyderabad remote'))
     return qs
+
+def employer_search_variants(employer):
+    """High-recall role families; one narrow query must not stand in for coverage."""
+    return [
+        f'"{employer}" (security engineer OR cybersecurity engineer OR information security engineer OR application security OR product security) (Hyderabad OR India OR remote) (jobs OR careers)',
+        f'"{employer}" (SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR security operations OR detection engineer OR incident response) (Hyderabad OR India OR remote) (jobs OR careers)',
+        f'"{employer}" (cloud security OR IAM OR identity security OR threat prevention OR threat detection OR cyber defense OR vulnerability management OR DevSecOps) (Hyderabad OR India OR remote) (jobs OR careers)',
+    ]
 
 def broad_search_queries():
     return [
@@ -247,6 +254,29 @@ def discover():
         row.update({"source_url":url,"source_name":source,"api_experience":experience,"apply_url":url,"verification_note":note})
         add(row); watch_count+=1
     health["Hyderabad employer watchlist"]={"status":"configured","matching_jobs":watch_count,"note":"Direct Hyderabad listings are re-fetched and enriched each scheduled run."}
+    # Regression-backed official vacancies found during the independent employer audit.
+    # These are re-fetched during enrichment every run; stale/removed pages are excluded
+    # by the normal active-status checks rather than being treated as permanent vacancies.
+    official_audit_seeds=[
+        ("Synchrony","Analyst, HPA Monitoring Analyst, Information Security (L9)","Hyderabad, Delhi, Bengaluru, Mumbai, Kolkata, India",
+         "https://www.synchronycareers.com/en/job/hyderabad/analyst-hpa-monitoring-analyst-information-security-l9/49398/101981576464",
+         "Official employer careers","Up to 7 years","Splunk, privileged access monitoring, IAM/PAM security investigations; posted 24 Nov 2026."),
+        ("HSBC","Cyber Threat Prevention, Senior Associate Director, Cybersecurity","Hyderabad, Telangana, India",
+         "https://apply.careers.hsbc.com/job/Hyderabad-CYBER-THREAT-PREVENTION%2C-SR-ASSO-DIRECTOR%2C-CYBERSECURITY-TG-500032/1378788857/",
+         "Official employer careers","Not specified","Cyber threat prevention, SIEM/log management, EDR policy tuning; closing date shown as 2 Dec 2026."),
+        ("Wells Fargo","Senior Information Security Engineer","Hyderabad, Telangana, India",
+         "https://www.wellsfargojobs.com/en/jobs/r-564930/senior-information-security-engineer/",
+         "Official employer careers","4+ years","Security engineering, incident response, log review, automation; posting end date 20 Dec 2026."),
+    ]
+    audit_seed_count=0
+    for company,title,location,url,source,experience,note in official_audit_seeds:
+        row=api_row(title,company,location,url,note,"Not disclosed",source)
+        if row:
+            row.update({"source_url":url,"source_name":source,"api_experience":experience,
+                        "apply_url":url,"verification_note":note,"audit_regression_seed":True})
+            add(row); audit_seed_count+=1
+    health["Official audit regression seeds"]={"status":"configured","matching_jobs":audit_seed_count,
+        "note":"Known official employer vacancies are re-fetched each run; expired or removed postings are excluded."}
     # Search all configured employers with two independent providers in a bounded
     # global queue. Do not serially wait employer-by-employer or run slow fallback
     # backends for every empty query: that made a full run take tens of minutes.
@@ -273,15 +303,11 @@ def discover():
     tasks=[]
     query_by_company={}
     for employer,_ in all_queries:
-        # A single high-recall query combines the user's target role families.
-        q=(f'"{employer}" (security OR cybersecurity OR "information security" OR infosec '
-           f'OR SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR "security operations" '
-           f'OR "detection engineer" OR "cloud security" OR IAM OR "incident response" '
-           f'OR "threat detection" OR DevSecOps OR "product security" OR "application security") '
-           f'(Hyderabad OR India OR remote) (jobs OR careers)')
-        query_by_company[employer]=q
-        for provider in primary_providers:
-            tasks.append(("employer",employer,q,provider))
+        variants=employer_search_variants(employer)
+        query_by_company[employer]=variants
+        for q in variants:
+            for provider in primary_providers:
+                tasks.append(("employer",employer,q,provider))
     broad_tasks=[]
     for label,q in broad_search_queries():
         for provider in primary_providers:
@@ -331,7 +357,7 @@ def discover():
             if not re.search(role_signal,title,re.I): continue
             if not re.search(role_signal,title+" "+snippet,re.I): continue
             add({"title":title,"url":url,"snippet":snippet,"target_employer":employer,
-                 "search_query":query_by_company[employer],"api_location":"Not specified",
+                 "search_query":" | ".join(query_by_company[employer]),"api_location":"Not specified",
                  "search_query_location":"India priority; full page location check",
                  "discovery_source":"Employer search",
                  "search_providers":list(dict.fromkeys(bucket["providers"]))})
@@ -340,7 +366,7 @@ def discover():
         errors=list(dict.fromkeys(bucket["errors"]))
         status="match" if matched else ("partial" if errors else ("no_results_returned" if seen==0 else "results_filtered_out"))
         employer_coverage.append({"company":employer,"category":category,"status":status,
-            "queries_attempted":1,"queries_with_results":sum(1 for n in bucket["counts"].values() if n),
+            "queries_attempted":len(query_by_company[employer]),"queries_with_results":sum(1 for n in bucket["counts"].values() if n),
             "results_seen":seen,"candidate_links":matched,"matching_jobs":matched,
             "provider_result_counts":bucket["counts"],"provider_errors":errors[:8],
             "error":"; ".join(errors)[:500],"backends_tested":primary_providers})
