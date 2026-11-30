@@ -1,8 +1,8 @@
 {
   "project": "CyberJobHunter",
-  "generated_at": "2026-11-30 13:35 UTC",
-  "generated_at_iso": "2026-11-30T13:35:01.814599+00:00",
-  "total_candidates": 228,
+  "generated_at": "2026-11-30 13:36 UTC",
+  "generated_at_iso": "2026-11-30T13:36:55.778141+00:00",
+  "total_candidates": 231,
   "candidates_enriched": 100,
   "qualified_count": 6,
   "count": 5,
@@ -57,8 +57,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -80,7 +80,7 @@
       "company": "Google Cloud Security",
       "category": "Cybersecurity vendor",
       "status": "results_filtered_out",
-      "results_seen": 9,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -93,8 +93,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -177,8 +177,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -189,8 +189,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -213,8 +213,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -236,7 +236,7 @@
       "company": "Trellix",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
+      "results_seen": 11,
       "candidate_links": 7,
       "matching_jobs": 7,
       "error": "",
@@ -249,8 +249,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -308,9 +308,9 @@
       "company": "Exabeam",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 33,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 10,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -321,8 +321,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 40,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -357,8 +357,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -368,9 +368,9 @@
       "company": "Qualys",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 9,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 11,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -393,8 +393,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -439,10 +439,10 @@
     {
       "company": "Cybereason",
       "category": "Cybersecurity vendor",
-      "status": "match",
-      "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "status": "results_filtered_out",
+      "results_seen": 39,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -497,12 +497,24 @@
       ]
     },
     {
+      "company": "Dropzone AI",
+      "category": "Cybersecurity vendor",
+      "status": "results_filtered_out",
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "error": "",
+      "backends_tested": [
+        "Bing RSS"
+      ]
+    },
+    {
       "company": "Torq",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 9,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 7,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -513,8 +525,8 @@
       "category": "Cybersecurity vendor",
       "status": "match",
       "results_seen": 40,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -596,7 +608,7 @@
       "company": "Mindgard",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 27,
+      "results_seen": 38,
       "candidate_links": 1,
       "matching_jobs": 1,
       "error": "",
@@ -620,9 +632,9 @@
       "company": "Netskope",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 9,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -632,9 +644,9 @@
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
       "status": "match",
-      "results_seen": 40,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 10,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -643,10 +655,10 @@
     {
       "company": "Deutsche Börse Group",
       "category": "GCC",
-      "status": "match",
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "status": "results_filtered_out",
+      "results_seen": 38,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -680,7 +692,7 @@
       "company": "UBS",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -764,7 +776,7 @@
       "company": "JLL",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 9,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -789,8 +801,8 @@
       "category": "GCC",
       "status": "match",
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -823,10 +835,10 @@
     {
       "company": "Eli Lilly",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -848,7 +860,7 @@
       "company": "Nationwide",
       "category": "GCC",
       "status": "match",
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "error": "",
@@ -895,10 +907,10 @@
     {
       "company": "Marriott",
       "category": "GCC",
-      "status": "results_filtered_out",
-      "results_seen": 11,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "status": "match",
+      "results_seen": 10,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -908,7 +920,7 @@
       "company": "DAZN",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -931,10 +943,10 @@
     {
       "company": "McDonald's",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -980,9 +992,9 @@
       "company": "State Street",
       "category": "GCC",
       "status": "match",
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 7,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "error": "",
       "backends_tested": [
         "Bing RSS"
@@ -1028,7 +1040,7 @@
       "company": "Google",
       "category": "GCC",
       "status": "results_filtered_out",
-      "results_seen": 9,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "error": "",
@@ -1071,9 +1083,9 @@
     },
     {
       "query": "New Hyderabad GCCs",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "matching_jobs": 0,
+      "matching_jobs": 1,
       "error": ""
     },
     {
@@ -1092,9 +1104,9 @@
     },
     {
       "query": "Hyderabad discovery",
-      "status": "results_filtered_out",
+      "status": "match",
       "results_seen": 10,
-      "matching_jobs": 0,
+      "matching_jobs": 1,
       "error": ""
     },
     {
@@ -1136,21 +1148,21 @@
       "status": "ok",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_matches": 50,
-      "candidate_links": 168,
-      "matching_jobs": 168,
-      "raw_results_seen": 1030,
+      "companies_with_matches": 48,
+      "candidate_links": 182,
+      "matching_jobs": 182,
+      "raw_results_seen": 980,
       "selected_backend": "Bing RSS",
       "backend_probe": {
         "status": "ok",
         "selected_backend": "Bing RSS",
         "probe_query": "security engineer jobs India",
-        "results_seen": 10,
+        "results_seen": 11,
         "attempts": [
           {
             "backend": "Bing RSS",
             "status": "ok",
-            "results_seen": 10
+            "results_seen": 11
           }
         ]
       },
@@ -1158,21 +1170,21 @@
     },
     "Employer metasearch": {
       "status": "ok",
-      "raw_results_seen": 1030,
-      "candidate_links": 168,
-      "matching_jobs": 168,
+      "raw_results_seen": 980,
+      "candidate_links": 182,
+      "matching_jobs": 182,
       "queries_attempted": 85,
       "selected_backend": "Bing RSS",
       "backend_probe": {
         "status": "ok",
         "selected_backend": "Bing RSS",
         "probe_query": "security engineer jobs India",
-        "results_seen": 10,
+        "results_seen": 11,
         "attempts": [
           {
             "backend": "Bing RSS",
             "status": "ok",
-            "results_seen": 10
+            "results_seen": 11
           }
         ]
       }
@@ -1181,7 +1193,7 @@
       "status": "ok",
       "queries_attempted": 6,
       "raw_results_seen": 60,
-      "matching_jobs": 22,
+      "matching_jobs": 4,
       "selected_backend": "Bing RSS"
     }
   },
