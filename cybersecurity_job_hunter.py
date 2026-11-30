@@ -30,7 +30,7 @@ HYDERABAD_WATCHLIST=[
     ("S&P Global","Network Security Engineer","Hyderabad, Telangana, India","https://careers.spglobal.com/jobs/332726?lang=en-us","Employer careers","7+ years","Official S&P Global vacancy; posted 5 Nov 2026; enterprise firewalls, VPN, segmentation and incident response."),
 
 ]
-BAD=re.compile(r"documentation|product overview|pricing|course|certification|interview questions|salary guide|what is |definition|linkedin\.com/(in|company)/",re.I)
+BAD=re.compile(r"documentation|product overview|pricing|course|certification|tutorial|complete guide|how[- ]to|interview questions|salary guide|what is |definition|career opportunities|careers(?: in| at)?$|job portal|job search|open positions|job openings|linkedin\\.com/(in|company)/",re.I)
 def clean(s): return re.sub(r"\s+"," ",str(s or "")).strip()
 def format_posted_date(value):
     """Normalize source-provided dates without guessing missing publication dates."""
@@ -97,7 +97,7 @@ def location_allowed(location, description=""):
 def valid_search_hit(title,url):
     title=clean(title); path=urlparse(url).path.lower().rstrip("/")
     if not title or GENERIC_PAGE.search(title) or re.search(r"\b(?:jobs?|vacancies)\s+(?:in|for|at)\b",title,re.I): return False
-    if re.search(r"/(?:jobs?|careers?|search|job-search|job-categories|category)$",path): return False
+    if re.search(r"/(?:jobs?|careers?|search|job-search|job-categories|category)(?:/(?:technology|engineering|security|search|openings|all))?$",path): return False
     if re.search(r"(?:jobs-in-|job-search|search-results|category=|/category/)",path): return False
     return True
 
