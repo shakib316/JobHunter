@@ -1,6 +1,9 @@
 import unittest
 
-from cybersecurity_job_hunter import (\n    location_allowed, normalize_salary, search_queries,\n    employer_identity_matches, is_known_ats_host,\n)
+from cybersecurity_job_hunter import (
+    location_allowed, normalize_salary, search_queries,
+    employer_identity_matches, is_known_ats_host,
+)
 
 
 class LocationEligibilityTests(unittest.TestCase):
