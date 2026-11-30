@@ -610,8 +610,9 @@ def main():
         apply_type=str(item.get("apply_link_type",""))
         official_source=item.get("source_name")=="Employer careers" and ("Structured JobPosting" in page_status or page_status.startswith("Fetched (HTTP 200)"))
         ats_destination=apply_type=="direct" and urlparse(item.get("apply_url","")).netloc.lower() not in {"himalayas.app","linkedin.com"}
-        item["employer_verified"]=bool(official_source or ats_destination)
-        item["employer_verification_status"]="Employer listing verified" if official_source else ("Employer application link found" if ats_destination else "Employer not independently verified")
+        item["employer_verified"]=bool(official_source)
+        item["application_link_verified"]=bool(official_source or ats_destination)
+        item["employer_verification_status"]="Official employer listing verified" if official_source else ("Employer application link found; listing not independently verified" if ats_destination else "Employer not independently verified")
         if item["company_tracking"]=="Tracked company":
             item["score"]=min(100,item["score"]+6)
             item["fit_reasons"].append("Employer belongs to the configured 85-company target list")
