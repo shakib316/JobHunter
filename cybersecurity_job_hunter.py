@@ -16,7 +16,7 @@ MAX_RESULTS=15
 HEADERS={"User-Agent":"Mozilla/5.0 (compatible; CyberJobHunter/2.0; +https://github.com/shakib316/JobHunter)"}
 VENDORS=["Palo Alto Networks","CrowdStrike","Microsoft Security","Google Cloud Security","SentinelOne","Darktrace","Fortinet","Cisco Security","Check Point Software","IBM Security","Zscaler","Vectra AI","CyberArk","Okta","Cloudflare","Proofpoint","Trellix","Sophos","Rapid7","Elastic","Arctic Wolf","ReliaQuest","Exabeam","Securonix","Abnormal Security","Recorded Future","Tenable","Qualys","Wiz","Akamai","Bitdefender","Trend Micro","BlackBerry Cylance","Cybereason","eSentire","Huntress","Expel","Dropzone AI","Torq","Simbian","Prophet Security","Radiant Security","Stellar Cyber","Lakera","Protect AI","HiddenLayer","Mindgard","Robust Intelligence","Netskope","SparkCognition"]
 GCCS=["Deutsche Börse Group","Vanguard","Charles Schwab","UBS","HSBC","Voya Financial","T-Mobile","DoorDash","Billtrust","Sanofi","JLL","Acumatica","Blackbaud","Regeneron","Amgen","Eli Lilly","Citizens Financial Group","Nationwide","HCA Healthcare","Western Union","Costco","Marriott","DAZN","Agilent","McDonald's","Micron","Mattel","S&P Global","State Street","Wells Fargo","Synchrony","Salesforce","Google","Amazon","Microsoft"]
-ROLES=["security engineer","cybersecurity engineer","cyber security engineer","siem engineer","soar engineer","detection engineer","security platform engineer","security operations engineer","security analyst","soc engineer","security architect","cloud security engineer","incident response","threat detection","security consultant","security lead","cyber security lead"]
+ROLES=["security engineer","cybersecurity engineer","cyber security engineer","senior security engineer","staff security engineer","security platform engineer","security infrastructure engineer","siem engineer","soar engineer","detection engineer","detection and response engineer","security content engineer","security analytics engineer","threat detection engineer","security automation engineer","security operations engineer","soc engineer","soc analyst","security analyst","incident response engineer","threat hunter","cloud security engineer","cloud security analyst","security architect","product security engineer","application security engineer","devsecops engineer","security consultant","security lead","cyber security lead","security engineering manager","ai security engineer"]
 SKILLS=["Google SecOps","Chronicle","Splunk","Splunk ES","SOAR","SIEM","YARA-L","BindPlane","Cribl","Microsoft Sentinel","CrowdStrike","NG SIEM","detection engineering","detection rules","incident response","log ingestion","log parsing","normalization","alert tuning","vulnerability management","cloud infrastructure","cloud security","threat hunting","AWS","Azure","GCP","KQL","Python","EDR","XDR","Kubernetes"]
 LOCATIONS=["Remote","Hyderabad","Gurugram","Gurgaon","Delhi","Noida"]
 HYDERABAD_WATCHLIST=[
@@ -156,7 +156,7 @@ def api_row(title, company, location, url, description="", salary="Not disclosed
     title=clean(title); url=clean(url); location=clean(location)
     if not title or not url or BAD.search(title+" "+url): return None
     # Match the job title itself, not incidental security words buried in an unrelated description.
-    if not re.search(r"security|cyber|siem|soar|detection|threat|incident|soc|devsecops",title,re.I): return None
+    if not re.search(r"security|cyber|siem|soar|detection|threat|incident|soc|devsecops|infosec",title,re.I): return None
     # This dashboard prioritises India. Accept explicitly India-based roles and truly worldwide remote roles;
     # do not label US/Europe-only vacancies as "Remote India".
     loc=location.lower()
@@ -544,8 +544,8 @@ def rank(x):
     exp_match=re.search(r"(\d{1,2})\s*\+?\s*(?:years|yrs)",exp_text)
     required_years=int(exp_match.group(1)) if exp_match else None
     experience=7 if required_years is not None and required_years<=7 else 0
-    experience_penalty=(min(22,(required_years-7)*7) if required_years is not None and required_years>7 else 0)
-    x["experience_fit"]="Not specified" if required_years is None else ("Within 7-year profile" if required_years<=7 else f"Potential gap: role asks {required_years}+ years; profile has 7 years")
+    experience_penalty=0 if required_years is None or required_years<=7 else (5 if required_years<=10 else 10 if required_years<=12 else 22)
+    x["experience_fit"]="Not specified" if required_years is None else ("Within 7-year profile" if required_years<=7 else ("Stretch: role asks 8–10 years" if required_years<=10 else ("Stretch: role asks 11–12 years" if required_years<=12 else f"Significant experience gap: role asks {required_years}+ years")))
     employer=5 if x["company"]!="Employer not verified" else 0
     penalties=18 if re.search(r"intern|junior|graduate|entry.level|analyst i\b",t) else 0
     # Fresh postings should not be buried below older listings with similar profile fit.
@@ -628,7 +628,6 @@ def main():
             item["score"]=min(100,item["score"]+3)
             item["fit_reasons"].append("Search was run for a configured target; employer identity still needs confirmation")
         item["source_label"]=item.get("source_name") or item.get("discovery_source","Job source")
-    enriched=[x for x in enriched if location_allowed(x.get("location",""),x.get("description",""))]
     today=now.date()
     def is_current(x):
         if re.search(r"HTTP (?:404|410)",x.get("page_status","")): return False
@@ -639,10 +638,16 @@ def main():
         # Do not reject a vacancy solely because its posting date is old or unavailable.
         # Explicit expiry dates and confirmed 404/410 responses remain hard exclusions.
         return x["score"]>=35
-    enriched=[x for x in enriched if is_current(x)]
-    # Persist every enriched candidate (including lower-ranked leads) for audit and later review.
+    for item in enriched:
+        item["location_eligible"]=location_allowed(item.get("location",""),item.get("description",""))
+        item["active_status_check"]="expired_or_unavailable" if not is_current(item) else "not_confirmed_active"
+        item["dashboard_eligible"]=bool(item["location_eligible"] and is_current(item))
+        if not item["location_eligible"]: item["exclusion_reason"]="Outside configured location scope"
+        elif not is_current(item): item["exclusion_reason"]="Expired/removed or below minimum relevance score"
+        else: item["exclusion_reason"]=""
     inventory_payload={"generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"total_candidates":discovered_count,"enriched_candidates":len(enriched),"candidates":enriched}
     (DATA/"candidates.json").write_text(json.dumps(inventory_payload,indent=2,ensure_ascii=False),encoding="utf-8")
+    enriched=[x for x in enriched if x["dashboard_eligible"]]
     if not enriched:
         health_payload["qualified_count"]=0
         health_payload["published_count"]=0
