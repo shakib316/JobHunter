@@ -444,8 +444,20 @@ def rank(x):
     experience=5 if re.search(r"6\+? years|7\+? years|8\+? years|6-\d+ years|7-\d+ years",x.get("experience","").lower()) or re.search(r"\b(?:6|7|8)\+?\s*(?:years|yrs)",blob) else 0
     employer=5 if x["company"]!="Employer not verified" else 0
     penalties=18 if re.search(r"intern|junior|graduate|entry.level|analyst i\b",t) else 0
-    x["score"]=max(0,min(100,title+skill+location+seniority+experience+employer-penalties))
+    # Fresh postings should not be buried below older listings with similar profile fit.
+    freshness=0
+    posted=x.get("date_posted","")
+    try:
+        age_days=(datetime.now(timezone.utc).date()-datetime.strptime(posted[:10],"%Y-%m-%d").date()).days
+        if 0 <= age_days <= 3: freshness=12
+        elif 0 <= age_days <= 7: freshness=9
+        elif 0 <= age_days <= 14: freshness=5
+    except (TypeError,ValueError):
+        age_days=None
+    x["freshness_points"]=freshness
+    x["score"]=max(0,min(100,title+skill+location+seniority+experience+employer-penalties+freshness))
     x["fit_reasons"]=[]
+    if freshness: x["fit_reasons"].append("Recently posted; freshness boost applied")
     if any(k in blob for k in ["google secops","chronicle","splunk","soar","siem"]): x["fit_reasons"].append("Direct SIEM/SOAR platform alignment")
     if any(k in blob for k in ["detection","incident response","threat hunting","alert tuning"]): x["fit_reasons"].append("Detection, investigation and response engineering alignment")
     if any(k in blob for k in ["log ingestion","log parsing","normalization"]): x["fit_reasons"].append("Log onboarding and telemetry engineering alignment")
@@ -484,6 +496,13 @@ def main():
         try:
             if valid and valid!="Not specified" and datetime.fromisoformat(valid[:10]).date()<today: return False
         except ValueError: pass
+        # Exclude clearly stale postings; retain undated leads but label them as unverified.
+        posted=x.get("date_posted","")
+        try:
+            age_days=(today-datetime.strptime(posted[:10],"%Y-%m-%d").date()).days
+            if age_days>30: return False
+        except (TypeError,ValueError):
+            pass
         return x["score"]>=50
     enriched=[x for x in enriched if is_current(x)]
     if not enriched:
