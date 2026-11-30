@@ -1,9 +1,9 @@
 {
   "project": "CyberJobHunter",
-  "generated_at": "2026-11-30 14:29 UTC",
-  "generated_at_iso": "2026-11-30T14:29:57.648613+00:00",
-  "total_candidates": 243,
-  "candidates_enriched": 243,
+  "generated_at": "2026-11-30 14:31 UTC",
+  "generated_at_iso": "2026-11-30T14:31:06.544153+00:00",
+  "total_candidates": 241,
+  "candidates_enriched": 241,
   "qualified_count": 46,
   "count": 15,
   "profile": {
@@ -47,17 +47,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -66,24 +68,26 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 10,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "DuckDuckGo HTML": 0
+        "Bing RSS": 10,
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Microsoft Security",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
@@ -91,33 +95,37 @@
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Google Cloud Security",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Bing RSS": 7,
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -127,17 +135,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -151,13 +161,15 @@
       "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -171,13 +183,15 @@
       "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -187,43 +201,47 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Check Point Software",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "IBM Security",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 7,
@@ -231,13 +249,15 @@
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 7,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -251,13 +271,15 @@
       "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -267,17 +289,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -287,17 +311,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 10,
-      "matching_jobs": 10,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -310,14 +336,16 @@
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -327,17 +355,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -347,17 +377,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Bing RSS": 10,
+        "Brave Search": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -366,18 +398,20 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 11,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Brave Search": 0,
+        "Bing RSS": 11
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -387,17 +421,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -410,14 +446,16 @@
       "candidate_links": 7,
       "matching_jobs": 7,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -430,14 +468,16 @@
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -446,18 +486,20 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 7
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -470,14 +512,16 @@
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -486,18 +530,20 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 10,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 7
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -507,17 +553,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -527,37 +575,41 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Recorded Future",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -567,17 +619,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -586,18 +640,20 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 11,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Brave Search": 0,
+        "Bing RSS": 11
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -607,17 +663,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -627,17 +685,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -647,17 +707,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -667,17 +729,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -686,38 +750,42 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Brave Search": 0,
+        "Bing RSS": 7
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Cybereason",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -727,17 +795,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -750,14 +820,16 @@
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -770,34 +842,38 @@
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Dropzone AI",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Brave Search": 0,
+        "Bing RSS": 7
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -806,98 +882,108 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 9,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 7,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Brave Search": 0,
+        "Bing RSS": 7
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Simbian",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Prophet Security",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Radiant Security",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Stellar Cyber",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 7
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -910,14 +996,16 @@
       "candidate_links": 5,
       "matching_jobs": 5,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -930,34 +1018,38 @@
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -970,34 +1062,38 @@
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Robust Intelligence",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1006,38 +1102,42 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 9,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Brave Search": 0,
+        "Bing RSS": 9
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "Brave Search: No results found."
+      ],
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1050,16 +1150,16 @@
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1072,16 +1172,16 @@
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1094,16 +1194,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1112,20 +1212,20 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 7
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1135,19 +1235,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1160,16 +1260,16 @@
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1178,20 +1278,20 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1204,16 +1304,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1226,38 +1326,38 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Sanofi",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1266,20 +1366,20 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 7
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1288,20 +1388,20 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 1,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 1
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1310,20 +1410,20 @@
       "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 10,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1332,20 +1432,20 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 7
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1358,16 +1458,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1380,16 +1480,16 @@
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1402,16 +1502,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1421,19 +1521,19 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1446,16 +1546,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1464,20 +1564,20 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1490,38 +1590,38 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
+        "Brave Search": 0,
         "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Marriott",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 10,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 7
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1530,20 +1630,20 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "DuckDuckGo HTML": 0,
-        "Bing RSS": 10
+        "Brave Search": 0,
+        "Bing RSS": 7
       },
       "provider_errors": [
-        "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1556,38 +1656,38 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Agilent%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infos"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Agilent%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infos",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "McDonald's",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22McDonald%27s%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22McDonald%27s%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1600,16 +1700,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Micron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Micron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1622,16 +1722,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Mattel%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Mattel%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1644,16 +1744,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22S%26P+Global%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22S%26P+Global%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1663,41 +1763,41 @@
       "queries_attempted": 1,
       "queries_with_results": 1,
       "results_seen": 7,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 7
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22State+Street%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22State+Street%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "company": "Wells Fargo",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 10,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Wells+Fargo%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+i"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Wells+Fargo%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+i",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1706,20 +1806,20 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 7,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Synchrony%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Synchrony%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1732,16 +1832,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Salesforce%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+in"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Salesforce%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+in",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1750,20 +1850,20 @@
       "status": "partial",
       "queries_attempted": 1,
       "queries_with_results": 1,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 7
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Google%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Google%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1776,16 +1876,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Amazon%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Amazon%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1798,16 +1898,16 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Microsoft%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf"
+        "Brave Search: No results found."
       ],
-      "error": "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Microsoft%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf",
+      "error": "Brave Search: No results found.",
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     }
   ],
@@ -1816,36 +1916,34 @@
       "query": "New Hyderabad GCCs",
       "status": "error",
       "results_seen": 20,
-      "matching_jobs": 1,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=new+GCC+Hyderabad+2026+cybersecurity+security+engineer+SIEM+SOAR+jobs (Caused by ",
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Hyderabad+global+capability+centre+expansion+information+security+careers+2026 (C"
+        "Brave Search: No results found."
       ],
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "query": "New Hyderabad GCCs",
       "status": "error",
       "results_seen": 20,
-      "matching_jobs": 1,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=new+GCC+Hyderabad+2026+cybersecurity+security+engineer+SIEM+SOAR+jobs (Caused by ",
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Hyderabad+global+capability+centre+expansion+information+security+careers+2026 (C"
+        "Brave Search: No results found."
       ],
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1854,15 +1952,15 @@
       "results_seen": 10,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Delhi+OR+Gurgaon+OR+Gurugram+OR+Noida+security+engineer+SIEM+SOAR+detection+engin"
+        "Brave Search: No results found."
       ],
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
@@ -1871,49 +1969,49 @@
       "results_seen": 10,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Delhi+NCR+Gurgaon+Gurugram+Noida+GCC+security+operations+SIEM+SOAR+detection+care"
+        "Brave Search: No results found."
       ],
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "query": "Hyderabad discovery",
       "status": "error",
       "results_seen": 10,
-      "matching_jobs": 0,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Hyderabad+security+engineer+cloud+security+SIEM+SOAR+jobs (Caused by ConnectTimeo"
+        "Brave Search: No results found."
       ],
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     },
     {
       "query": "Pan-India discovery",
       "status": "error",
       "results_seen": 10,
-      "matching_jobs": 2,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 10,
-        "DuckDuckGo HTML": 0
+        "Brave Search": 0,
+        "Bing RSS": 10
       },
       "provider_errors": [
-        "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Pan+India%22+OR+%22All+India%22+security+engineer+SIEM+SOAR+detection+jobs (Ca"
+        "Brave Search: No results found."
       ],
       "backends_tested": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     }
   ],
@@ -1948,100 +2046,78 @@
       "status": "partial",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_provider_errors": 35,
-      "companies_with_matches": 49,
-      "candidate_links": 189,
-      "matching_jobs": 189,
-      "raw_results_seen": 817,
+      "companies_with_provider_errors": 85,
+      "companies_with_matches": 51,
+      "candidate_links": 193,
+      "matching_jobs": 193,
+      "raw_results_seen": 805,
       "providers_used": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ],
       "primary_providers_required": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 880,
-        "DuckDuckGo HTML": 0
+        "Bing RSS": 869,
+        "Brave Search": 0
       },
       "backend_probe": {
         "status": "ok",
         "providers": [
           "Bing RSS",
-          "DuckDuckGo HTML"
+          "Brave Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 880,
-          "DuckDuckGo HTML": 0
+          "Bing RSS": 869,
+          "Brave Search": 0
         },
         "provider_errors": [
-          "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Wells+Fargo%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+i",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Google%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Micron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Mattel%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22State+Street%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Synchrony%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22McDonald%27s%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22S%26P+Global%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Agilent%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infos",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Salesforce%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+in",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Amazon%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
+          "Brave Search: No results found."
         ],
-        "note": "Both independent providers are attempted for every employer and broad query."
+        "note": "Bing RSS and Brave Search are independently attempted for every employer and broad query."
       },
-      "note": "Both independent providers are attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
+      "note": "Bing RSS and Brave Search are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
     },
     "Employer metasearch": {
       "status": "partial",
-      "raw_results_seen": 817,
-      "candidate_links": 189,
-      "matching_jobs": 189,
+      "raw_results_seen": 805,
+      "candidate_links": 193,
+      "matching_jobs": 193,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ],
       "provider_result_counts": {
-        "Bing RSS": 880,
-        "DuckDuckGo HTML": 0
+        "Bing RSS": 869,
+        "Brave Search": 0
       },
       "backend_probe": {
         "status": "ok",
         "providers": [
           "Bing RSS",
-          "DuckDuckGo HTML"
+          "Brave Search"
         ],
         "provider_result_counts": {
-          "Bing RSS": 880,
-          "DuckDuckGo HTML": 0
+          "Bing RSS": 869,
+          "Brave Search": 0
         },
         "provider_errors": [
-          "DuckDuckGo HTML: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Wells+Fargo%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+i",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Google%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Micron%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Mattel%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22State+Street%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Synchrony%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+inf",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22McDonald%27s%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22S%26P+Global%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Agilent%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infos",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Salesforce%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+in",
-          "DuckDuckGo HTML: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=%22Amazon%22+%28security+OR+cybersecurity+OR+%22information+security%22+OR+infose"
+          "Brave Search: No results found."
         ],
-        "note": "Both independent providers are attempted for every employer and broad query."
+        "note": "Bing RSS and Brave Search are independently attempted for every employer and broad query."
       }
     },
     "Broad market discovery": {
       "status": "partial",
       "queries_attempted": 6,
       "raw_results_seen": 80,
-      "matching_jobs": 4,
+      "matching_jobs": 6,
       "providers_used": [
         "Bing RSS",
-        "DuckDuckGo HTML"
+        "Brave Search"
       ]
     }
   },
@@ -2692,73 +2768,6 @@
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
       "source_label": "Himalayas",
-      "location_eligible": true,
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
-      "title": "Lead Cybersecurity Engineer / SIEM Lead Engineer",
-      "url": "https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180",
-      "snippet": "Hyderabad security engineering opportunity; full role details are fetched from the listing.",
-      "target_employer": "Providence India",
-      "search_query": "LinkedIn",
-      "api_company": "Providence India",
-      "api_location": "Hyderabad, Telangana, India",
-      "api_salary": "Not disclosed",
-      "discovery_source": "LinkedIn",
-      "source_url": "https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180",
-      "source_name": "LinkedIn",
-      "api_experience": "Not specified",
-      "apply_url": "https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180",
-      "verification_note": "Structured JobPosting metadata was found. Employer identity and vacancy dates are checked separately.",
-      "company": "Providence India",
-      "location": "Hyderabad, IN",
-      "description": "Job Description – SIEM Lead Engineer Role Overview The SIEM Lead Engineer is responsible for leading the design, development, and optimization of SIEM alerting, enrichment, and monitoring capabilities using Splunk. This role focuses on improving alert…",
-      "responsibilities": [],
-      "requirements": [],
-      "skills": [
-        "Splunk",
-        "Splunk ES",
-        "SOAR",
-        "SIEM",
-        "NG SIEM",
-        "detection engineering",
-        "normalization",
-        "cloud security",
-        "Python"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "FULL_TIME",
-      "experience": "6+ years",
-      "date_posted": "2026-11-20",
-      "valid_through": "2027-03-07T12:35:06.000Z",
-      "source_domain": "in.linkedin.com",
-      "page_status": "Structured JobPosting found; check closing date",
-      "structured_jobposting_found": true,
-      "structured_hiring_organization": "Providence India",
-      "structured_employer_match": true,
-      "experience_fit": "Within 7-year profile",
-      "freshness_points": 5,
-      "score": 97,
-      "relevance_tier": "Tier 1 · Strong match",
-      "fit_reasons": [
-        "Recently posted; freshness boost applied",
-        "Direct SIEM/SOAR platform alignment",
-        "Detection, investigation and response engineering alignment",
-        "Log onboarding and telemetry engineering alignment",
-        "Preferred Hyderabad location",
-        "Minimum experience requirement is within a 7-year profile"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "Hyderabad watchlist",
-      "tracked_company": false,
-      "tracked_company_name": "",
-      "watchlist_company": true,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "LinkedIn",
       "location_eligible": true,
       "active_status_check": "not_confirmed_active",
       "dashboard_eligible": true,
@@ -3508,12 +3517,118 @@
       "active_status_check": "not_confirmed_active",
       "dashboard_eligible": true,
       "exclusion_reason": ""
+    },
+    {
+      "title": "Senior Security Solutions Engineer",
+      "url": "https://himalayas.app/companies/swimlane-llc/jobs/senior-security-solutions-engineer",
+      "snippet": "Who we are and What we can offe r Swimlane is a rapidly growing, innovative startup that provides cloud-scale, low-code security automation for organizations of all industries and sizes. Our technology is relied upon by major security-forward companies around the globe and we are consistently rated as the #1 trusted low-code security automation platform. Our mission is to prevent breaches and enable continuous compliance via a low-code security automation platform that serves as the system of record for the entire security organization.Get an understanding of Swimlane here: What’s the best thing about working at Swimlane? If you ask the team, they'll tell you it's the people. Swimlaners are innovative, collaborative and driven by the purpose of revolutionizing the way security teams automate and respond to alerts. Headquartered in beautiful Louisville, Colorado, directly between Denver and Boulder, Swimlane's staff spans 16 countries! Senior Security Solutions Engineer Reports to: Content Engineering Manager The role We are hiring a senior builder to design, ship, and sustain security solutions and reusable components on Swimlane Turbine, published to the Swimlane Marketplace. This is not a platform-engineering role and not a pre-sales role. You will turn real SOC and managed-service workflows into productized automation: playbooks, components, case experiences, and dashboards that any enterprise or MSSP can install, configure, and run.  The people who do this well have already lived the problem — building security workflows inside a large-enterprise SOC or an MSP/MSSP, then encoding that judgment into automation others can trust. What you will own Solutions — end-to-end Turbine packages for high-value use cases (SIEM/EDR alert triage, phishing, vulnerability operations, identity response, threat intel, case management). Components — reusable ingestion and enrichment building blocks with clean interfaces, so playbooks compose instead of being rewritten per vendor. .  Marketplace quality — versioned, documented, tested content that deploys cleanly across tenants. What you will do Translate SOC and MSP operating models into Turbine playbooks, components, apps, and dashboards that are customer-agnostic and configurable. Normalize vendor-specific data into common schemas (OCSF / TEDS and Turbine interfaces) using native actions, JavaScript, and Python. . Design workflows that mix deterministic automation with AI-assisted steps — enrichment, summarization, classification — with explicit human-in-the-loop controls. . Integrate across the security stack via connectors and APIs: SIEM, EDR/XDR, identity, threat intel, ticketing, and cloud security tools. Package, version, and publish Solutions and Components to the Marketplace; own docs, test cases, and release notes. Partner with Product, UX, Platform, QA, Sales Engineering, and Professional Services to turn field demand into content that scales. Raise the bar on content quality: reuse, testability, failure handling, and operability at enterprise and multi-tenant scale. What you bring 7+ years in software development, solutions architecture, or security automation — with hands-on time building SOC or IR workflows, not only writing code next to a security team. Direct experience in a large-enterprise SOC or an MSP / MSSP, including triage, investigation, enrichment, escalation, and response. Proficiency in Python and JavaScript, JSON/API integrations, and transforming messy third-party payloads into reliable schemas. Hands-on work on at least one SOAR or security automation platform: Swimlane, Cortex XSOAR, Splunk SOAR, Tines, Torq, or equivalent. Working knowledge of SIEM and EDR/XDR (for example Splunk, Microsoft Sentinel, CrowdStrike, Defender, SentinelOne) and how analysts actually use them. Comfort with ambiguity: you can take an incomplete use case, define the workflow, and ship a maintainable solution. Clear written and verbal communication with both engineers and security operators. Nice to have Prior Swimlane Turbine, Marketplace, or content-pack experience. OCSF or similar normalization work; MITRE ATT&CK fluency. Building or tuning AI agents / LLM-assisted SOC workflows, including guardrails and confirmation steps. Multi-tenant or MSSP service-delivery design. HTML/CSS or widget work for analyst-facing layouts and dashboards. Security certifications (GCIH, GCIA, CISSP) or SOAR platform certifications. What this is not Not a sales-engineer quota role. Not on-call SO",
+      "target_employer": "Swimlane LLC",
+      "search_query": "Himalayas",
+      "api_company": "Swimlane LLC",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Solutions — end-to-end Turbine packages for high-value use cases (SIEM/EDR alert triage, phishing, vulnerability operations, identity response, threat intel, case management).",
+        "Components — reusable ingestion and enrichment building blocks with clean interfaces, so playbooks compose instead of being rewritten per vendor.",
+        ". Marketplace quality — versioned, documented, tested content that deploys cleanly across tenants.",
+        "Translate SOC and MSP operating models into Turbine playbooks, components, apps, and dashboards that are customer-agnostic and configurable.",
+        "Normalize vendor-specific data into common schemas (OCSF / TEDS and Turbine interfaces) using native actions, JavaScript, and Python.",
+        ". Design workflows that mix deterministic automation with AI-assisted steps — enrichment, summarization, classification — with explicit human-in-the-loop controls.",
+        ". Integrate across the security stack via connectors and APIs: SIEM, EDR/XDR, identity, threat intel, ticketing, and cloud security tools.",
+        "Package, version, and publish Solutions and Components to the Marketplace; own docs, test cases, and release notes.",
+        "Partner with Product, UX, Platform, QA, Sales Engineering, and Professional Services to turn field demand into content that scales.",
+        "Raise the bar on content quality: reuse, testability, failure handling, and operability at enterprise and multi-tenant scale.",
+        "7+ years in software development, solutions architecture, or security automation — with hands-on time building SOC or IR workflows, not only writing code next to a security team.",
+        "Direct experience in a large-enterprise SOC or an MSP / MSSP, including triage, investigation, enrichment, escalation, and response.",
+        "Proficiency in Python and JavaScript, JSON/API integrations, and transforming messy third-party payloads into reliable schemas.",
+        "Hands-on work on at least one SOAR or security automation platform: Swimlane, Cortex XSOAR, Splunk SOAR, Tines, Torq, or equivalent.",
+        "Working knowledge of SIEM and EDR/XDR (for example Splunk, Microsoft Sentinel, CrowdStrike, Defender, SentinelOne) and how analysts actually use them.",
+        "Comfort with ambiguity: you can take an incomplete use case, define the workflow, and ship a maintainable solution.",
+        "Clear written and verbal communication with both engineers and security operators.",
+        "Prior Swimlane Turbine, Marketplace, or content-pack experience. OCSF or similar normalization work; MITRE ATT&CK fluency.",
+        "Building or tuning AI agents / LLM-assisted SOC workflows, including guardrails and confirmation steps.",
+        "Multi-tenant or MSSP service-delivery design.",
+        "HTML/CSS or widget work for analyst-facing layouts and dashboards.",
+        "Security certifications (GCIH, GCIA, CISSP) or SOAR platform certifications.",
+        "Training & Professional Development Opportunities",
+        "Punch above your weight class - We make the most of our circumstances and constantly surprise and impress with our ability to deliver.",
+        "Be a happy innovator - The hard problems are the fun problems to solve, we’re excited to take on difficult challenges and find creative solutions.",
+        "Always be leveling up - We are continuously improving, embracing change, and consuming information to better ourselves and each other.",
+        "Move at the speed of WOW - We work with an extreme sense of urgency, but we never compromise quality.",
+        "Have honesty and integrity in ‘all the things’ doing what is right for as many stakeholders as possible.",
+        "We make decisions with the best of intenti"
+      ],
+      "apply_url": "https://himalayas.app/companies/swimlane-llc/jobs/senior-security-solutions-engineer",
+      "source_url": "https://himalayas.app/companies/swimlane-llc/jobs/senior-security-solutions-engineer",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1795711946,
+      "api_valid_through": 1800895946,
+      "company": "Swimlane LLC",
+      "location": "Remote India",
+      "description": "Who we are and What we can offe r Swimlane is a rapidly growing, innovative startup that provides cloud-scale, low-code security automation for organizations of all industries and sizes. Our technology is relied upon by major security-forward companies around…",
+      "responsibilities": [
+        "Solutions — end-to-end Turbine packages for high-value use cases (SIEM/EDR alert triage, phishing, vulnerability operations, identity…",
+        "Components — reusable ingestion and enrichment building blocks with clean interfaces, so playbooks compose instead of being rewritten per…",
+        ". Marketplace quality — versioned, documented, tested content that deploys cleanly across tenants."
+      ],
+      "requirements": [
+        "7+ years in software development, solutions architecture, or security automation — with hands-on time building SOC or IR workflows, not…",
+        "Direct experience in a large-enterprise SOC or an MSP / MSSP, including triage, investigation, enrichment, escalation, and response.",
+        "Prior Swimlane Turbine, Marketplace, or content-pack experience. OCSF or similar normalization work; MITRE ATT&CK fluency."
+      ],
+      "skills": [
+        "Splunk",
+        "SOAR",
+        "SIEM",
+        "Microsoft Sentinel",
+        "CrowdStrike",
+        "normalization",
+        "cloud security",
+        "Python",
+        "EDR",
+        "XDR"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "Not specified",
+      "date_posted": "2026-11-26",
+      "valid_through": "2027-01-25",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Not specified",
+      "freshness_points": 9,
+      "score": 78,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Direct SIEM/SOAR platform alignment",
+        "Log onboarding and telemetry engineering alignment",
+        "Remote India eligibility indicated"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "External discovery",
+      "tracked_company": false,
+      "tracked_company_name": "",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     }
   ],
   "discovery_quality": {
     "employer_search_providers_required": [
       "Bing RSS",
-      "DuckDuckGo HTML"
+      "Brave Search"
     ],
     "verified_employer_postings": 2,
     "tracked_employer_candidates": 7,
