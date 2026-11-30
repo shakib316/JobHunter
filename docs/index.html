@@ -19,6 +19,27 @@ details.more{margin-top:13px;border-top:1px solid var(--line);padding-top:10px}d
 footer{border-top:1px solid var(--line);margin-top:30px;padding:22px 0;color:var(--muted);font-size:13px}
 @media(max-width:850px){.stats{grid-template-columns:repeat(3,1fr)}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters input{grid-column:1/-1}}
 @media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}.jobtop{display:block}.score{display:inline-block;margin:9px 0 0}.detailgrid,.coverage{grid-template-columns:1fr}.detail.wide{grid-column:auto}.filters{grid-template-columns:1fr 1fr}}
+
+/* Light theme override */
+:root{color-scheme:light;--bg:#f4f7fb;--panel:#ffffff;--panel2:#eef3f9;--line:#d8e1ec;--muted:#5d6b7d;--text:#172334;--blue:#1769c2;--green:#16794b;--amber:#946200;--red:#b42318}
+body{background:var(--bg);color:var(--text)}
+header{background:#ffffff;border-bottom:1px solid var(--line)}
+.pill{background:#eef4fb;color:#34465c}
+.stat,.panel,.job{background:#ffffff;border-color:var(--line);box-shadow:0 2px 8px rgba(20,42,70,.045)}
+button,.filters input,.filters select{background:#ffffff;border-color:#cbd6e2;color:#172334}
+button:hover{border-color:#1769c2}
+.primary{background:#e7f1fc;border-color:#9bbfe6;color:#124f91}
+.job h3 a,.actions a,details.more summary{color:#145fae}
+.score{border-color:#a9c8e8;color:#174f86;background:#f1f7fd}
+.chip{background:#f0f4f8;border-color:#d8e1ec;color:#40536a}
+.detail{background:#f8fafc;border-color:#dce4ed}
+.detail h4{color:#34465c}
+.detail p{color:#34465c}
+.coverage div{background:#f8fafc;border-color:#dce4ed}
+.empty{background:#ffffff;border-color:#cbd6e2}
+.status b{color:#16794b}
+footer{border-color:var(--line);color:var(--muted)}
+
 </style>
 </head>
 <body>
