@@ -129,7 +129,7 @@ def quality_exclusion_reason(item, today):
         try: has_future_close=bool(valid and valid!="Not specified" and datetime.fromisoformat(valid[:10]).date()>=today)
         except ValueError: pass
         trusted_feed=item.get("source_name")=="Himalayas" and item.get("page_status")=="Listed in Himalayas API"
-        if age>45 and not item.get("structured_jobposting_found") and not has_future_close and not trusted_feed:
+        if age>45 and not has_future_close and not trusted_feed:
             return f"Stale listing ({age} days old) without current vacancy metadata"
     except (TypeError,ValueError):
         pass
