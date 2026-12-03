@@ -12,21 +12,21 @@ on:
   schedule:
     # Twice-daily discovery: 05:30 and 17:30 IST.
     - cron: "0 0,12 * * *"
+
 permissions:
-  contents: write
-  actions: read
-  pages: write
-  id-token: write
+  contents: read
+
 concurrency:
   group: cyberjobhunter-pages
   cancel-in-progress: false
+
 jobs:
   search-and-publish:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
+      actions: read
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -72,11 +72,27 @@ jobs:
           done
           echo "::error::Could not publish generated data after five attempts."
           exit 1
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v6
-      - name: Upload dashboard
+      - name: Upload dashboard artifact
         uses: actions/upload-pages-artifact@v5
         with:
           path: docs
+
+  deploy:
+    # A separate job ensures the uploaded Pages artifact is fully registered
+    # before the deploy action queries GitHub's artifact API.
+    needs: search-and-publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v6
       - name: Deploy dashboard
+        id: deployment
         uses: actions/deploy-pages@v5
