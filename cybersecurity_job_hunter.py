@@ -30,7 +30,7 @@ HYDERABAD_WATCHLIST=[
     ("S&P Global","Network Security Engineer","Hyderabad, Telangana, India","https://careers.spglobal.com/jobs/332726?lang=en-us","Employer careers","7+ years","Official S&P Global vacancy; posted 5 Nov 2026; enterprise firewalls, VPN, segmentation and incident response."),
 
 ]
-BAD=re.compile(r"documentation|product overview|pricing|course|certification|tutorial|complete guide|how[- ]to|interview questions|salary guide|what is |definition|career opportunities|job portal|job search|open positions|job openings|announces intent to acquire|acquisition|press release|linkedin\.com/(in|company)/",re.I)
+BAD=re.compile(r"documentation|product overview|pricing|course|certification|tutorial|complete guide|how[- ]to|interview questions|salary guide|what is |definition|career opportunities|job portal|job search|open positions|job openings|announces intent to acquire|acquisition|press release|news release|launch(?:es|ed)? (?:a |the )?(?:new )?(?:technology|innovation|security) (?:center|centre|platform)|innovation center|technology center|linkedin\\.com/(in|company)/",re.I)
 def clean(s): return re.sub(r"\s+"," ",str(s or "")).strip()
 def format_posted_date(value):
     """Normalize source-provided dates without guessing missing publication dates."""
@@ -94,12 +94,53 @@ def location_allowed(location, description=""):
     if re.search(r"\b(?:Pune|Baroda|Vadodara|Mumbai|Bengaluru|Bangalore|Chennai|Kolkata|Ahmedabad|Jaipur|Kochi|Indore|Bhopal|Nagpur|Lucknow|Chandigarh|Coimbatore|Mysuru|Mysore|Surat)\b",remote_tail,re.I):
         return False
     return bool(re.search(r"\b(?:India|worldwide|anywhere|global|all countries|open to all)\b",loc,re.I) or re.search(r"\b(?:worldwide|anywhere|global|all countries|open to all)\b",remote_tail,re.I))
+def is_security_job_title(title):
+    """Require a genuine security job function in the title, not incidental article mentions."""
+    title=clean(title).lower()
+    if not title or BAD.search(title): return False
+    security=r"(?:security|cybersecurity|cyber\\s+security|infosec|siem|soar|soc|threat|detection|incident response|devsecops)"
+    role=r"(?:engineer|architect|analyst|consultant|specialist|manager|lead|director|administrator|investigator|officer|operations|operator|researcher|advisor|adviser|hunter|responder|coordinator|principal|associate)"
+    return bool(re.search(security,title,re.I) and re.search(role,title,re.I))
+
+def quality_exclusion_reason(item, today):
+    """Hard exclusions for non-vacancies, stale unverified pages and closed roles."""
+    title=item.get("title","")
+    if not is_security_job_title(title):
+        return "Title does not identify a security job role"
+    path=urlparse(item.get("url","")).path.lower()
+    if re.search(r"/(?:news(?:-releases?)?|press(?:-releases?)?|blogs?|articles?|insights|announcements?)(?:/|$)",path):
+        return "News, press release or editorial page"
+    status=str(item.get("page_status","")).lower()
+    if re.search(r"http (?:404|410)",status):
+        return "Vacancy page unavailable"
+    if item.get("page_closed"):
+        return "Vacancy page indicates the role is closed or filled"
+    valid=item.get("valid_through","")
+    try:
+        if valid and valid!="Not specified" and datetime.fromisoformat(valid[:10]).date()<today:
+            return "Vacancy closing date has passed"
+    except ValueError:
+        pass
+    posted=item.get("date_posted","")
+    try:
+        posted_date=datetime.strptime(posted[:10],"%Y-%m-%d").date()
+        age=(today-posted_date).days
+        has_future_close=False
+        try: has_future_close=bool(valid and valid!="Not specified" and datetime.fromisoformat(valid[:10]).date()>=today)
+        except ValueError: pass
+        trusted_feed=item.get("source_name")=="Himalayas" and item.get("page_status")=="Listed in Himalayas API"
+        if age>45 and not item.get("structured_jobposting_found") and not has_future_close and not trusted_feed:
+            return f"Stale listing ({age} days old) without current vacancy metadata"
+    except (TypeError,ValueError):
+        pass
+    return ""
+
 def valid_search_hit(title,url):
     title=clean(title); path=urlparse(url).path.lower().rstrip("/")
     if not title or GENERIC_PAGE.search(title) or re.search(r"\b(?:jobs?|vacancies)\s+(?:in|for|at)\b",title,re.I): return False
     if re.search(r"^(?:hyderabad|india|remote|gurugram|gurgaon|delhi|noida)\s*\|\s*.+\s+careers$",title,re.I): return False
     if re.search(r"/(?:jobs?|careers?|search|job-search|job-categories|category)(?:/(?:technology|engineering|security|search|openings|all))?$",path): return False
-    if re.search(r"/(?:blogs?|news|press|company|about)(?:/|$)",path): return False
+    if re.search(r"/(?:blogs?|news(?:-releases?)?|press(?:-releases?)?|articles?|insights|announcements?|company|about)(?:/|$)",path): return False
     if re.search(r"(?:jobs-in-|job-search|search-results|category=|/category/)",path): return False
     return True
 def search_queries():
@@ -168,8 +209,8 @@ def duckduckgo_html_search(session, query, timeout=8):
 def api_row(title, company, location, url, description="", salary="Not disclosed", source="API"):
     title=clean(title); url=clean(url); location=clean(location)
     if not title or not url or BAD.search(title+" "+url): return None
-    # Match the job title itself, not incidental security words buried in an unrelated description.
-    if not re.search(r"security|cyber|siem|soar|detection|threat|incident|soc|devsecops|infosec",title,re.I): return None
+    # Require an actual security vacancy title; security-related article content is insufficient.
+    if not is_security_job_title(title): return None
     # This dashboard prioritises India. Accept explicitly India-based roles and truly worldwide remote roles;
     # do not label US/Europe-only vacancies as "Remote India".
     loc=location.lower()
@@ -606,6 +647,9 @@ def enrich(row):
                 result["verification_note"]="The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying."
             for tag in soup(["script","style","noscript","svg"]): tag.decompose()
             text=clean(soup.get_text(" ",strip=True))
+            if re.search(r"job (?:is )?no longer available|position (?:has been )?filled|vacancy (?:is )?closed|no longer accepting applications|this role has expired|job has expired",text,re.I):
+                result["page_closed"]=True
+                result["page_status"]="Vacancy appears closed"
             for sel,field in [('meta[name="description"]','description'),('meta[property="og:description"]','description')]:
                 tag=soup.select_one(sel)
                 if tag and tag.get("content") and len(tag["content"])>len(result[field]): result[field]=clean(tag["content"])
@@ -774,10 +818,12 @@ def main():
         return x["score"]>=35
     for item in enriched:
         item["location_eligible"]=location_allowed(item.get("location",""),item.get("description",""))
+        item["quality_exclusion_reason"]=quality_exclusion_reason(item,today)
         item["active_status_check"]="expired_or_unavailable" if not is_current(item) else "not_confirmed_active"
-        item["dashboard_eligible"]=bool(item["location_eligible"] and is_current(item))
+        item["dashboard_eligible"]=bool(item["location_eligible"] and is_current(item) and not item["quality_exclusion_reason"])
         if not item["location_eligible"]: item["exclusion_reason"]="Outside configured location scope"
         elif not is_current(item): item["exclusion_reason"]="Expired/removed or below minimum relevance score"
+        elif item["quality_exclusion_reason"]: item["exclusion_reason"]=item["quality_exclusion_reason"]
         else: item["exclusion_reason"]=""
     inventory_payload={"generated_at":now.strftime("%Y-%m-%d %H:%M UTC"),"total_candidates":discovered_count,"enriched_candidates":len(enriched),"candidates":enriched}
     (DATA/"candidates.json").write_text(json.dumps(inventory_payload,indent=2,ensure_ascii=False),encoding="utf-8")
