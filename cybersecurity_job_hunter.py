@@ -30,7 +30,7 @@ HYDERABAD_WATCHLIST=[
     ("S&P Global","Network Security Engineer","Hyderabad, Telangana, India","https://careers.spglobal.com/jobs/332726?lang=en-us","Employer careers","7+ years","Official S&P Global vacancy; posted 5 Nov 2026; enterprise firewalls, VPN, segmentation and incident response."),
 
 ]
-BAD=re.compile(r"documentation|product overview|pricing|course|certification|tutorial|complete guide|how[- ]to|interview questions|salary guide|what is |definition|career opportunities|job portal|job search|open positions|job openings|announces intent to acquire|acquisition|press release|news release|launch(?:es|ed)? (?:a |the )?(?:new )?(?:technology|innovation|security) (?:center|centre|platform)|innovation center|technology center|linkedin\\.com/(in|company)/",re.I)
+BAD=re.compile(r"documentation|product overview|pricing|course|certification|tutorial|complete guide|how[- ]to|interview questions|salary guide|what is |definition|career opportunities|job portal|job search|open positions|job openings|announces intent to acquire|acquisition|press release|news release|launch(?:es|ed)? (?:a |the )?(?:new )?(?:technology|innovation|security) (?:center|centre|platform)|innovation center|technology center|linkedin\.com/(in|company)/",re.I)
 def clean(s): return re.sub(r"\s+"," ",str(s or "")).strip()
 def format_posted_date(value):
     """Normalize source-provided dates without guessing missing publication dates."""
@@ -98,7 +98,7 @@ def is_security_job_title(title):
     """Require a genuine security job function in the title, not incidental article mentions."""
     title=clean(title).lower()
     if not title or BAD.search(title): return False
-    security=r"(?:security|cybersecurity|cyber\\s+security|infosec|siem|soar|soc|threat|detection|incident response|devsecops)"
+    security=r"(?:security|cybersecurity|cyber\s+security|infosec|siem|soar|soc|threat|detection|incident response|devsecops)"
     role=r"(?:engineer|architect|analyst|consultant|specialist|manager|lead|director|administrator|investigator|officer|operations|operator|researcher|advisor|adviser|hunter|responder|coordinator|principal|associate)"
     return bool(re.search(security,title,re.I) and re.search(role,title,re.I))
 
