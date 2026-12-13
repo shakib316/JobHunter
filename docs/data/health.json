@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 04:39 UTC",
+  "generated_at": "2026-12-13 03:25 UTC",
   "source_health": {
     "RemoteOK": {
       "status": "ok",
@@ -19,7 +19,7 @@
     },
     "Himalayas": {
       "status": "ok",
-      "matching_jobs": 39,
+      "matching_jobs": 41,
       "note": "India-filtered remote listings; source listing and employer application links are labelled separately."
     },
     "Hyderabad employer watchlist": {
@@ -36,11 +36,11 @@
       "status": "partial",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_provider_errors": 12,
+      "companies_with_provider_errors": 18,
       "companies_with_matches": 64,
-      "candidate_links": 213,
-      "matching_jobs": 213,
-      "raw_results_seen": 1990,
+      "candidate_links": 205,
+      "matching_jobs": 205,
+      "raw_results_seen": 1906,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -50,8 +50,8 @@
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2478,
-        "DDGS Metasearch": 1440
+        "Bing RSS": 2582,
+        "DDGS Metasearch": 1454
       },
       "backend_probe": {
         "status": "ok",
@@ -60,8 +60,8 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2478,
-          "DDGS Metasearch": 1440
+          "Bing RSS": 2582,
+          "DDGS Metasearch": 1454
         },
         "provider_errors": [
           "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
@@ -72,17 +72,17 @@
     },
     "Employer metasearch": {
       "status": "partial",
-      "raw_results_seen": 1990,
-      "candidate_links": 213,
-      "matching_jobs": 213,
+      "raw_results_seen": 1906,
+      "candidate_links": 205,
+      "matching_jobs": 205,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2478,
-        "DDGS Metasearch": 1440
+        "Bing RSS": 2582,
+        "DDGS Metasearch": 1454
       },
       "backend_probe": {
         "status": "ok",
@@ -91,8 +91,8 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2478,
-          "DDGS Metasearch": 1440
+          "Bing RSS": 2582,
+          "DDGS Metasearch": 1454
         },
         "provider_errors": [
           "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
@@ -101,10 +101,10 @@
       }
     },
     "Broad market discovery": {
-      "status": "partial",
+      "status": "ok",
       "queries_attempted": 6,
-      "raw_results_seen": 122,
-      "matching_jobs": 9,
+      "raw_results_seen": 136,
+      "matching_jobs": 12,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -118,12 +118,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 41,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -138,12 +138,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 30,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 20,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 10
       },
       "provider_errors": [],
       "error": "",
@@ -158,12 +158,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 40,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 14
+        "DDGS Metasearch": 30
       },
       "provider_errors": [],
       "error": "",
@@ -175,15 +175,15 @@
     {
       "company": "Google Cloud Security",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 21,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Bing RSS": 21,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -194,546 +194,6 @@
     },
     {
       "company": "SentinelOne",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Darktrace",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 28,
-      "candidate_links": 8,
-      "matching_jobs": 8,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Fortinet",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 14
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Cisco Security",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 9,
-      "matching_jobs": 9,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Check Point Software",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 4,
-      "matching_jobs": 4,
-      "provider_result_counts": {
-        "Bing RSS": 18,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "IBM Security",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 6,
-      "matching_jobs": 6,
-      "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 14
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Zscaler",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 14,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Vectra AI",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 3,
-      "matching_jobs": 3,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "CyberArk",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 9,
-      "matching_jobs": 9,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Okta",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 23,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Cloudflare",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Proofpoint",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 40,
-      "candidate_links": 6,
-      "matching_jobs": 6,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Trellix",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 4,
-      "matching_jobs": 4,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Sophos",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 4,
-      "matching_jobs": 4,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 14
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Rapid7",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 34,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Elastic",
-      "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Arctic Wolf",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 25,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "ReliaQuest",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Exabeam",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 15,
-      "candidate_links": 4,
-      "matching_jobs": 4,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Securonix",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 7,
-      "matching_jobs": 7,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Abnormal Security",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 9,
-      "matching_jobs": 9,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Recorded Future",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 5,
-      "matching_jobs": 5,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Tenable",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 42,
-      "candidate_links": 5,
-      "matching_jobs": 5,
-      "provider_result_counts": {
-        "Bing RSS": 31,
-        "DDGS Metasearch": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Qualys",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 37,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Wiz",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 16,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Akamai",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 7
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Bitdefender",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 27,
-      "candidate_links": 5,
-      "matching_jobs": 5,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Trend Micro",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 3,
@@ -753,16 +213,556 @@
       ]
     },
     {
-      "company": "BlackBerry Cylance",
+      "company": "Darktrace",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Fortinet",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Cisco Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Check Point Software",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "IBM Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 26,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Zscaler",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 19,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Vectra AI",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 41,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "CyberArk",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 11,
+      "matching_jobs": 11,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Okta",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 19,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Cloudflare",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Proofpoint",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 15,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Trellix",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 18,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Sophos",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 15,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Rapid7",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 15,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Elastic",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Arctic Wolf",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 17,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "ReliaQuest",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Exabeam",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Securonix",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 18,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Abnormal Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Recorded Future",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 41,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Tenable",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 39,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Qualys",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Wiz",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 24,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Akamai",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Bitdefender",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 18,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Trend Micro",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "BlackBerry Cylance",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -778,9 +778,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 19,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -798,12 +798,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 19,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 16,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -838,12 +838,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 21,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -858,12 +858,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 19,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 24,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 14
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -878,12 +878,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 34,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -898,7 +898,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 37,
+      "results_seen": 42,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -919,14 +919,16 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 22,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -938,15 +940,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 27,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 7
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -958,12 +962,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "results_seen": 25,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 20
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -978,9 +982,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 27,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 43,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -998,15 +1002,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 29,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 21,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 7
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1018,15 +1024,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
+      "results_seen": 17,
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1039,10 +1047,10 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 46,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 29,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1058,9 +1066,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 21,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -1078,15 +1086,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 33,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 19,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1095,12 +1105,12 @@
     {
       "company": "SparkCognition",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 44,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 42,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -1118,7 +1128,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 36,
+      "results_seen": 17,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -1140,11 +1150,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
+      "results_seen": 20,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1160,15 +1170,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
+      "results_seen": 22,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1177,18 +1189,20 @@
     {
       "company": "UBS",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 21,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1197,14 +1211,14 @@
     {
       "company": "HSBC",
       "category": "GCC",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 23,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1217,20 +1231,18 @@
     {
       "company": "Voya Financial",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 19,
+      "results_seen": 22,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1239,20 +1251,18 @@
     {
       "company": "T-Mobile",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
+      "results_seen": 23,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1261,14 +1271,14 @@
     {
       "company": "DoorDash",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 16,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 27,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1286,17 +1296,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 12,
+      "results_seen": 24,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 3,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1308,17 +1316,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
+      "results_seen": 24,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1330,7 +1336,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
+      "results_seen": 19,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -1350,7 +1356,7 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 15,
+      "results_seen": 18,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1372,11 +1378,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 18,
+      "results_seen": 12,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1394,11 +1400,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 32,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 24,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 29,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1414,15 +1420,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
+      "results_seen": 18,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1434,7 +1442,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 47,
+      "results_seen": 26,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1451,14 +1459,14 @@
     {
       "company": "Citizens Financial Group",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 29,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 20,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 15,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1471,12 +1479,12 @@
     {
       "company": "Nationwide",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 19,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 22,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -1495,8 +1503,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 22,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -1511,18 +1519,20 @@
     {
       "company": "Western Union",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 29,
+      "results_seen": 18,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1530,192 +1540,6 @@
     },
     {
       "company": "Costco",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Marriott",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 19,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "DAZN",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 14,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Agilent",
-      "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "McDonald's",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 19,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 21,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Micron",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 28,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Mattel",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "S&P Global",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "State Street",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 21,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Wells Fargo",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 3,
@@ -1735,14 +1559,36 @@
       ]
     },
     {
-      "company": "Synchrony",
+      "company": "Marriott",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 32,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 17,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "DAZN",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -1755,7 +1601,69 @@
       ]
     },
     {
-      "company": "Salesforce",
+      "company": "Agilent",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 18,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "McDonald's",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 19,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Micron",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 19,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Mattel",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 3,
@@ -1775,7 +1683,27 @@
       ]
     },
     {
-      "company": "Google",
+      "company": "S&P Global",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "State Street",
       "category": "GCC",
       "status": "match",
       "queries_attempted": 3,
@@ -1784,7 +1712,7 @@
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1797,7 +1725,7 @@
       ]
     },
     {
-      "company": "Amazon",
+      "company": "Wells Fargo",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 3,
@@ -1806,11 +1734,95 @@
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 18,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Synchrony",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Salesforce",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 17,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Google",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Amazon",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1822,7 +1834,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
+      "results_seen": 24,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -1837,11 +1849,11 @@
       ]
     }
   ],
-  "candidate_count": 264,
-  "qualified_count": 44,
+  "candidate_count": 260,
+  "qualified_count": 48,
   "published_count": 15,
   "verified_employer_postings": 2,
-  "tracked_employer_candidates": 10,
+  "tracked_employer_candidates": 11,
   "published_verified_employer_postings": 2,
-  "published_tracked_employer_postings": 9
+  "published_tracked_employer_postings": 10
 }
