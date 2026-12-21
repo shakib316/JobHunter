@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 16:26 UTC",
+  "generated_at": "2026-12-21 02:52 UTC",
   "source_health": {
     "RemoteOK": {
       "status": "ok",
@@ -19,7 +19,7 @@
     },
     "Himalayas": {
       "status": "ok",
-      "matching_jobs": 42,
+      "matching_jobs": 44,
       "note": "India-filtered remote listings; source listing and employer application links are labelled separately."
     },
     "Hyderabad employer watchlist": {
@@ -37,10 +37,10 @@
       "companies_configured": 85,
       "companies_checked": 85,
       "companies_with_provider_errors": 58,
-      "companies_with_matches": 40,
-      "candidate_links": 89,
-      "matching_jobs": 89,
-      "raw_results_seen": 977,
+      "companies_with_matches": 35,
+      "candidate_links": 77,
+      "matching_jobs": 77,
+      "raw_results_seen": 1001,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -50,7 +50,7 @@
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2462,
+        "Bing RSS": 2412,
         "DDGS Metasearch": 50
       },
       "backend_probe": {
@@ -60,7 +60,7 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2462,
+          "Bing RSS": 2412,
           "DDGS Metasearch": 50
         },
         "provider_errors": [
@@ -72,16 +72,16 @@
     },
     "Employer metasearch": {
       "status": "partial",
-      "raw_results_seen": 977,
-      "candidate_links": 89,
-      "matching_jobs": 89,
+      "raw_results_seen": 1001,
+      "candidate_links": 77,
+      "matching_jobs": 77,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2462,
+        "Bing RSS": 2412,
         "DDGS Metasearch": 50
       },
       "backend_probe": {
@@ -91,7 +91,7 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2462,
+          "Bing RSS": 2412,
           "DDGS Metasearch": 50
         },
         "provider_errors": [
@@ -103,8 +103,8 @@
     "Broad market discovery": {
       "status": "partial",
       "queries_attempted": 6,
-      "raw_results_seen": 74,
-      "matching_jobs": 6,
+      "raw_results_seen": 80,
+      "matching_jobs": 3,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -118,12 +118,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 36,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 18,
-        "DDGS Metasearch": 10
+        "DDGS Metasearch": 30
       },
       "provider_errors": [],
       "error": "",
@@ -138,9 +138,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 29,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -158,9 +158,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 27,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 17,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 21,
         "DDGS Metasearch": 0
@@ -218,9 +218,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -235,14 +235,14 @@
     {
       "company": "Fortinet",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -278,11 +278,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -318,11 +318,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -335,14 +335,14 @@
     {
       "company": "Vectra AI",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -359,8 +359,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -378,11 +378,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -398,11 +398,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 11,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 33,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -435,14 +435,14 @@
     {
       "company": "Trellix",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 27,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 27,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -479,8 +479,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 9,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -495,14 +495,14 @@
     {
       "company": "Elastic",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 29,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -555,14 +555,14 @@
     {
       "company": "Exabeam",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 30,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 27,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 27,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -595,14 +595,14 @@
     {
       "company": "Abnormal Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 27,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 30,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -639,8 +639,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -659,8 +659,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -809,12 +809,12 @@
     {
       "company": "eSentire",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -834,7 +834,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 20,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -856,9 +856,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 25,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -897,12 +897,12 @@
     {
       "company": "Torq",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 9,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 30,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -1032,11 +1032,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1142,11 +1142,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
+      "results_seen": 30,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1186,11 +1186,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 8,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 24,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1204,6 +1204,28 @@
     },
     {
       "company": "Charles Schwab",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "UBS",
       "category": "GCC",
       "status": "partial",
       "queries_attempted": 3,
@@ -1225,38 +1247,16 @@
       ]
     },
     {
-      "company": "UBS",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "HSBC",
       "category": "GCC",
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1318,11 +1318,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 27,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1428,11 +1428,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 5,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 18,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1516,11 +1516,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 27,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1538,11 +1538,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1557,12 +1557,12 @@
     {
       "company": "HCA Healthcare",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -1582,7 +1582,7 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1802,11 +1802,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1890,11 +1890,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1912,11 +1912,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 17,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1929,8 +1929,8 @@
       ]
     }
   ],
-  "candidate_count": 144,
-  "qualified_count": 46,
+  "candidate_count": 132,
+  "qualified_count": 48,
   "published_count": 15,
   "verified_employer_postings": 0,
   "tracked_employer_candidates": 10,

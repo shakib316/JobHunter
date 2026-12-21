@@ -1,10 +1,10 @@
 {
   "project": "CyberJobHunter",
-  "generated_at": "2026-12-20 16:26 UTC",
-  "generated_at_iso": "2026-12-20T16:26:00.490999+00:00",
-  "total_candidates": 144,
-  "candidates_enriched": 144,
-  "qualified_count": 46,
+  "generated_at": "2026-12-21 02:52 UTC",
+  "generated_at_iso": "2026-12-21T02:52:21.987288+00:00",
+  "total_candidates": 132,
+  "candidates_enriched": 132,
+  "qualified_count": 48,
   "count": 15,
   "profile": {
     "title": "Security Engineer",
@@ -46,12 +46,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 36,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 18,
-        "DDGS Metasearch": 10
+        "DDGS Metasearch": 30
       },
       "provider_errors": [],
       "error": "",
@@ -66,9 +66,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 29,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -86,9 +86,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 27,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 17,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 21,
         "DDGS Metasearch": 0
@@ -146,9 +146,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -163,14 +163,14 @@
     {
       "company": "Fortinet",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -206,11 +206,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -246,11 +246,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -263,14 +263,14 @@
     {
       "company": "Vectra AI",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 7,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 10,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -287,8 +287,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -306,11 +306,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 7,
+      "results_seen": 10,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -326,11 +326,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 11,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 33,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -363,14 +363,14 @@
     {
       "company": "Trellix",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 27,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 27,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -407,8 +407,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 9,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -423,14 +423,14 @@
     {
       "company": "Elastic",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 29,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "results_seen": 7,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -483,14 +483,14 @@
     {
       "company": "Exabeam",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 30,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 27,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 27,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -523,14 +523,14 @@
     {
       "company": "Abnormal Security",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 27,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 30,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [],
@@ -567,8 +567,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -587,8 +587,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -737,12 +737,12 @@
     {
       "company": "eSentire",
       "category": "Cybersecurity vendor",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -762,7 +762,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 20,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -784,9 +784,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 25,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -825,12 +825,12 @@
     {
       "company": "Torq",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 9,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 30,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -960,11 +960,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1070,11 +1070,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
+      "results_seen": 30,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1114,11 +1114,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 8,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 24,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1132,6 +1132,28 @@
     },
     {
       "company": "Charles Schwab",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 10,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "UBS",
       "category": "GCC",
       "status": "partial",
       "queries_attempted": 3,
@@ -1153,38 +1175,16 @@
       ]
     },
     {
-      "company": "UBS",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "HSBC",
       "category": "GCC",
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1246,11 +1246,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 27,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1356,11 +1356,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 5,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 18,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1444,11 +1444,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 27,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1466,11 +1466,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1485,12 +1485,12 @@
     {
       "company": "HCA Healthcare",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -1510,7 +1510,7 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 9,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1730,11 +1730,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1818,11 +1818,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1840,11 +1840,11 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 7,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 17,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1861,10 +1861,10 @@
     {
       "query": "New Hyderabad GCCs",
       "status": "error",
-      "results_seen": 17,
+      "results_seen": 20,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 17,
+        "Bing RSS": 20,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1878,10 +1878,10 @@
     {
       "query": "New Hyderabad GCCs",
       "status": "error",
-      "results_seen": 17,
+      "results_seen": 20,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 17,
+        "Bing RSS": 20,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1896,7 +1896,7 @@
       "query": "Delhi NCR discovery",
       "status": "error",
       "results_seen": 10,
-      "matching_jobs": 1,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DDGS Metasearch": 0
@@ -1913,7 +1913,7 @@
       "query": "Delhi NCR GCC discovery",
       "status": "error",
       "results_seen": 10,
-      "matching_jobs": 1,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DDGS Metasearch": 0
@@ -1947,7 +1947,7 @@
       "query": "Pan-India discovery",
       "status": "error",
       "results_seen": 10,
-      "matching_jobs": 2,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DDGS Metasearch": 0
@@ -1980,7 +1980,7 @@
     },
     "Himalayas": {
       "status": "ok",
-      "matching_jobs": 42,
+      "matching_jobs": 44,
       "note": "India-filtered remote listings; source listing and employer application links are labelled separately."
     },
     "Hyderabad employer watchlist": {
@@ -1998,10 +1998,10 @@
       "companies_configured": 85,
       "companies_checked": 85,
       "companies_with_provider_errors": 58,
-      "companies_with_matches": 40,
-      "candidate_links": 89,
-      "matching_jobs": 89,
-      "raw_results_seen": 977,
+      "companies_with_matches": 35,
+      "candidate_links": 77,
+      "matching_jobs": 77,
+      "raw_results_seen": 1001,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -2011,7 +2011,7 @@
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2462,
+        "Bing RSS": 2412,
         "DDGS Metasearch": 50
       },
       "backend_probe": {
@@ -2021,7 +2021,7 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2462,
+          "Bing RSS": 2412,
           "DDGS Metasearch": 50
         },
         "provider_errors": [
@@ -2033,16 +2033,16 @@
     },
     "Employer metasearch": {
       "status": "partial",
-      "raw_results_seen": 977,
-      "candidate_links": 89,
-      "matching_jobs": 89,
+      "raw_results_seen": 1001,
+      "candidate_links": 77,
+      "matching_jobs": 77,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2462,
+        "Bing RSS": 2412,
         "DDGS Metasearch": 50
       },
       "backend_probe": {
@@ -2052,7 +2052,7 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2462,
+          "Bing RSS": 2412,
           "DDGS Metasearch": 50
         },
         "provider_errors": [
@@ -2064,8 +2064,8 @@
     "Broad market discovery": {
       "status": "partial",
       "queries_attempted": 6,
-      "raw_results_seen": 74,
-      "matching_jobs": 6,
+      "raw_results_seen": 80,
+      "matching_jobs": 3,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -2165,8 +2165,8 @@
       "apply_link_label": "Apply / view on Himalayas",
       "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "experience_fit": "Not specified",
-      "freshness_points": 12,
-      "score": 93,
+      "freshness_points": 9,
+      "score": 90,
       "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
@@ -2903,6 +2903,75 @@
       "exclusion_reason": ""
     },
     {
+      "title": "Lead Cybersecurity Engineer / SIEM Lead Engineer",
+      "url": "https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180",
+      "snippet": "Hyderabad security engineering opportunity; full role details are fetched from the listing.",
+      "target_employer": "Providence India",
+      "search_query": "LinkedIn",
+      "api_company": "Providence India",
+      "api_location": "Hyderabad, Telangana, India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "LinkedIn",
+      "source_url": "https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180",
+      "source_name": "LinkedIn",
+      "api_experience": "Not specified",
+      "apply_url": "https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180",
+      "verification_note": "Structured JobPosting metadata was found. Employer identity and vacancy dates are checked separately.",
+      "company": "Providence India",
+      "location": "Hyderabad, IN",
+      "description": "Job Description – SIEM Lead Engineer Role Overview The SIEM Lead Engineer is responsible for leading the design, development, and optimization of SIEM alerting, enrichment, and monitoring capabilities using Splunk. This role focuses on improving alert…",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "Splunk",
+        "Splunk ES",
+        "SOAR",
+        "SIEM",
+        "NG SIEM",
+        "detection engineering",
+        "incident response",
+        "normalization",
+        "cloud security",
+        "Python"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "FULL_TIME",
+      "experience": "6+ years",
+      "date_posted": "2026-12-12",
+      "valid_through": "2027-04-06T12:35:06.000Z",
+      "source_domain": "in.linkedin.com",
+      "page_status": "Structured JobPosting found; check closing date",
+      "structured_jobposting_found": true,
+      "structured_hiring_organization": "Providence India",
+      "structured_employer_match": true,
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 5,
+      "score": 100,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Direct SIEM/SOAR platform alignment",
+        "Detection, investigation and response engineering alignment",
+        "Log onboarding and telemetry engineering alignment",
+        "Preferred Hyderabad location",
+        "Minimum experience requirement is within a 7-year profile"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Hyderabad watchlist",
+      "tracked_company": false,
+      "tracked_company_name": "",
+      "watchlist_company": true,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "LinkedIn",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
       "title": "Senior Security Engineer, Detection & Response",
       "url": "https://himalayas.app/companies/sezzle/jobs/senior-security-engineer-detection-response-8434194159",
       "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this principal development role, with 6+ years of experience, the compensation range is $5,000 - $9,500 USD per month, based on experience level and gross amount. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience About the Role: We are seeking a hands-on, high-impact Senior Security Engineer, Detection & Response , to strengthen security operations at Sezzle : detection, incident response, and vulnerability management across our cloud infrastructure and applications. You will join the team that runs our SIEM and detection capability — from log ingestion and audit coverage to detection rules, alert tuning, and investigation workflows — so that access to sensitive systems is attributable and suspicious activity is caught and attributed by our own detections. You will operate the vulnerability-management loop end-to-end, and when incidents happen, you will lead the investigation and see the long-term fix through. You should consider yourself a DOer - someone who is comfortable diving into logs, analyzing systems, validating findings, and working end-to-end to get issues resolved. You will report to the Director of Information Security and work alongside the engineers who own the security platform and network and zero trust — your detection and response work is what proves their controls hold. This role is ideal for someone who thrives in a fast-paced environment and wants to work on real-world security problems at scale. At Sezzle , AI-assisted engineering is a standard part of how we work. In this role you will use and build agentic workflows for alert triage, investigation, and threat hunting that multiply what the team can cover. What You’ll Do: Build, operate, and mature SIEM/XDR capabilities, including log ingestion, detection rule development, alert tuning, and investigation workflows Design and implement detection strategies for suspicious activity, including data exfiltration patterns using application and database telemetry Extend audit and attribution coverage across the estate — Kubernetes audit logs, database audit logging, SSO and access-path telemetry — so access to sensitive data is attributable to a person or workload, with retention aligned to compliance requirements Investigate and respond to security incidents across cloud infrastructure and applications, performing root cause analysis and driving long-term fixes Run proactive threat hunts across cloud and identity planes, building agentic hunting workflows that make hunts repeatable Operate vulnerability management across infrastructure, platforms, and applications - including internal scans, dependency analysis, and external findings, validating true positives and driving remediation with engineering teams Triage and validate external security findings (including bug bounty reports), distinguishing true positives and coordinating remediation Contribute to threat modeling and security design reviews for the detection, logging, and incident-response implications of new systems Apply strong AWS and Kubernetes judgment to secure the systems you operate and advise owning teams on remediation Support and implement security controls aligned with PCI DSS, SOC 2, and other compliance requirements — with your logging and detection work producing the audit evidence as a by-product Develop and implement automation (including AI) to improve efficiency in s",
@@ -3005,7 +3074,7 @@
       "apply_link_label": "Apply / view on Himalayas",
       "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "experience_fit": "Within 7-year profile",
-      "freshness_points": 9,
+      "freshness_points": 5,
       "score": 100,
       "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
@@ -3025,75 +3094,6 @@
       "application_link_verified": false,
       "employer_verification_status": "Employer not independently verified",
       "source_label": "Himalayas",
-      "location_eligible": true,
-      "quality_exclusion_reason": "",
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
-      "title": "Lead Cybersecurity Engineer / SIEM Lead Engineer",
-      "url": "https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180",
-      "snippet": "Hyderabad security engineering opportunity; full role details are fetched from the listing.",
-      "target_employer": "Providence India",
-      "search_query": "LinkedIn",
-      "api_company": "Providence India",
-      "api_location": "Hyderabad, Telangana, India",
-      "api_salary": "Not disclosed",
-      "discovery_source": "LinkedIn",
-      "source_url": "https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180",
-      "source_name": "LinkedIn",
-      "api_experience": "Not specified",
-      "apply_url": "https://in.linkedin.com/jobs/view/lead-cybersecurity-engineer-at-providence-india-4412775180",
-      "verification_note": "Structured JobPosting metadata was found. Employer identity and vacancy dates are checked separately.",
-      "company": "Providence India",
-      "location": "Hyderabad, IN",
-      "description": "Job Description – SIEM Lead Engineer Role Overview The SIEM Lead Engineer is responsible for leading the design, development, and optimization of SIEM alerting, enrichment, and monitoring capabilities using Splunk. This role focuses on improving alert…",
-      "responsibilities": [],
-      "requirements": [],
-      "skills": [
-        "Splunk",
-        "Splunk ES",
-        "SOAR",
-        "SIEM",
-        "NG SIEM",
-        "detection engineering",
-        "incident response",
-        "normalization",
-        "cloud security",
-        "Python"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "FULL_TIME",
-      "experience": "6+ years",
-      "date_posted": "2026-12-12",
-      "valid_through": "2027-04-06T12:35:06.000Z",
-      "source_domain": "in.linkedin.com",
-      "page_status": "Structured JobPosting found; check closing date",
-      "structured_jobposting_found": true,
-      "structured_hiring_organization": "Providence India",
-      "structured_employer_match": true,
-      "experience_fit": "Within 7-year profile",
-      "freshness_points": 5,
-      "score": 100,
-      "relevance_tier": "Tier 1 · Strong match",
-      "fit_reasons": [
-        "Recently posted; freshness boost applied",
-        "Direct SIEM/SOAR platform alignment",
-        "Detection, investigation and response engineering alignment",
-        "Log onboarding and telemetry engineering alignment",
-        "Preferred Hyderabad location",
-        "Minimum experience requirement is within a 7-year profile"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "Hyderabad watchlist",
-      "tracked_company": false,
-      "tracked_company_name": "",
-      "watchlist_company": true,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "LinkedIn",
       "location_eligible": true,
       "quality_exclusion_reason": "",
       "active_status_check": "not_confirmed_active",
@@ -3183,12 +3183,117 @@
       "apply_link_label": "Apply / view on Himalayas",
       "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
       "experience_fit": "Within 7-year profile",
-      "freshness_points": 9,
-      "score": 98,
+      "freshness_points": 5,
+      "score": 94,
       "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
         "Recently posted; freshness boost applied",
         "Direct SIEM/SOAR platform alignment",
+        "Detection, investigation and response engineering alignment",
+        "Remote India eligibility indicated",
+        "Minimum experience requirement is within a 7-year profile"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "External discovery",
+      "tracked_company": false,
+      "tracked_company_name": "",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Senior Security Engineer",
+      "url": "https://himalayas.app/companies/porch-group/jobs/senior-security-engineer",
+      "snippet": "Porch Group is a leading vertical software and insurance platform and is positioned to be the best partner to help homebuyers move, maintain, and fully protect their homes. We offer differentiated products and services, with homeowners insurance at the center of this relationship. We differentiate and look to win in the massive and growing homeowners insurance opportunity by 1) providing the best services for homebuyers 2) led by advantaged underwriting in insurance 3) to protect the whole home As a leader in the home services software-as-a-service (“SaaS”) space, we’ve built deep relationships with approximately 30 thousand companies that are key to the home-buying transaction, such as home inspectors, mortgage companies, and title companies. In 2020, Porch Group rang the Nasdaq bell and began trading under the ticker symbol PRCH. We are looking to build a truly great company and are JUST GETTING STARTED. Job Title: Sr. Security Engineer Location: India Workplace Type: Remote Job Summary The future is bright for the Porch Group , and we'd love for you to be a part of it as our Sr. Security Engineer . The Sr. Security Engineer plays a critical role in safeguarding Porch's digital assets and reputation against security breaches, cyber-attacks, and unauthorized access, ensuring the integrity, confidentiality, and availability of our information systems. You will design, implement, and maintain security measures that protect Porch's cloud workloads, identities, networks, and data, while analyzing threats, developing mitigation strategies, and responding to security incidents. This role works across all security domains with a focus on software security and application testing: embedding security into the software development lifecycle and cloud delivery pipelines, performing penetration tests and application assessments, and translating findings into clear, practical guidance for developers. You will collaborate with cross-functional teams across Porch's business units to ensure compliance with our security policy and regulatory requirements. We are looking for a well-rounded engineer who is a team player with a can-do attitude. What You Will Do As A Sr. Security Engineer Partner with software engineering teams to embed security throughout the SDLC, integrating and tuning automated testing in pipelines (SAST, DAST, software composition analysis, secrets detection, infrastructure-as-code, and container scanning) so issues are found early with minimal friction for developers Secure cloud-hosted applications and delivery pipelines (AWS, GCP, Azure), including IAM and least privilege, secrets management, infrastructure-as-code and container security, and cloud configuration reviews Plan and perform penetration tests and security assessments of applications, APIs, and cloud-hosted services Translate assessment and penetration test results into clear, prioritized, actionable remediation guidance, walk development teams through root causes and fixes, and track findings through retest and closure Assess applications and major changes for production readiness, define release security criteria, and provide risk-based go-live recommendations, including security design reviews of AI and agent architectures Improve dependency management, build and pipeline integrity, source control protections, and third-party component risk Help define requirements for, and standardize, web application firewall and application protection capabilities across multiple business units; operate, tune, and monitor WAFs (e.g., Cloudflare or equivalent) and use their telemetry to identify and respond to attacks Assess and monitor the risks of GenAI/LLM platforms and AI-powered vendor tools, support AI governance, and help engineering teams secure agentic systems, including MCP servers, tool access, and agent identities and credentials Support vulnerability and exposure management across endpoints, cloud workloads, and applications, and administer and tune email security controls (Checkpoint, Microsoft, SPF/DKIM/DMARC) Participate in the incident response rotation, support investigations and remediation in any security domain, and contribute to post-incident reviews Contribute to vendor security assessments, customer security questionnaires, and framework and regulatory compliance activities (e.g., CIS Controls and insurance regulatory cybersecurity requirements) Help develop and maintain security policies, standards, procedures, and runbooks, deliver secur",
+      "target_employer": "Porch Group",
+      "search_query": "Himalayas",
+      "api_company": "Porch Group",
+      "api_location": "Remote India",
+      "api_salary": "INR 2625000–3675000 / annual",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Partner with software engineering teams to embed security throughout the SDLC, integrating and tuning automated testing in pipelines (SAST, DAST, software composition analysis, secrets detection, infrastructure-as-code, and container scanning) so issues are found early with minimal friction for developers",
+        "Secure cloud-hosted applications and delivery pipelines (AWS, GCP, Azure), including IAM and least privilege, secrets management, infrastructure-as-code and container security, and cloud configuration reviews",
+        "Plan and perform penetration tests and security assessments of applications, APIs, and cloud-hosted services",
+        "Translate assessment and penetration test results into clear, prioritized, actionable remediation guidance, walk development teams through root causes and fixes, and track findings through retest and closure",
+        "Assess applications and major changes for production readiness, define release security criteria, and provide risk-based go-live recommendations, including security design reviews of AI and agent architectures",
+        "Improve dependency management, build and pipeline integrity, source control protections, and third-party component risk",
+        "Help define requirements for, and standardize, web application firewall and application protection capabilities across multiple business units; operate, tune, and monitor WAFs (e.g., Cloudflare or equivalent) and use their telemetry to identify and respond to attacks",
+        "Assess and monitor the risks of GenAI/LLM platforms and AI-powered vendor tools, support AI governance, and help engineering teams secure agentic systems, including MCP servers, tool access, and agent identities and credentials",
+        "Support vulnerability and exposure management across endpoints, cloud workloads, and applications, and administer and tune email security controls (Checkpoint, Microsoft, SPF/DKIM/DMARC)",
+        "Participate in the incident response rotation, support investigations and remediation in any security domain, and contribute to post-incident reviews",
+        "Contribute to vendor security assessments, customer security questionnaires, and framework and regulatory compliance activities (e.g., CIS Controls and insurance regulatory cybersecurity requirements)",
+        "Help develop and maintain security policies, standards, procedures, and runbooks, deliver security awareness training, and provide technical mentorship to teammates",
+        "Bachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience",
+        "5+ years of experience in application security, product security, cloud security , or a similar role",
+        "Hands-on experience performing penetration tests of web applications and APIs, including manual testing with tools such as Burp Suite , and strong knowledge of the OWASP Top 10, OWASP ASVS , and common vulnerability classes",
+        "Demonstrated ability to explain vulnerabilities and remediation to software engineers and to help teams fix findings, not just report them",
+        "Experience working with software delivery teams to shift security left, including SDLC security practices, threat modeling, and integrating security tooling into CI/CD pipelines",
+        "Experience with cloud security in AWS, Azure, or GCP, including IAM and least privilege, secrets management, container security, and securing infrastructure-as-code (e.g., Terraform, CloudFormation)",
+        "Experience evaluating whether applications are ready to go live, reviewing architecture, code, configuration, and test results to make risk-based recommendations",
+        "Ability to read and review code in one or more modern languages (e.g ., Python, JavaScript/TypeScript, Java, C#, Go ) and familiarity with modern frameworks, containers, and APIs",
+        "Knowledge of authentication and authorization standards (OAuth 2.0, OIDC, SAML), encryption techniques, and PKI",
+        "Working knowledge of email security, web application firewalls (Cloudflare or equivalent), vulnerability management, incident response, and AI/ML security concepts (prompt injection, data leakage via LLMs, agent and MCP security), with the willingness to deepen it",
+        "Excellent analytical and problem-solving skills, effective communication skills, and a coaching mindset to collaborate with engineering teams and non-technical audiences",
+        "Nice to have: professional certifications such as OSCP, GWAPT, GWEB, CSSLP, CISSP, or CEH; cloud certifications (AWS, Azure, GCP) or DevSecOps training",
+        "Nice to have: experience securing agentic systems or AI-enabled applications, testing AI systems (e.g., prompt injection and jailbreak testing), or evaluating third-party AI/GenAI vendor integrations",
+        "Nice to have: experience running security awareness or developer training programs, email security programs, or vendor security assessments",
+        "Proven experience working with US based business teams",
+        "Excellent written and communication skills in English language",
+        "Working Hours: 8 Hours (Excluding breaks)",
+        "Workspace: A quiet space to work, an internet connection of at least 30 Mbps download | 10 Mbps upload",
+        "Our benefits package will provide you with comprehensive coverage for your health, life, and financial well-being.",
+        "Our benefits include medical insurance, accident insurance and retiral benefits.",
+        "Our wellness programs include 12 company-paid holidays, 2 flexible holidays, privilege/earned leave, casual/sick leave, paid maternity and paternity Leaves, and weekly wellness events."
+      ],
+      "apply_url": "https://himalayas.app/companies/porch-group/jobs/senior-security-engineer",
+      "source_url": "https://himalayas.app/companies/porch-group/jobs/senior-security-engineer",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1797801360,
+      "api_valid_through": 1802985360,
+      "company": "Porch Group",
+      "location": "Remote India",
+      "description": "Porch Group is a leading vertical software and insurance platform and is positioned to be the best partner to help homebuyers move, maintain, and fully protect their homes. We offer differentiated products and services, with homeowners insurance at the center…",
+      "responsibilities": [
+        "Partner with software engineering teams to embed security throughout the SDLC, integrating and tuning automated testing in pipelines (SAST…",
+        "Secure cloud-hosted applications and delivery pipelines (AWS, GCP, Azure), including IAM and least privilege, secrets management…",
+        "Plan and perform penetration tests and security assessments of applications, APIs, and cloud-hosted services"
+      ],
+      "requirements": [
+        "Help define requirements for, and standardize, web application firewall and application protection capabilities across multiple business…",
+        "Contribute to vendor security assessments, customer security questionnaires, and framework and regulatory compliance activities (e.g., CIS…",
+        "Bachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience"
+      ],
+      "skills": [
+        "incident response",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "salary": "INR 2625000–3675000 / annual",
+      "employment_type": "Full Time",
+      "experience": "5+ years (from requirements)",
+      "date_posted": "2026-12-20",
+      "valid_through": "2027-02-18",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 12,
+      "score": 90,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
         "Detection, investigation and response engineering alignment",
         "Remote India eligibility indicated",
         "Minimum experience requirement is within a 7-year profile"
@@ -3309,164 +3414,6 @@
       "score": 90,
       "relevance_tier": "Tier 1 · Strong match",
       "fit_reasons": [
-        "Direct SIEM/SOAR platform alignment",
-        "Detection, investigation and response engineering alignment",
-        "Remote India eligibility indicated"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "External discovery",
-      "tracked_company": false,
-      "tracked_company_name": "",
-      "watchlist_company": false,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "Himalayas",
-      "location_eligible": true,
-      "quality_exclusion_reason": "",
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
-      "title": "Network Security Engineer",
-      "url": "https://himalayas.app/companies/uvation/jobs/network-security-engineer-9299080507",
-      "snippet": "Job Overview We are looking for an experienced Network Security Engineer to design, implement, monitor, and support enterprise security infrastructure across on-premises, cloud, and hybrid environments. The ideal candidate should possess strong expertise in next-generation firewalls, SIEM platforms, cloud security, Zero Trust architecture, and modern cybersecurity operations. The role requires hands-on experience with technologies such as Fortinet, SonicWall, Palo Alto Networks, SIEM solutions, SASE, SD-WAN, endpoint security, and threat detection platforms. Key Responsibilities Design, deploy, and manage enterprise network security solutions Configure and administer Fortinet, SonicWall, and Palo Alto firewalls Implement and maintain VPNs, IPS/IDS, web filtering, NAT, ACLs, and segmentation policies Monitor security events using SIEM, XDR, and SOC monitoring platforms Investigate security incidents, perform threat analysis, and support incident response activities Manage firewall policies, security rules, and compliance controls Implement Zero Trust Network Access (ZTNA) and identity-based security controls Support cloud security initiatives across AWS, Azure, and hybrid infrastructure Configure and support SD-WAN and Secure Access Service Edge (SASE) solutions Conduct vulnerability assessments and remediation activities Collaborate with infrastructure, cloud, and application teams to secure enterprise environments Maintain security documentation, diagrams, SOPs, and audit records Participate in on-call rotations and critical incident handling Required Skills & Technologies Firewall & Network Security Fortinet FortiGate SonicWall Palo Alto Networks Check Point (preferred) Cisco Firepower / ASA VPN Technologies (IPSec / SSL VPN) IDS/IPS Web Application Firewall (WAF) NAC (Network Access Control) Modern Security Technologies Zero Trust Architecture (ZTA) ZTNA (Zero Trust Network Access) SASE (Secure Access Service Edge) SD-WAN Security SSE (Security Service Edge) CASB (Cloud Access Security Broker) Micro-segmentation Secure Remote Access Solutions SIEM, SOC & Threat Detection Experience with one or more: Splunk QRadar Microsoft Sentinel LogRhythm ArcSight Elastic SIEM Knowledge of: SOC operations Threat hunting Log correlation MITRE ATT&CK framework Incident response Threat intelligence integration Cloud & Infrastructure Security AWS Security Microsoft Azure Security Hybrid cloud networking Cloud firewall management Security Groups / NSGs Identity & Access Management (IAM) Endpoint & Advanced Security EDR/XDR platforms CrowdStrike Microsoft Defender SentinelOne Endpoint hardening DLP (Data Loss Prevention) Email security solutions Networking Fundamentals Strong understanding of: TCP/IP Routing & Switching VLANs BGP / OSPF DNS / DHCP Load Balancing Network troubleshooting Automation & Scripting (Preferred) Python PowerShell Bash scripting Security automation SOAR platforms Preferred Certifications Fortinet NSE / FCP Palo Alto PCNSA / PCNSE CCNP Security CISSP CEH CompTIA Security+ Microsoft SC Certifications AWS Security Specialty Education Bachelor’s degree in Computer Science, Cybersecurity, Information Technology, or related field preferred. Soft Skills Strong analytical and troubleshooting skills Ability to work in high-pressure environments Excellent communication and stakeholder management Strong documentation and reporting abilities Proactive mindset with focus on continuous improvement Originally posted on Himalayas",
-      "target_employer": "uvation",
-      "search_query": "Himalayas",
-      "api_company": "uvation",
-      "api_location": "Remote India",
-      "api_salary": "Not disclosed",
-      "discovery_source": "Himalayas",
-      "api_bullets": [
-        "Design, deploy, and manage enterprise network security solutions",
-        "Configure and administer Fortinet, SonicWall, and Palo Alto firewalls",
-        "Implement and maintain VPNs, IPS/IDS, web filtering, NAT, ACLs, and segmentation policies",
-        "Monitor security events using SIEM, XDR, and SOC monitoring platforms",
-        "Investigate security incidents, perform threat analysis, and support incident response activities",
-        "Manage firewall policies, security rules, and compliance controls",
-        "Implement Zero Trust Network Access (ZTNA) and identity-based security controls",
-        "Support cloud security initiatives across AWS, Azure, and hybrid infrastructure",
-        "Configure and support SD-WAN and Secure Access Service Edge (SASE) solutions",
-        "Conduct vulnerability assessments and remediation activities",
-        "Collaborate with infrastructure, cloud, and application teams to secure enterprise environments",
-        "Maintain security documentation, diagrams, SOPs, and audit records",
-        "Participate in on-call rotations and critical incident handling",
-        "Fortinet FortiGate",
-        "SonicWall",
-        "Palo Alto Networks",
-        "Check Point (preferred)",
-        "Cisco Firepower / ASA",
-        "VPN Technologies (IPSec / SSL VPN)",
-        "IDS/IPS",
-        "Web Application Firewall (WAF)",
-        "NAC (Network Access Control)",
-        "Zero Trust Architecture (ZTA)",
-        "ZTNA (Zero Trust Network Access)",
-        "SASE (Secure Access Service Edge)",
-        "SD-WAN Security",
-        "SSE (Security Service Edge)",
-        "CASB (Cloud Access Security Broker)",
-        "Micro-segmentation",
-        "Secure Remote Access Solutions",
-        "Splunk",
-        "QRadar",
-        "Microsoft Sentinel",
-        "LogRhythm",
-        "ArcSight",
-        "Elastic SIEM",
-        "SOC operations",
-        "Threat hunting",
-        "Log correlation",
-        "MITRE ATT&CK framework",
-        "Incident response",
-        "Threat intelligence integration",
-        "AWS Security",
-        "Microsoft Azure Security",
-        "Hybrid cloud networking",
-        "Cloud firewall management",
-        "Security Groups / NSGs",
-        "Identity & Access Management (IAM)",
-        "EDR/XDR platforms",
-        "CrowdStrike",
-        "Microsoft Defender",
-        "SentinelOne",
-        "Endpoint hardening",
-        "DLP (Data Loss Prevention)",
-        "Email security solutions",
-        "TCP/IP",
-        "Routing & Switching",
-        "VLANs",
-        "BGP / OSPF",
-        "DNS / DHCP",
-        "Load Balancing",
-        "Network troubleshooting",
-        "Python",
-        "PowerShell",
-        "Bash scripting",
-        "Security automation",
-        "SOAR platforms",
-        "Fortinet NSE / FCP",
-        "Palo Alto PCNSA / PCNSE",
-        "CCNP Security",
-        "CISSP",
-        "CEH",
-        "CompTIA Security+",
-        "Microsoft SC Certifications",
-        "AWS Security Specialty",
-        "Strong analytical and troubleshooting skills",
-        "Ability to work in high-pressure environments",
-        "Excellent communication and stakeholder management",
-        "Strong documentation and reporting abilities",
-        "Proactive mindset with focus on continuous improvement"
-      ],
-      "apply_url": "https://himalayas.app/companies/uvation/jobs/network-security-engineer-9299080507",
-      "source_url": "https://himalayas.app/companies/uvation/jobs/network-security-engineer-9299080507",
-      "source_name": "Himalayas",
-      "api_employment_type": "Contractor",
-      "api_date_posted": 1796662382,
-      "api_valid_through": 1801846382,
-      "company": "uvation",
-      "location": "Remote India",
-      "description": "Job Overview We are looking for an experienced Network Security Engineer to design, implement, monitor, and support enterprise security infrastructure across on-premises, cloud, and hybrid environments. The ideal candidate should possess strong expertise in…",
-      "responsibilities": [
-        "Design, deploy, and manage enterprise network security solutions",
-        "Configure and administer Fortinet, SonicWall, and Palo Alto firewalls",
-        "Implement and maintain VPNs, IPS/IDS, web filtering, NAT, ACLs, and segmentation policies"
-      ],
-      "requirements": [],
-      "skills": [
-        "Splunk",
-        "SOAR",
-        "SIEM",
-        "Microsoft Sentinel",
-        "CrowdStrike",
-        "NG SIEM",
-        "incident response",
-        "cloud security",
-        "threat hunting",
-        "AWS",
-        "Azure",
-        "Python",
-        "EDR",
-        "XDR"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "Contractor",
-      "experience": "Not specified",
-      "date_posted": "2026-12-07",
-      "valid_through": "2027-02-05",
-      "source_domain": "himalayas.app",
-      "page_status": "Listed in Himalayas API",
-      "apply_link_type": "job_board",
-      "apply_link_label": "Apply / view on Himalayas",
-      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
-      "experience_fit": "Not specified",
-      "freshness_points": 5,
-      "score": 87,
-      "relevance_tier": "Tier 1 · Strong match",
-      "fit_reasons": [
-        "Recently posted; freshness boost applied",
         "Direct SIEM/SOAR platform alignment",
         "Detection, investigation and response engineering alignment",
         "Remote India eligibility indicated"
