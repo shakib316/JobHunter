@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 18:19 UTC",
+  "generated_at": "2026-12-24 03:52 UTC",
   "source_health": {
     "RemoteOK": {
       "status": "ok",
@@ -19,7 +19,7 @@
     },
     "Himalayas": {
       "status": "ok",
-      "matching_jobs": 45,
+      "matching_jobs": 44,
       "note": "India-filtered remote listings; source listing and employer application links are labelled separately."
     },
     "Hyderabad employer watchlist": {
@@ -36,11 +36,11 @@
       "status": "partial",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_provider_errors": 25,
-      "companies_with_matches": 61,
-      "candidate_links": 261,
-      "matching_jobs": 261,
-      "raw_results_seen": 1985,
+      "companies_with_provider_errors": 31,
+      "companies_with_matches": 59,
+      "candidate_links": 223,
+      "matching_jobs": 223,
+      "raw_results_seen": 1950,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -50,8 +50,8 @@
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2393,
-        "DDGS Metasearch": 1475
+        "Bing RSS": 2564,
+        "DDGS Metasearch": 1580
       },
       "backend_probe": {
         "status": "ok",
@@ -60,11 +60,22 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2393,
-          "DDGS Metasearch": 1475
+          "Bing RSS": 2564,
+          "DDGS Metasearch": 1580
         },
         "provider_errors": [
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Check+Point+Software%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22CyberArk%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Okta%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+OR",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Sophos%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+security+",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Rapid7%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Elastic%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Arctic+Wolf%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Securonix%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+securi",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Recorded+Future%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Trend+Micro%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secu",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22eSentire%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens"
         ],
         "note": "Bing RSS and DDGS Metasearch are independently attempted for every employer and broad query."
       },
@@ -72,17 +83,17 @@
     },
     "Employer metasearch": {
       "status": "partial",
-      "raw_results_seen": 1985,
-      "candidate_links": 261,
-      "matching_jobs": 261,
+      "raw_results_seen": 1950,
+      "candidate_links": 223,
+      "matching_jobs": 223,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2393,
-        "DDGS Metasearch": 1475
+        "Bing RSS": 2564,
+        "DDGS Metasearch": 1580
       },
       "backend_probe": {
         "status": "ok",
@@ -91,20 +102,31 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2393,
-          "DDGS Metasearch": 1475
+          "Bing RSS": 2564,
+          "DDGS Metasearch": 1580
         },
         "provider_errors": [
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Check+Point+Software%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22CyberArk%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Okta%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+OR",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Sophos%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+security+",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Rapid7%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Elastic%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Arctic+Wolf%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Securonix%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+securi",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Recorded+Future%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Trend+Micro%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secu",
+          "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22eSentire%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens"
         ],
         "note": "Bing RSS and DDGS Metasearch are independently attempted for every employer and broad query."
       }
     },
     "Broad market discovery": {
-      "status": "ok",
+      "status": "partial",
       "queries_attempted": 6,
-      "raw_results_seen": 136,
-      "matching_jobs": 8,
+      "raw_results_seen": 129,
+      "matching_jobs": 4,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -118,12 +140,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 18,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 25,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 33,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 24
       },
       "provider_errors": [],
       "error": "",
@@ -138,12 +160,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 15,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 19,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -158,12 +180,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 28,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "results_seen": 31,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 24
       },
       "provider_errors": [],
       "error": "",
@@ -178,12 +200,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 31,
-      "candidate_links": 16,
-      "matching_jobs": 16,
+      "results_seen": 23,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 24
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -198,12 +220,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 23,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -218,11 +240,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 22,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -238,12 +260,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 23,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -258,12 +280,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 31,
+      "results_seen": 24,
       "candidate_links": 11,
       "matching_jobs": 11,
       "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -278,15 +300,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 19,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 20,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Check+Point+Software%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Check+Point+Software%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -299,10 +323,10 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 23,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -318,9 +342,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 22,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -338,12 +362,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 29,
+      "results_seen": 23,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -358,15 +382,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 12,
-      "matching_jobs": 12,
+      "results_seen": 20,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 14
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22CyberArk%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22CyberArk%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -378,15 +404,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
+      "results_seen": 20,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 14
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Okta%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+OR"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Okta%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+OR",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -398,12 +426,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 22,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -418,17 +446,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "results_seen": 23,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -440,11 +466,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 45,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 33,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -460,15 +486,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 28,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 21,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Sophos%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+security+"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Sophos%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+security+",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -480,15 +508,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
+      "results_seen": 16,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Rapid7%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Rapid7%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -497,18 +527,20 @@
     {
       "company": "Elastic",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 30,
+      "results_seen": 22,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Elastic%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Elastic%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -520,7 +552,49 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
+      "results_seen": 24,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Arctic+Wolf%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Arctic+Wolf%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "ReliaQuest",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Exabeam",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 43,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
@@ -535,64 +609,22 @@
       ]
     },
     {
-      "company": "ReliaQuest",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 18,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Exabeam",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 16,
-      "candidate_links": 4,
-      "matching_jobs": 4,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "Securonix",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 28,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 21,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 7
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Securonix%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+securi"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Securonix%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+securi",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -604,17 +636,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 16,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 25,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -626,15 +656,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 20,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Recorded+Future%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Recorded+Future%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -647,16 +679,14 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 23,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -668,11 +698,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 24,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -688,15 +718,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 22,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -708,11 +740,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 20,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 21,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -728,17 +760,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
+      "results_seen": 23,
       "candidate_links": 7,
       "matching_jobs": 7,
       "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -750,11 +780,33 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
-      "candidate_links": 8,
-      "matching_jobs": 8,
+      "results_seen": 20,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Trend+Micro%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secu"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Trend+Micro%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secu",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "BlackBerry Cylance",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 15,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -767,36 +819,16 @@
       ]
     },
     {
-      "company": "BlackBerry Cylance",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 18,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 21,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "Cybereason",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 41,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 24,
+      "candidate_links": 8,
+      "matching_jobs": 8,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -809,18 +841,20 @@
     {
       "company": "eSentire",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 14,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22eSentire%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22eSentire%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -833,8 +867,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 22,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -852,11 +886,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 21,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -872,17 +906,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 24,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -894,11 +926,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 18,
+      "results_seen": 19,
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -916,11 +948,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 30,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 45,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 32,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -956,72 +988,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
-      "candidate_links": 11,
-      "matching_jobs": 11,
+      "results_seen": 19,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 20
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Stellar Cyber",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 27,
-      "candidate_links": 6,
-      "matching_jobs": 6,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Lakera",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 4,
-      "matching_jobs": 4,
-      "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Protect AI",
-      "category": "Cybersecurity vendor",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 8,
-      "matching_jobs": 8,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [
         "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
@@ -1033,16 +1005,81 @@
       ]
     },
     {
+      "company": "Stellar Cyber",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 17,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Stellar+Cyber%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+d",
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Stellar+Cyber%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inc"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Stellar+Cyber%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+d; DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Stellar+Cyber%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inc",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Lakera",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 37,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 26,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Protect AI",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
       "company": "HiddenLayer",
       "category": "Cybersecurity vendor",
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 7,
-      "matching_jobs": 7,
+      "results_seen": 23,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1058,15 +1095,18 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 37,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 26,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Mindgard%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incident",
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Mindgard%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incident; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1079,8 +1119,8 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 21,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -1098,11 +1138,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 30,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 25,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1119,10 +1159,10 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 34,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 24,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1135,18 +1175,20 @@
     {
       "company": "Deutsche Börse Group",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
+      "results_seen": 41,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Deutsche+B%C3%B6rse+Group%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+ap"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Deutsche+B%C3%B6rse+Group%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+ap",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1158,7 +1200,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
+      "results_seen": 18,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1178,11 +1220,54 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 18,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 27,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 18,
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "UBS",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22UBS%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+security+OR+",
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22UBS%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+security+OR+; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "HSBC",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
@@ -1195,7 +1280,49 @@
       ]
     },
     {
-      "company": "UBS",
+      "company": "Voya Financial",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "T-Mobile",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22T-Mobile%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22T-Mobile%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "DoorDash",
       "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 3,
@@ -1215,106 +1342,22 @@
       ]
     },
     {
-      "company": "HSBC",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Voya Financial",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 23,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "T-Mobile",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 25,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "DoorDash",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 1,
-      "matching_jobs": 1,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "Billtrust",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 21,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Billtrust%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defen"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Billtrust%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defen",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1323,20 +1366,18 @@
     {
       "company": "Sanofi",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
+      "results_seen": 23,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 7
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1368,11 +1409,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
+      "results_seen": 21,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 25,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1388,11 +1429,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 24,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 23,
+        "Bing RSS": 22,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1405,20 +1446,18 @@
     {
       "company": "Regeneron",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 22,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1430,12 +1469,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 27,
+      "results_seen": 21,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
-        "Bing RSS": 29,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
       },
       "provider_errors": [
         "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
@@ -1452,7 +1491,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
+      "results_seen": 26,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1472,15 +1511,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
+      "results_seen": 22,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1492,11 +1533,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
+      "results_seen": 24,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 26,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1512,7 +1553,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
+      "results_seen": 23,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -1529,20 +1570,18 @@
     {
       "company": "Western Union",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
+      "results_seen": 21,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1551,20 +1590,18 @@
     {
       "company": "Costco",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 16,
+      "results_seen": 23,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1576,11 +1613,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 19,
+      "results_seen": 18,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 29,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1593,18 +1630,20 @@
     {
       "company": "DAZN",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
+      "results_seen": 16,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 25,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22DAZN%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+OR"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22DAZN%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defense+OR",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1616,11 +1655,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
+      "results_seen": 18,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1633,20 +1672,18 @@
     {
       "company": "McDonald's",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 19,
+      "results_seen": 20,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1655,20 +1692,18 @@
     {
       "company": "Micron",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 21,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1677,10 +1712,32 @@
     {
       "company": "Mattel",
       "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [
+        "DDGS Metasearch: RequestError: RequestError('error sending request for url (https://www.mojeek.com/search?q=%22Mattel%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engin"
+      ],
+      "error": "DDGS Metasearch: RequestError: RequestError('error sending request for url (https://www.mojeek.com/search?q=%22Mattel%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engin",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "S&P Global",
+      "category": "GCC",
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 40,
+      "results_seen": 22,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
@@ -1695,34 +1752,12 @@
       ]
     },
     {
-      "company": "S&P Global",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 16,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "State Street",
       "category": "GCC",
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
+      "results_seen": 20,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1730,9 +1765,9 @@
         "DDGS Metasearch": 0
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22State+Street%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22State+Street%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1744,11 +1779,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
+      "results_seen": 22,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1768,13 +1803,13 @@
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
-        "Bing RSS": 21,
+        "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Synchrony%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+securi"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Synchrony%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+securi",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1783,18 +1818,21 @@
     {
       "company": "Salesforce",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
+      "results_seen": 15,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Salesforce%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secur",
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Salesforce%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incide"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Salesforce%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secur; DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Salesforce%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incide",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1803,20 +1841,18 @@
     {
       "company": "Google",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 19,
+      "results_seen": 24,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 21,
-        "DDGS Metasearch": 0
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1828,11 +1864,11 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
+      "results_seen": 23,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 20,
+        "Bing RSS": 30,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1845,29 +1881,31 @@
     {
       "company": "Microsoft",
       "category": "GCC",
-      "status": "match",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 18,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Microsoft%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defen"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://www.mojeek.com/search?q=%22Microsoft%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defen",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
       ]
     }
   ],
-  "candidate_count": 320,
-  "qualified_count": 51,
+  "candidate_count": 279,
+  "qualified_count": 46,
   "published_count": 15,
   "verified_employer_postings": 0,
-  "tracked_employer_candidates": 12,
+  "tracked_employer_candidates": 10,
   "published_verified_employer_postings": 0,
-  "published_tracked_employer_postings": 12
+  "published_tracked_employer_postings": 10
 }
