@@ -1,0 +1,3258 @@
+{
+  "project": "CyberJobHunter",
+  "generated_at": "2026-12-26 03:35 UTC",
+  "generated_at_iso": "2026-12-26T03:35:27.357472+00:00",
+  "total_candidates": 298,
+  "candidates_enriched": 298,
+  "qualified_count": 52,
+  "count": 15,
+  "profile": {
+    "title": "Security Engineer",
+    "experience_years": 7,
+    "focus": [
+      "Google SecOps",
+      "Chronicle",
+      "Splunk",
+      "SIEM",
+      "SOAR",
+      "YARA-L",
+      "BindPlane",
+      "Cribl",
+      "Detection Engineering",
+      "Cloud Security"
+    ]
+  },
+  "search_coverage": {
+    "cybersecurity_vendors": 50,
+    "named_gccs": 35,
+    "employer_searches_configured": 85,
+    "employer_searches_completed": 85,
+    "broad_discovery_queries": 6,
+    "locations_priority": [
+      "Remote",
+      "Hyderabad",
+      "Gurugram",
+      "Gurgaon",
+      "Delhi",
+      "Noida",
+      "Multi-location roles including any requested city",
+      "Pan-India / All-India roles"
+    ]
+  },
+  "employer_coverage": [
+    {
+      "company": "Palo Alto Networks",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 30,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 10
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "CrowdStrike",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 34,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 24
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Microsoft Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Google Cloud Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 12,
+      "matching_jobs": 12,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "SentinelOne",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 24,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Darktrace",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Fortinet",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 32,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Cisco Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 24,
+      "candidate_links": 12,
+      "matching_jobs": 12,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Check Point Software",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 28,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "IBM Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 19,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Zscaler",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 25,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Vectra AI",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 17,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "CyberArk",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 25,
+      "candidate_links": 10,
+      "matching_jobs": 10,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Okta",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Cloudflare",
+      "category": "Cybersecurity vendor",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Proofpoint",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Trellix",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Sophos",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 19,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Rapid7",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 29,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Elastic",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Arctic Wolf",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 32,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "ReliaQuest",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 30,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Exabeam",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Securonix",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 25,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 23,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Abnormal Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 17,
+      "candidate_links": 8,
+      "matching_jobs": 8,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Recorded Future",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Tenable",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 18,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 22,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Qualys",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 17,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Wiz",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 34,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Akamai",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 26,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Bitdefender",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 26,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Trend Micro",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "BlackBerry Cylance",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 25,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Cybereason",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 35,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "eSentire",
+      "category": "Cybersecurity vendor",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Huntress",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Expel",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 28,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Dropzone AI",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 39,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 14
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Torq",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 21,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Simbian",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 43,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Prophet Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Radiant Security",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 18,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 20
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Stellar Cyber",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 5,
+      "matching_jobs": 5,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Lakera",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Protect AI",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 6,
+      "matching_jobs": 6,
+      "provider_result_counts": {
+        "Bing RSS": 25,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "HiddenLayer",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 37,
+      "candidate_links": 7,
+      "matching_jobs": 7,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Mindgard",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 31,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Robust Intelligence",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 4,
+      "matching_jobs": 4,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Netskope",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 31,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "SparkCognition",
+      "category": "Cybersecurity vendor",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 31,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 26,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Deutsche Börse Group",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 21,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Vanguard",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Charles Schwab",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 30,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "UBS",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "HSBC",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 24,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Voya Financial",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 29,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "T-Mobile",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 32,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Billtrust",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 38,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Sanofi",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 29,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "JLL",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 28,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Acumatica",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 28,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 26,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Blackbaud",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 24,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Regeneron",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 28,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 18,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Amgen",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 31,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Eli Lilly",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 31,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Citizens Financial Group",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 26,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Nationwide",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 33,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "HCA Healthcare",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 41,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Western Union",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 24,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Costco",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 24,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Marriott",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 18,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 21,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "DAZN",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 17,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 29,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Agilent",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 17,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "McDonald's",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 29,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Micron",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 23,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Mattel",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 28,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "S&P Global",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "State Street",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 31,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Wells Fargo",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 19,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 21,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Synchrony",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 27,
+      "candidate_links": 3,
+      "matching_jobs": 3,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Salesforce",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 24,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Google",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 25,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 27,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Amazon",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 27,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 23,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Microsoft",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 16,
+      "candidate_links": 2,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 24,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    }
+  ],
+  "broad_search_coverage": [
+    {
+      "query": "New Hyderabad GCCs",
+      "status": "error",
+      "results_seen": 27,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 20,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "query": "New Hyderabad GCCs",
+      "status": "error",
+      "results_seen": 27,
+      "matching_jobs": 2,
+      "provider_result_counts": {
+        "Bing RSS": 20,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "query": "Delhi NCR discovery",
+      "status": "error",
+      "results_seen": 10,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "query": "Delhi NCR GCC discovery",
+      "status": "results_filtered_out",
+      "results_seen": 17,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "query": "Hyderabad discovery",
+      "status": "error",
+      "results_seen": 10,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+      ],
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "query": "Pan-India discovery",
+      "status": "match",
+      "results_seen": 17,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 10,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [],
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    }
+  ],
+  "source_health": {
+    "RemoteOK": {
+      "status": "ok",
+      "matching_jobs": 1
+    },
+    "Arbeitnow": {
+      "status": "ok",
+      "matching_jobs": 0
+    },
+    "Jobicy": {
+      "status": "ok",
+      "matching_jobs": 0
+    },
+    "Remotive": {
+      "status": "ok",
+      "matching_jobs": 0
+    },
+    "Himalayas": {
+      "status": "ok",
+      "matching_jobs": 47,
+      "note": "India-filtered remote listings; source listing and employer application links are labelled separately."
+    },
+    "Hyderabad employer watchlist": {
+      "status": "configured",
+      "matching_jobs": 6,
+      "note": "Direct Hyderabad listings are re-fetched and enriched each scheduled run."
+    },
+    "Official audit regression seeds": {
+      "status": "configured",
+      "matching_jobs": 3,
+      "note": "Known official employer vacancies are re-fetched each run; expired or removed postings are excluded."
+    },
+    "Employer-by-employer search": {
+      "status": "partial",
+      "companies_configured": 85,
+      "companies_checked": 85,
+      "companies_with_provider_errors": 18,
+      "companies_with_matches": 63,
+      "candidate_links": 239,
+      "matching_jobs": 239,
+      "raw_results_seen": 2141,
+      "providers_used": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ],
+      "primary_providers_required": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ],
+      "provider_result_counts": {
+        "Bing RSS": 2354,
+        "DDGS Metasearch": 1345
+      },
+      "backend_probe": {
+        "status": "ok",
+        "providers": [
+          "Bing RSS",
+          "DDGS Metasearch"
+        ],
+        "provider_result_counts": {
+          "Bing RSS": 2354,
+          "DDGS Metasearch": 1345
+        },
+        "provider_errors": [
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+        ],
+        "note": "Bing RSS and DDGS Metasearch are independently attempted for every employer and broad query."
+      },
+      "note": "Bing RSS and DDGS Metasearch are independently attempted for every employer. Candidate links are leads, not verified vacancies; no results is not proof of no vacancy."
+    },
+    "Employer metasearch": {
+      "status": "partial",
+      "raw_results_seen": 2141,
+      "candidate_links": 239,
+      "matching_jobs": 239,
+      "queries_attempted": 85,
+      "providers_used": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ],
+      "provider_result_counts": {
+        "Bing RSS": 2354,
+        "DDGS Metasearch": 1345
+      },
+      "backend_probe": {
+        "status": "ok",
+        "providers": [
+          "Bing RSS",
+          "DDGS Metasearch"
+        ],
+        "provider_result_counts": {
+          "Bing RSS": 2354,
+          "DDGS Metasearch": 1345
+        },
+        "provider_errors": [
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+        ],
+        "note": "Bing RSS and DDGS Metasearch are independently attempted for every employer and broad query."
+      }
+    },
+    "Broad market discovery": {
+      "status": "partial",
+      "queries_attempted": 6,
+      "raw_results_seen": 108,
+      "matching_jobs": 5,
+      "providers_used": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    }
+  },
+  "results": [
+    {
+      "title": "Senior SIEM Engineer",
+      "url": "https://himalayas.app/companies/securonix/jobs/senior-siem-engineer",
+      "snippet": "At Securonix , we’re on a mission to secure the world by staying ahead of cyber threats, reinforcing all layers of our platform with AI capabilities. Our Securonix Unified Defense SIEM provides organizations with the first and only AI-Reinforced solution built with a cybersecurity mesh architecture on a highly scalable data cloud. Enhanced by Securonix EON’s AI capabilities, our innovative cloud-native solution delivers a seamless CyberOps experience, empowering organizations to scale their security operations and keep up with evolving threats. Recognized as a five-time leader in the Gartner Magic Quadrant for SIEM and highly rated on Gartner Peer Insights, our award-winning Unified Defense SIEM provides organizations with 365 days of ‘hot’ data for rapid search and investigation, threat content-as-a-service, proactive defense through continuous peer and partner collaboration, and a fully integrated Threat Detection, Investigation, and Response (TDIR) experience—all within a single platform. Built on a cloud-native architecture, the platform leverages the Snowflake Data Cloud for unparalleled scalability and performance. Securonix is proud to be a cybersecurity unicorn and featured in CRN's 2024 Security 100 list. Backed by Vista Equity Partners, one of the largest private equity firms with over $100 billion in assets under management, we have a unique advantage in driving innovation and growth. With a global footprint, we serve more than 1,000 customers worldwide, including 10% of the Fortune 100. Our network of 150+ partners and Managed Security Service Providers (MSSPs) enables us to deliver unmatched security solutions on a global scale. At Securonix , we are driven by our core values and place our people at the heart of everything we do: Winning as One Team: We work together with universal respect to achieve aligned outcomes Customer Driven Innovation: We innovate to stay ahead of the market and create value for our customers Agility in Action: We embrace change and are unified in our purpose and objectives amidst change Join us as we redefine cybersecurity, innovate fearlessly, and grow together as one team. Role Summary: The Senior SIEM Engineer position is an integral part of our Professional Services team. In this role, you will work with our customers , supporting our mission to help them quickly and completely adopt our Security Operating Platform, leaving them more secure. This is a highly technical, hands-on role that will focus on architecting, planning, implementing, and operationalizing the SIEM platform. The ideal candidate will have a demonstrated understanding of information security and networking and extensive experience interacting with customers. Securonix Next-Gen SIEM and UEBA experience, although desired, is not required, but the candidate must have SIEM and SOAR software expertise and be willing to train on the Securonix platform and products. Primary Responsibility: Lead end-to-end SIEM implementation or integrations in a customer environment. Understand customer business requirements and the threat landscape applicable to their industry’s vertical sector to develop tailored use cases for security and Incident monitoring. Coordinate with customers to deploy collectors and agents in the on-premises network for data collection and forwarding. Work with customers to design and implement secure data flow into the Securonix cloud, following industry-standard best practices. Coordinate with service delivery managers, management, engineering, maintenance, and operational support teams to ensure timely delivery. Develop content, use cases, data models, dashboards, and connectors to support custom user requirements. Troubleshooting end-to-end network and infrastructure issues during data onboarding. Deploy and integrate the Securonix SOAR solution with the customer infrastructure for response orchestration. Engage with customers and internal product development teams to gather user requirements, suggest new product features, and help improve existing ones. Training and enabling customers and partners for successful adoption. Minimum Requirements: 8+ years of experience in information security and SIEM field. Strong understanding of SIEM solutions such as Splunk, Qradar, ArcSight, Logrhythm and Exabeam. Experience deploying SIEM acorss multiple customers. Good understanding of MITRE ATT&CK matrices, kill chains and other attack models. Strong communication skills and customer facing experience. Stro",
+      "target_employer": "Securonix",
+      "search_query": "Himalayas",
+      "api_company": "Securonix",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Winning as One Team: We work together with universal respect to achieve aligned outcomes",
+        "Customer Driven Innovation: We innovate to stay ahead of the market and create value for our customers",
+        "Agility in Action: We embrace change and are unified in our purpose and objectives amidst change",
+        "Lead end-to-end SIEM implementation or integrations in a customer environment.",
+        "Understand customer business requirements and the threat landscape applicable to their industry’s vertical sector to develop tailored use cases for security and Incident monitoring.",
+        "Coordinate with customers to deploy collectors and agents in the on-premises network for data collection and forwarding.",
+        "Work with customers to design and implement secure data flow into the Securonix cloud, following industry-standard best practices.",
+        "Coordinate with service delivery managers, management, engineering, maintenance, and operational support teams to ensure timely delivery.",
+        "Develop content, use cases, data models, dashboards, and connectors to support custom user requirements.",
+        "Troubleshooting end-to-end network and infrastructure issues during data onboarding.",
+        "Deploy and integrate the Securonix SOAR solution with the customer infrastructure for response orchestration.",
+        "Engage with customers and internal product development teams to gather user requirements, suggest new product features, and help improve existing ones.",
+        "Training and enabling customers and partners for successful adoption.",
+        "8+ years of experience in information security and SIEM field.",
+        "Strong understanding of SIEM solutions such as Splunk, Qradar, ArcSight, Logrhythm and Exabeam.",
+        "Experience deploying SIEM acorss multiple customers.",
+        "Good understanding of MITRE ATT&CK matrices, kill chains and other attack models.",
+        "Strong communication skills and customer facing experience.",
+        "Strong knowledge of scripting languages such as Python, Powershell.",
+        "Industry certifications such as CISSP, CISM",
+        "BS in Computer Science, Information Systems, CyberSecurity",
+        "3-4+ years of experience in UEBA deployment",
+        "Working knowledge of Machine learning in cybersecurity",
+        "Working knowledge of cloud technologies such as Amazon, Azure and Google",
+        "Good understanding of log collection methodologies and aggregation techniques such as Syslog-NG, syslog, Nxlog, Windows Event Forwarding",
+        "Good understanding of Hadoop ecosystem and Apache technologies.",
+        "Experience integrating endpoint security and host-based intrusion detection solutions",
+        "Experience with network forensics and toolsets such as Wireshark, PCAP, tcpdump",
+        "Health Insurance with a total sum insured is INR 7,50,000",
+        "Coverage: Self, Spouse, 2 kids, Dependent parents, or parents-in-law",
+        "Personal Accident with total sum insured is INR 10,00,000",
+        "Term Life Insurance with a sum assured for employees is 5 times fixed base pay is covered."
+      ],
+      "apply_url": "https://himalayas.app/companies/securonix/jobs/senior-siem-engineer",
+      "source_url": "https://himalayas.app/companies/securonix/jobs/senior-siem-engineer",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1798054380,
+      "api_valid_through": 1800577879,
+      "company": "Securonix",
+      "location": "Remote India",
+      "description": "At Securonix , we’re on a mission to secure the world by staying ahead of cyber threats, reinforcing all layers of our platform with AI capabilities. Our Securonix Unified Defense SIEM provides organizations with the first and only AI-Reinforced solution…",
+      "responsibilities": [
+        "Lead end-to-end SIEM implementation or integrations in a customer environment.",
+        "Coordinate with customers to deploy collectors and agents in the on-premises network for data collection and forwarding.",
+        "Work with customers to design and implement secure data flow into the Securonix cloud, following industry-standard best practices."
+      ],
+      "requirements": [
+        "Understand customer business requirements and the threat landscape applicable to their industry’s vertical sector to develop tailored use…",
+        "Develop content, use cases, data models, dashboards, and connectors to support custom user requirements.",
+        "Engage with customers and internal product development teams to gather user requirements, suggest new product features, and help improve…"
+      ],
+      "skills": [
+        "Splunk",
+        "SOAR",
+        "SIEM",
+        "NG SIEM"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "4+ years (from requirements)",
+      "date_posted": "2026-12-23",
+      "valid_through": "2027-01-22",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 12,
+      "score": 96,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Direct SIEM/SOAR platform alignment",
+        "Remote India eligibility indicated",
+        "Minimum experience requirement is within a 7-year profile",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "Securonix",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Senior SIEM Consultant",
+      "url": "https://himalayas.app/companies/securonix/jobs/senior-siem-consultant",
+      "snippet": "At Securonix , we’re on a mission to secure the world by staying ahead of cyber threats, reinforcing all layers of our platform with AI capabilities. Our Securonix Unified Defense SIEM provides organizations with the first and only AI-Reinforced solution built with a cybersecurity mesh architecture on a highly scalable data cloud. Enhanced by Securonix EON’s AI capabilities, our innovative cloud-native solution delivers a seamless CyberOps experience, empowering organizations to scale their security operations and keep up with evolving threats. Recognized as a five-time leader in the Gartner Magic Quadrant for SIEM and highly rated on Gartner Peer Insights, our award-winning Unified Defense SIEM provides organizations with 365 days of ‘hot’ data for rapid search and investigation, threat content-as-a-service, proactive defense through continuous peer and partner collaboration, and a fully integrated Threat Detection, Investigation, and Response (TDIR) experience—all within a single platform. Built on a cloud-native architecture, the platform leverages the Snowflake Data Cloud for unparalleled scalability and performance. Securonix is proud to be a cybersecurity unicorn and featured in CRN's 2024 Security 100 list. Backed by Vista Equity Partners, one of the largest private equity firms with over $100 billion in assets under management, we have a unique advantage in driving innovation and growth. With a global footprint, we serve more than 1,000 customers worldwide, including 10% of the Fortune 100. Our network of 150+ partners and Managed Security Service Providers (MSSPs) enables us to deliver unmatched security solutions on a global scale. At Securonix , we are driven by our core values and place our people at the heart of everything we do: Winning as One Team: We work together with universal respect to achieve aligned outcomes Customer Driven Innovation: We innovate to stay ahead of the market and create value for our customers Agility in Action: We embrace change and are unified in our purpose and objectives amidst change Join us as we redefine cybersecurity, innovate fearlessly, and grow together as one team. Role Summary: The Senior SIEM Consultant position is an integral part of our Professional Services team. In this role, you will work with our customers , supporting our mission to help them quickly and completely adopt our Security Operating Platform, leaving them more secure. This is a highly technical, hands-on role that will focus on architecting, planning, implementing, and operationalizing the SIEM platform. The ideal candidate will have a demonstrated understanding of information security and networking and extensive experience interacting with customers. Securonix Next-Gen SIEM and UEBA experience, although desired, is not required, but the candidate must have SIEM and SOAR software expertise and be willing to train on the Securonix platform and products. Primary Responsibility: Lead end-to-end SIEM implementation or integrations in a customer environment. Understand customer business requirements and the threat landscape applicable to their industry’s vertical sector to develop tailored use cases for security and Incident monitoring. Coordinate with customers to deploy collectors and agents in the on-premises network for data collection and forwarding. Work with customers to design and implement secure data flow into the Securonix cloud, following industry-standard best practices. Coordinate with service delivery managers, management, engineering, maintenance, and operational support teams to ensure timely delivery. Develop content, use cases, data models, dashboards, and connectors to support custom user requirements. Troubleshooting end-to-end network and infrastructure issues during data onboarding. Deploy and integrate the Securonix SOAR solution with the customer infrastructure for response orchestration. Engage with customers and internal product development teams to gather user requirements, suggest new product features, and help improve existing ones. Training and enabling customers and partners for successful adoption. Minimum Requirements: 8+ years of experience in information security and SIEM field. Strong understanding of SIEM solutions such as Splunk, Qradar, ArcSight, Logrhythm and Exabeam. Experience deploying SIEM acorss multiple customers. Good understanding of MITRE ATT&CK matrices, kill chains and other attack models. Strong communication skills and customer facing experience. St",
+      "target_employer": "Securonix",
+      "search_query": "Himalayas",
+      "api_company": "Securonix",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Winning as One Team: We work together with universal respect to achieve aligned outcomes",
+        "Customer Driven Innovation: We innovate to stay ahead of the market and create value for our customers",
+        "Agility in Action: We embrace change and are unified in our purpose and objectives amidst change",
+        "Lead end-to-end SIEM implementation or integrations in a customer environment.",
+        "Understand customer business requirements and the threat landscape applicable to their industry’s vertical sector to develop tailored use cases for security and Incident monitoring.",
+        "Coordinate with customers to deploy collectors and agents in the on-premises network for data collection and forwarding.",
+        "Work with customers to design and implement secure data flow into the Securonix cloud, following industry-standard best practices.",
+        "Coordinate with service delivery managers, management, engineering, maintenance, and operational support teams to ensure timely delivery.",
+        "Develop content, use cases, data models, dashboards, and connectors to support custom user requirements.",
+        "Troubleshooting end-to-end network and infrastructure issues during data onboarding.",
+        "Deploy and integrate the Securonix SOAR solution with the customer infrastructure for response orchestration.",
+        "Engage with customers and internal product development teams to gather user requirements, suggest new product features, and help improve existing ones.",
+        "Training and enabling customers and partners for successful adoption.",
+        "8+ years of experience in information security and SIEM field.",
+        "Strong understanding of SIEM solutions such as Splunk, Qradar, ArcSight, Logrhythm and Exabeam.",
+        "Experience deploying SIEM acorss multiple customers.",
+        "Good understanding of MITRE ATT&CK matrices, kill chains and other attack models.",
+        "Strong communication skills and customer facing experience.",
+        "Strong knowledge of scripting languages such as Python, Powershell.",
+        "Industry certifications such as CISSP, CISM",
+        "BS in Computer Science, Information Systems, CyberSecurity",
+        "3-4+ years of experience in UEBA deployment",
+        "Working knowledge of Machine learning in cybersecurity",
+        "Working knowledge of cloud technologies such as Amazon, Azure and Google",
+        "Good understanding of log collection methodologies and aggregation techniques such as Syslog-NG, syslog, Nxlog, Windows Event Forwarding",
+        "Good understanding of Hadoop ecosystem and Apache technologies.",
+        "Experience integrating endpoint security and host-based intrusion detection solutions",
+        "Experience with network forensics and toolsets such as Wireshark, PCAP, tcpdump",
+        "Health Insurance with a total sum insured is INR 7,50,000",
+        "Coverage: Self, Spouse, 2 kids, Dependent parents, or parents-in-law",
+        "Personal Accident with total sum insured is INR 10,00,000",
+        "Term Life Insurance with a sum assured for employees is 5 times fixed base pay is covered."
+      ],
+      "apply_url": "https://himalayas.app/companies/securonix/jobs/senior-siem-consultant",
+      "source_url": "https://himalayas.app/companies/securonix/jobs/senior-siem-consultant",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1798054381,
+      "api_valid_through": 1800577905,
+      "company": "Securonix",
+      "location": "Remote India",
+      "description": "At Securonix , we’re on a mission to secure the world by staying ahead of cyber threats, reinforcing all layers of our platform with AI capabilities. Our Securonix Unified Defense SIEM provides organizations with the first and only AI-Reinforced solution…",
+      "responsibilities": [
+        "Lead end-to-end SIEM implementation or integrations in a customer environment.",
+        "Coordinate with customers to deploy collectors and agents in the on-premises network for data collection and forwarding.",
+        "Work with customers to design and implement secure data flow into the Securonix cloud, following industry-standard best practices."
+      ],
+      "requirements": [
+        "Understand customer business requirements and the threat landscape applicable to their industry’s vertical sector to develop tailored use…",
+        "Develop content, use cases, data models, dashboards, and connectors to support custom user requirements.",
+        "Engage with customers and internal product development teams to gather user requirements, suggest new product features, and help improve…"
+      ],
+      "skills": [
+        "Splunk",
+        "SOAR",
+        "SIEM",
+        "NG SIEM"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "4+ years (from requirements)",
+      "date_posted": "2026-12-23",
+      "valid_through": "2027-01-22",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 12,
+      "score": 96,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Direct SIEM/SOAR platform alignment",
+        "Remote India eligibility indicated",
+        "Minimum experience requirement is within a 7-year profile",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "Securonix",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+      "url": "https://himalayas.app/companies/crowdstrike/jobs/implementation-engineer-identity-threat-detection-response-remote-ind",
+      "snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: As an Implementation Engineer, you will be responsible for providing high-quality technical customer on-boarding and project management support for CrowdStrike’s IDP products. You will be on-boarding new customers into the product while ensuring a successful deployment of IDP capabilities based on the customer’s goals and success plan. The technical horizon is fast-paced and rapidly changing with customer needs and frequent product updates, therefore needing individuals who are laser focused. Location: I ndia Remote What You’ll Do: Onboard new customers and perform project management activities, including tracking deployment progress and issues Assist & guide customers to deploy and operationalize the IDP solution Weekly technical & project management meetings with customers to discuss status, technical questions/issues, etc. Document troubleshooting guides, KBs and problem resolution steps Provide best practice recommendations and knowledge transfer to customers to ensure adoption of the product Work internally with cross-functional teams and leadership to escalate customer issues to support and product Deliver effective technical & customer support to a customers within different industries globally What You’ll Need: Minimum 2 years’ experience as a Field Engineer/Technical Customer Success/Post-Sales Engineer, providing hands-on support for enterprises of all sizes Proven technical knowledge in Networking, Microsoft Windows Servers, and Active Directory (Microsoft MVP with specialization in Active Directory – highly desirable) Knowledge of protocols such as Kerberos, LDAP/S and NTLM Knowledge of security or networking solutions, especially the UEBA, SIEM, IAM or PAM domains Knowledge of virtual and public/private cloud deployments (HyperV, VMware ESXi , AWS, GCP and Azure) Enterprise security-related experience Problem solver/ability to conceptualize & deliver solutions Experience documenting technical issues and providing guidance for technical teams & customer Clear and professional presentation skills; ability to communicate effectively in front of audiences at all levels (technical, management, c-suite, etc.) Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. Bonus Points: Hands-on experience deploying or supporting Identity Threat Detection and Response (ITDR) solutions. Experience with CrowdStrike Falcon Identity Protection, Microsoft Entra ID (Azure AD), or other enterprise identity security solutions in hybrid identity environments. Understanding of identity-based attack techniques, including credential theft, privilege escalation and lateral movement. Experience with PowerShell, Python or other scripting languages to automate deployment and troubleshooting activities. Benefits of Working at CrowdStrike: Market leader in compensation and equity awards Comprehensive physical and mental wellness programs Competitive vacation and holidays for recharge Paid parental and adoption leaves Professional development opportunities for all employees regardless of level or role Employee Networks, geographic neighborhood groups, and volunte",
+      "target_employer": "Crowdstrike",
+      "search_query": "Himalayas",
+      "api_company": "Crowdstrike",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Onboard new customers and perform project management activities, including tracking deployment progress and issues",
+        "Assist & guide customers to deploy and operationalize the IDP solution",
+        "Weekly technical & project management meetings with customers to discuss status, technical questions/issues, etc.",
+        "Document troubleshooting guides, KBs and problem resolution steps",
+        "Provide best practice recommendations and knowledge transfer to customers to ensure adoption of the product",
+        "Work internally with cross-functional teams and leadership to escalate customer issues to support and product",
+        "Deliver effective technical & customer support to a customers within different industries globally",
+        "Minimum 2 years’ experience as a Field Engineer/Technical Customer Success/Post-Sales Engineer, providing hands-on support for enterprises of all sizes",
+        "Proven technical knowledge in Networking, Microsoft Windows Servers, and Active Directory (Microsoft MVP with specialization in Active Directory – highly desirable)",
+        "Knowledge of protocols such as Kerberos, LDAP/S and NTLM",
+        "Knowledge of security or networking solutions, especially the UEBA, SIEM, IAM or PAM domains",
+        "Knowledge of virtual and public/private cloud deployments (HyperV, VMware ESXi , AWS, GCP and Azure)",
+        "Enterprise security-related experience",
+        "Problem solver/ability to conceptualize & deliver solutions",
+        "Experience documenting technical issues and providing guidance for technical teams & customer",
+        "Clear and professional presentation skills; ability to communicate effectively in front of audiences at all levels (technical, management, c-suite, etc.)",
+        "Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes.",
+        "Hands-on experience deploying or supporting Identity Threat Detection and Response (ITDR) solutions.",
+        "Experience with CrowdStrike Falcon Identity Protection, Microsoft Entra ID (Azure AD), or other enterprise identity security solutions in hybrid identity environments.",
+        "Understanding of identity-based attack techniques, including credential theft, privilege escalation and lateral movement.",
+        "Experience with PowerShell, Python or other scripting languages to automate deployment and troubleshooting activities.",
+        "Market leader in compensation and equity awards",
+        "Comprehensive physical and mental wellness programs",
+        "Competitive vacation and holidays for recharge",
+        "Paid parental and adoption leaves",
+        "Professional development opportunities for all employees regardless of level or role",
+        "Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections",
+        "Vibrant office culture with world class amenities",
+        "Great Place to Work Certified™ across the globe"
+      ],
+      "apply_url": "https://himalayas.app/companies/crowdstrike/jobs/implementation-engineer-identity-threat-detection-response-remote-ind",
+      "source_url": "https://himalayas.app/companies/crowdstrike/jobs/implementation-engineer-identity-threat-detection-response-remote-ind",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1798002404,
+      "api_valid_through": 1803186404,
+      "company": "Crowdstrike",
+      "location": "Remote India",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most…",
+      "responsibilities": [
+        "Onboard new customers and perform project management activities, including tracking deployment progress and issues",
+        "Assist & guide customers to deploy and operationalize the IDP solution",
+        "Weekly technical & project management meetings with customers to discuss status, technical questions/issues, etc."
+      ],
+      "requirements": [
+        "Minimum 2 years’ experience as a Field Engineer/Technical Customer Success/Post-Sales Engineer, providing hands-on support for enterprises…",
+        "Enterprise security-related experience",
+        "Experience documenting technical issues and providing guidance for technical teams & customer"
+      ],
+      "skills": [
+        "SIEM",
+        "CrowdStrike",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Python"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "2+ years (from requirements)",
+      "date_posted": "2026-12-23",
+      "valid_through": "2027-02-21",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 12,
+      "score": 90,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Direct SIEM/SOAR platform alignment",
+        "Detection, investigation and response engineering alignment",
+        "Remote India eligibility indicated",
+        "Minimum experience requirement is within a 7-year profile",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "CrowdStrike",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "SIEM Engineer II",
+      "url": "https://himalayas.app/companies/securonix/jobs/siem-engineer-ii",
+      "snippet": "At Securonix , we’re on a mission to secure the world by staying ahead of cyber threats, reinforcing all layers of our platform with AI capabilities. Our Securonix Unified Defense SIEM provides organizations with the first and only AI-Reinforced solution built with a cybersecurity mesh architecture on a highly scalable data cloud. Enhanced by Securonix EON’s AI capabilities, our innovative cloud-native solution delivers a seamless CyberOps experience, empowering organizations to scale their security operations and keep up with evolving threats. Recognized as a five-time leader in the Gartner Magic Quadrant for SIEM and highly rated on Gartner Peer Insights, our award-winning Unified Defense SIEM provides organizations with 365 days of ‘hot’ data for rapid search and investigation, threat content-as-a-service, proactive defense through continuous peer and partner collaboration, and a fully integrated Threat Detection, Investigation, and Response (TDIR) experience—all within a single platform. Built on a cloud-native architecture, the platform leverages the Snowflake Data Cloud for unparalleled scalability and performance. Securonix is proud to be a cybersecurity unicorn and featured in CRN's 2024 Security 100 list. Backed by Vista Equity Partners, one of the largest private equity firms with over $100 billion in assets under management, we have a unique advantage in driving innovation and growth. With a global footprint, we serve more than 1,000 customers worldwide, including 10% of the Fortune 100. Our network of 150+ partners and Managed Security Service Providers (MSSPs) enables us to deliver unmatched security solutions on a global scale. At Securonix , we are driven by our core values and place our people at the heart of everything we do: Winning as One Team: We work together with universal respect to achieve aligned outcomes Customer Driven Innovation: We innovate to stay ahead of the market and create value for our customers Agility in Action: We embrace change and are unified in our purpose and objectives amidst change Join us as we redefine cybersecurity, innovate fearlessly, and grow together as one team. Role Summary: The SIEM Engineer II position is an integral part of our Professional Services team. In this role, you will work with our customers , supporting our mission to help them quickly and completely adopt our Security Operating Platform, leaving them more secure. This is a highly technical, hands-on role that will focus on architecting, planning, implementing, and operationalizing the SIEM platform. The ideal candidate will have a demonstrated understanding of information security and networking and extensive experience interacting with customers. Securonix Next-Gen SIEM and UEBA experience, although desired, is not required, but the candidate must have SIEM and SOAR software expertise and be willing to train on the Securonix platform and products. Primary Responsibility: Lead end-to-end SIEM implementation or integrations in a customer environment. Understand customer business requirements and the threat landscape applicable to their industry’s vertical sector to develop tailored use cases for security and Incident monitoring. Coordinate with customers to deploy collectors and agents in the on-premises network for data collection and forwarding. Work with customers to design and implement secure data flow into the Securonix cloud, following industry-standard best practices. Coordinate with service delivery managers, management, engineering, maintenance, and operational support teams to ensure timely delivery. Develop content, use cases, data models, dashboards, and connectors to support custom user requirements. Troubleshooting end-to-end network and infrastructure issues during data onboarding. Deploy and integrate the Securonix SOAR solution with the customer infrastructure for response orchestration. Engage with customers and internal product development teams to gather user requirements, suggest new product features, and help improve existing ones. Training and enabling customers and partners for successful adoption. Minimum Requirements: 4+ years of experience in information security and SIEM field. Strong understanding of SIEM solutions such as Splunk, Qradar, ArcSight, Logrhythm and Exabeam. Experience deploying SIEM across multiple customers. Good understanding of MITRE ATT&CK matrices, kill chains and other attack models. Strong communication skills and customer facing experience. Strong k",
+      "target_employer": "Securonix",
+      "search_query": "Himalayas",
+      "api_company": "Securonix",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Winning as One Team: We work together with universal respect to achieve aligned outcomes",
+        "Customer Driven Innovation: We innovate to stay ahead of the market and create value for our customers",
+        "Agility in Action: We embrace change and are unified in our purpose and objectives amidst change",
+        "Lead end-to-end SIEM implementation or integrations in a customer environment.",
+        "Understand customer business requirements and the threat landscape applicable to their industry’s vertical sector to develop tailored use cases for security and Incident monitoring.",
+        "Coordinate with customers to deploy collectors and agents in the on-premises network for data collection and forwarding.",
+        "Work with customers to design and implement secure data flow into the Securonix cloud, following industry-standard best practices.",
+        "Coordinate with service delivery managers, management, engineering, maintenance, and operational support teams to ensure timely delivery.",
+        "Develop content, use cases, data models, dashboards, and connectors to support custom user requirements.",
+        "Troubleshooting end-to-end network and infrastructure issues during data onboarding.",
+        "Deploy and integrate the Securonix SOAR solution with the customer infrastructure for response orchestration.",
+        "Engage with customers and internal product development teams to gather user requirements, suggest new product features, and help improve existing ones.",
+        "Training and enabling customers and partners for successful adoption.",
+        "4+ years of experience in information security and SIEM field.",
+        "Strong understanding of SIEM solutions such as Splunk, Qradar, ArcSight, Logrhythm and Exabeam.",
+        "Experience deploying SIEM across multiple customers.",
+        "Good understanding of MITRE ATT&CK matrices, kill chains and other attack models.",
+        "Strong communication skills and customer facing experience.",
+        "Strong knowledge of scripting languages such as Python, Powershell.",
+        "Industry certifications such as CISSP, CISM",
+        "BS in Computer Science, Information Systems, CyberSecurity",
+        "3-4+ years of experience in UEBA deployment",
+        "Working knowledge of Machine learning in cybersecurity",
+        "Working knowledge of cloud technologies such as Amazon, Azure and Google",
+        "Good understanding of log collection methodologies and aggregation techniques such as Syslog-NG, syslog, Nxlog, Windows Event Forwarding",
+        "Good understanding of Hadoop ecosystem and Apache technologies.",
+        "Experience integrating endpoint security and host-based intrusion detection solutions",
+        "Experience with network forensics and toolsets such as Wireshark, PCAP, tcpdump",
+        "Health Insurance with a total sum insured is INR 7,50,000",
+        "Coverage: Self, Spouse, 2 kids, Dependent parents, or parents-in-law",
+        "Personal Accident with total sum insured is INR 10,00,000",
+        "Term Life Insurance with a sum assured for employees is 5 times fixed base pay is covered."
+      ],
+      "apply_url": "https://himalayas.app/companies/securonix/jobs/siem-engineer-ii",
+      "source_url": "https://himalayas.app/companies/securonix/jobs/siem-engineer-ii",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1798140649,
+      "api_valid_through": 1800577866,
+      "company": "Securonix",
+      "location": "Remote India",
+      "description": "At Securonix , we’re on a mission to secure the world by staying ahead of cyber threats, reinforcing all layers of our platform with AI capabilities. Our Securonix Unified Defense SIEM provides organizations with the first and only AI-Reinforced solution…",
+      "responsibilities": [
+        "Lead end-to-end SIEM implementation or integrations in a customer environment.",
+        "Coordinate with customers to deploy collectors and agents in the on-premises network for data collection and forwarding.",
+        "Work with customers to design and implement secure data flow into the Securonix cloud, following industry-standard best practices."
+      ],
+      "requirements": [
+        "Understand customer business requirements and the threat landscape applicable to their industry’s vertical sector to develop tailored use…",
+        "Develop content, use cases, data models, dashboards, and connectors to support custom user requirements.",
+        "Engage with customers and internal product development teams to gather user requirements, suggest new product features, and help improve…"
+      ],
+      "skills": [
+        "Splunk",
+        "SOAR",
+        "SIEM",
+        "NG SIEM"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "4+ years (from requirements)",
+      "date_posted": "2026-12-24",
+      "valid_through": "2027-01-22",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 12,
+      "score": 88,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Direct SIEM/SOAR platform alignment",
+        "Remote India eligibility indicated",
+        "Minimum experience requirement is within a 7-year profile",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "Securonix",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Platform Professional Services Senior Consultant - NGSIEM (Remote, IND)",
+      "url": "https://himalayas.app/companies/crowdstrike/jobs/platform-professional-services-senior-consultant-ngsiem-remote-ind",
+      "snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike Services is seeking a Platform Professional Services Senior Consultant focusing on Falcon Next-Gen SIEM, Fusion SOAR, AgentWorks and Onum, key components of our Agentic SOC, who will be responsible for the planning, deployment, and operational support of these products within customer environments. The role requires technical skills such as knowledge of log management and SIEM, security automation and SOAR, scripting, and API integration. The Platform Professional Services Senior Consultant will have responsibility for all aspects of the deployment, from initial customer engagement, planning, and implementation through optimization and follow-on support, helping customers mature their log management and SOAR outcomes with Falcon Next-Gen SIEM and associated products. What You’ll Do: Deployment and Operations activities may include: Work independently providing best-in-class delivery and integration services to a wide range of organizations and verticals Provide technical expertise related to implementation, configuration, and troubleshooting assistance with the deployment of Falcon Next-Gen SIEM, Fusion SOAR, and Onum Lead data onboarding, including connectors, log shipping, and parser development Create and tune search queries, dashboards, and detection rules and alerts Design and build Fusion SOAR workflows and other automation via AgentWorks Develop configuration, automation, and integration scripts using Python, PowerShell, JavaScript, YAML, REST APIs, and Go Develop cross-platform solutions within the Falcon portfolio, with a focus on Next-Gen SIEM and integrations with third-party tools Act as a trusted advisor to help lead customers to mature outcomes using next-generation log management and SOAR features and functionality Assist in customer implementation planning and provide status updates throughout the engagement lifecycle Collaborate with customer IT and security teams Assist customers with the integration of CrowdStrike into existing tools Provide knowledge transfer on Falcon Next-Gen SIEM, Fusion SOAR, AgentWorks and Onum to customers Develop and lead skills workshops and develop internal collateral for best practices on Falcon Next-Gen SIEM and related applications for the Platform Professional Services team Develop and lead skills workshops on AI-assisted delivery for the Platform Professional Services team Mentor team members on Next-Gen SIEM deployment techniques and best practices Provide feedback from customer requirements and experiences to internal product and engineering teams Travel up to 10% What You’ll Need Bachelor’s degree in Computer Science, Information Technology, Computer Engineering, or related discipline, and 7 years of experience working with log management, SIEM, SOAR, or security engineering solutions or in an end user/customer environment, as well as experience with the following: Strong knowledge of the following:Log management best practices, including log analysis, data onboarding, parsers, search queries, dashboards, and alertsSIEM and SOAR platforms (Falcon Next-Gen SIEM, Falcon LogScale, Fusion SOAR, and third-party platforms)Configuration, automation, and integration scripting with Py",
+      "target_employer": "Crowdstrike",
+      "search_query": "Himalayas",
+      "api_company": "Crowdstrike",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Work independently providing best-in-class delivery and integration services to a wide range of organizations and verticals",
+        "Provide technical expertise related to implementation, configuration, and troubleshooting assistance with the deployment of Falcon Next-Gen SIEM, Fusion SOAR, and Onum",
+        "Lead data onboarding, including connectors, log shipping, and parser development",
+        "Create and tune search queries, dashboards, and detection rules and alerts",
+        "Design and build Fusion SOAR workflows and other automation via AgentWorks",
+        "Develop configuration, automation, and integration scripts using Python, PowerShell, JavaScript, YAML, REST APIs, and Go",
+        "Develop cross-platform solutions within the Falcon portfolio, with a focus on Next-Gen SIEM and integrations with third-party tools",
+        "Act as a trusted advisor to help lead customers to mature outcomes using next-generation log management and SOAR features and functionality",
+        "Assist in customer implementation planning and provide status updates throughout the engagement lifecycle",
+        "Collaborate with customer IT and security teams",
+        "Assist customers with the integration of CrowdStrike into existing tools",
+        "Provide knowledge transfer on Falcon Next-Gen SIEM, Fusion SOAR, AgentWorks and Onum to customers",
+        "Develop and lead skills workshops and develop internal collateral for best practices on Falcon Next-Gen SIEM and related applications for the Platform Professional Services team",
+        "Develop and lead skills workshops on AI-assisted delivery for the Platform Professional Services team",
+        "Mentor team members on Next-Gen SIEM deployment techniques and best practices",
+        "Provide feedback from customer requirements and experiences to internal product and engineering teams",
+        "Travel up to 10%",
+        "Strong knowledge of the following:Log management best practices, including log analysis, data onboarding, parsers, search queries, dashboards, and alertsSIEM and SOAR platforms (Falcon Next-Gen SIEM, Falcon LogScale, Fusion SOAR, and third-party platforms)Configuration, automation, and integration scripting with Python, PowerShell, JavaScript, YAML, REST APIs, and GoCommon cloud providers (AWS, GCP, and Azure) and traditional IT services, such as directory services, authentication, networking, and data storageWindows, Mac, and Linux platformsGoogle Workspace applications, Docs, Sheets, Slides, Gmail, etc.Computer and network systems security",
+        "Experience leading customer or team adoption of SOAR workflows",
+        "Strong proficiency in the following interpersonal skills:Communication skills and ability to build collaborative relationshipsPresenting technical content to various audiences",
+        "Solid analytical/problem solving skills with capability to identify solutions to unusual and complex problems",
+        "Proactive and thorough ability to manage work and prioritize customer projects",
+        "Ability to lead multiple customer engagements",
+        "Experience mentoring team members and leading teams to complete projects",
+        "Experience developing documentation and transferring knowledge of deployments to customers and internal stakeholders",
+        "Experience working with pre-sales teams on technical scoping and requirements gathering, and with post-sales handoffs",
+        "High level of motivation; self-starter; results driven",
+        "Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes.",
+        "SIEM and Log Management: Falcon LogScale, Splunk, QRadar, ArcSight, LogRhythm, Exabeam Data Lake",
+        "SOAR: Fusion SOAR, Palo Alto XSOAR, Tines",
+        "Log Shipping: Cribl, Datadog, NiFi, syslog-ng and other third-party log shipping tools",
+        "Integration and Scripting: Python, PowerShell, JavaScript, YAML, REST API, Go, Postman",
+        "Certifications: Recent (last 3 years) industry certifications with SANS, ISC2, Amazon, Microsoft, Google and other organizations within the Information Security domain",
+        "CrowdStrike Certifications: Recent (last 3 years) CrowdStrike platform certifications",
+        "SOC Experience: At least 6 months of recent experience within a SOC performing analysis and triage of security incidents using a log management and/or SOAR platform",
+        "Market leader in compensation and equity awards",
+        "Comprehensive physical and mental wellness programs",
+        "Competitive vacation and holidays for recharge",
+        "Paid parental and adoption leaves",
+        "Professional development opportunities for all employees regardless of level or role",
+        "Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections",
+        "Vibrant office culture with world class amenities",
+        "Great Place to Work Certified™ across the globe"
+      ],
+      "apply_url": "https://himalayas.app/companies/crowdstrike/jobs/platform-professional-services-senior-consultant-ngsiem-remote-ind",
+      "source_url": "https://himalayas.app/companies/crowdstrike/jobs/platform-professional-services-senior-consultant-ngsiem-remote-ind",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1797513051,
+      "api_valid_through": 1802697051,
+      "company": "Crowdstrike",
+      "location": "Remote India",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most…",
+      "responsibilities": [
+        "Work independently providing best-in-class delivery and integration services to a wide range of organizations and verticals",
+        "Provide technical expertise related to implementation, configuration, and troubleshooting assistance with the deployment of Falcon Next-Gen…",
+        "Lead data onboarding, including connectors, log shipping, and parser development"
+      ],
+      "requirements": [
+        "Provide feedback from customer requirements and experiences to internal product and engineering teams",
+        "Experience leading customer or team adoption of SOAR workflows",
+        "Experience mentoring team members and leading teams to complete projects"
+      ],
+      "skills": [
+        "SOAR",
+        "SIEM",
+        "CrowdStrike",
+        "detection rules",
+        "Python"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "Not specified",
+      "date_posted": "2026-12-17",
+      "valid_through": "2027-02-15",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Not specified",
+      "freshness_points": 5,
+      "score": 86,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Direct SIEM/SOAR platform alignment",
+        "Detection, investigation and response engineering alignment",
+        "Remote India eligibility indicated",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "CrowdStrike",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Services Sales Manager - Incident Response Triage (Remote, IND)",
+      "url": "https://himalayas.app/companies/crowdstrike/jobs/services-sales-manager-incident-response-triage-remote-ind",
+      "snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike seeks a Manager, Services Sales – Incident Response Triage to drive sales and business development of incident response triage services within an assigned territory or customer segment. This role is responsible for building customer relationships, managing the sales pipeline, and positioning CrowdStrike's incident response triage capabilities with enterprise customers, insurance carriers, legal counsel, and brokers. The Manager will serve as a trusted advisor for complex incident response engagements and contribute to regional sales strategy execution. What You'll Do: Sales Execution & Pipeline Management: Identify and pursue new business opportunities for incident response triage services; manage sales pipeline; achieve/exceed assigned sales targets; develop and execute territory or segment-specific sales plans. Customer Relationship Management: Build and maintain strategic relationships with enterprise customers, insurance carriers, legal firms, and brokers; serve as primary point of contact for assigned accounts; understand customer needs and position CrowdStrike solutions effectively. Services Sales Expertise: Demonstrate strong knowledge of CrowdStrike's incident response triage portfolio, capabilities, and engagement models; articulate value proposition to specific customer segments; support deal negotiations and contract discussions. Cross-Sell Motion & Portfolio Expansion: Identify and pursue cross-sell opportunities by positioning complementary CrowdStrike products and services (endpoint protection, threat intelligence, managed services) to existing triage customers; collaborate with Account Management and Sales teams to expand customer wallet share; contribute to regional cross-sell strategy execution. Market Intelligence & Competitive Positioning: Monitor competitive landscape and market trends; identify opportunities to position CrowdStrike competitively; communicate market insights to leadership and sales team. Cross-Functional Collaboration: Partner with Services Delivery, Account Management, Sales, and Legal teams to ensure seamless customer engagements; coordinate with internal stakeholders to support customer success and retention. Team Contribution & Knowledge Sharing: Contribute to team success through best practice sharing; mentor junior team members when appropriate; participate in team initiatives and continuous improvement efforts. Customer Success & Retention: Ensure positive customer experiences; manage customer expectations; identify expansion and retention opportunities; contribute to customer satisfaction metrics. What You'll Need: 5+ years of enterprise software/services sales experience, with 2+ years in incident response, cybersecurity services, or related technical services domain Proven track record of meeting or exceeding sales targets Understanding of incident response services, triage processes, and customer engagement models Relationships and credibility with enterprise customers, insurance carriers, legal firms, or brokers Ability to engage with C-suite and technical stakeholders Strong negotiation, communication, and relationship-building skills Experience in a competitive sales environment",
+      "target_employer": "Crowdstrike",
+      "search_query": "Himalayas",
+      "api_company": "Crowdstrike",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Sales Execution & Pipeline Management: Identify and pursue new business opportunities for incident response triage services; manage sales pipeline; achieve/exceed assigned sales targets; develop and execute territory or segment-specific sales plans.",
+        "Customer Relationship Management: Build and maintain strategic relationships with enterprise customers, insurance carriers, legal firms, and brokers; serve as primary point of contact for assigned accounts; understand customer needs and position CrowdStrike solutions effectively.",
+        "Services Sales Expertise: Demonstrate strong knowledge of CrowdStrike's incident response triage portfolio, capabilities, and engagement models; articulate value proposition to specific customer segments; support deal negotiations and contract discussions.",
+        "Cross-Sell Motion & Portfolio Expansion: Identify and pursue cross-sell opportunities by positioning complementary CrowdStrike products and services (endpoint protection, threat intelligence, managed services) to existing triage customers; collaborate with Account Management and Sales teams to expand customer wallet share; contribute to regional cross-sell strategy execution.",
+        "Market Intelligence & Competitive Positioning: Monitor competitive landscape and market trends; identify opportunities to position CrowdStrike competitively; communicate market insights to leadership and sales team.",
+        "Cross-Functional Collaboration: Partner with Services Delivery, Account Management, Sales, and Legal teams to ensure seamless customer engagements; coordinate with internal stakeholders to support customer success and retention.",
+        "Team Contribution & Knowledge Sharing: Contribute to team success through best practice sharing; mentor junior team members when appropriate; participate in team initiatives and continuous improvement efforts.",
+        "Customer Success & Retention: Ensure positive customer experiences; manage customer expectations; identify expansion and retention opportunities; contribute to customer satisfaction metrics.",
+        "5+ years of enterprise software/services sales experience, with 2+ years in incident response, cybersecurity services, or related technical services domain",
+        "Proven track record of meeting or exceeding sales targets",
+        "Understanding of incident response services, triage processes, and customer engagement models",
+        "Relationships and credibility with enterprise customers, insurance carriers, legal firms, or brokers",
+        "Ability to engage with C-suite and technical stakeholders",
+        "Strong negotiation, communication, and relationship-building skills",
+        "Experience in a competitive sales environment",
+        "Bachelor's degree or equivalent professional experience",
+        "Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes.",
+        "Market leader in compensation and equity awards",
+        "Comprehensive physical and mental wellness programs",
+        "Competitive vacation and holidays for recharge",
+        "Paid parental and adoption leaves",
+        "Professional development opportunities for all employees regardless of level or role",
+        "Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections",
+        "Vibrant office culture with world class amenities",
+        "Great Place to Work Certified™ across the globe"
+      ],
+      "apply_url": "https://himalayas.app/companies/crowdstrike/jobs/services-sales-manager-incident-response-triage-remote-ind",
+      "source_url": "https://himalayas.app/companies/crowdstrike/jobs/services-sales-manager-incident-response-triage-remote-ind",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1798228354,
+      "api_valid_through": 1803412353,
+      "company": "Crowdstrike",
+      "location": "Remote India",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most…",
+      "responsibilities": [
+        "Sales Execution & Pipeline Management: Identify and pursue new business opportunities for incident response triage services; manage sales…",
+        "Customer Relationship Management: Build and maintain strategic relationships with enterprise customers, insurance carriers, legal firms…",
+        "Services Sales Expertise: Demonstrate strong knowledge of CrowdStrike's incident response triage portfolio, capabilities, and engagement…"
+      ],
+      "requirements": [
+        "Customer Success & Retention: Ensure positive customer experiences; manage customer expectations; identify expansion and retention…",
+        "5+ years of enterprise software/services sales experience, with 2+ years in incident response, cybersecurity services, or related technical…",
+        "Experience in a competitive sales environment"
+      ],
+      "skills": [
+        "CrowdStrike",
+        "incident response"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "Not specified",
+      "date_posted": "2026-12-25",
+      "valid_through": "2027-02-23",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Not specified",
+      "freshness_points": 12,
+      "score": 71,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Detection, investigation and response engineering alignment",
+        "Remote India eligibility indicated",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "CrowdStrike",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Services Sales Manager - Incident Response Triage",
+      "url": "https://himalayas.app/companies/crowdstrike/jobs/services-sales-manager-incident-response-triage",
+      "snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike seeks a Manager, Services Sales – Incident Response Triage to drive sales and business development of incident response triage services within an assigned territory or customer segment. This role is responsible for building customer relationships, managing the sales pipeline, and positioning CrowdStrike's incident response triage capabilities with enterprise customers, insurance carriers, legal counsel, and brokers. The Manager will serve as a trusted advisor for complex incident response engagements and contribute to regional sales strategy execution. What You'll Do: Sales Execution & Pipeline Management: Identify and pursue new business opportunities for incident response triage services; manage sales pipeline; achieve/exceed assigned sales targets; develop and execute territory or segment-specific sales plans. Customer Relationship Management: Build and maintain strategic relationships with enterprise customers, insurance carriers, legal firms, and brokers; serve as primary point of contact for assigned accounts; understand customer needs and position CrowdStrike solutions effectively. Services Sales Expertise: Demonstrate strong knowledge of CrowdStrike's incident response triage portfolio, capabilities, and engagement models; articulate value proposition to specific customer segments; support deal negotiations and contract discussions. Cross-Sell Motion & Portfolio Expansion: Identify and pursue cross-sell opportunities by positioning complementary CrowdStrike products and services (endpoint protection, threat intelligence, managed services) to existing triage customers; collaborate with Account Management and Sales teams to expand customer wallet share; contribute to regional cross-sell strategy execution. Market Intelligence & Competitive Positioning: Monitor competitive landscape and market trends; identify opportunities to position CrowdStrike competitively; communicate market insights to leadership and sales team. Cross-Functional Collaboration: Partner with Services Delivery, Account Management, Sales, and Legal teams to ensure seamless customer engagements; coordinate with internal stakeholders to support customer success and retention. Team Contribution & Knowledge Sharing: Contribute to team success through best practice sharing; mentor junior team members when appropriate; participate in team initiatives and continuous improvement efforts. Customer Success & Retention: Ensure positive customer experiences; manage customer expectations; identify expansion and retention opportunities; contribute to customer satisfaction metrics. What You'll Need: 5+ years of enterprise software/services sales experience, with 2+ years in incident response, cybersecurity services, or related technical services domain Proven track record of meeting or exceeding sales targets Understanding of incident response services, triage processes, and customer engagement models Relationships and credibility with enterprise customers, insurance carriers, legal firms, or brokers Ability to engage with C-suite and technical stakeholders Strong negotiation, communication, and relationship-building skills Experience in a competitive sales environment",
+      "target_employer": "Crowdstrike",
+      "search_query": "Himalayas",
+      "api_company": "Crowdstrike",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Sales Execution & Pipeline Management: Identify and pursue new business opportunities for incident response triage services; manage sales pipeline; achieve/exceed assigned sales targets; develop and execute territory or segment-specific sales plans.",
+        "Customer Relationship Management: Build and maintain strategic relationships with enterprise customers, insurance carriers, legal firms, and brokers; serve as primary point of contact for assigned accounts; understand customer needs and position CrowdStrike solutions effectively.",
+        "Services Sales Expertise: Demonstrate strong knowledge of CrowdStrike's incident response triage portfolio, capabilities, and engagement models; articulate value proposition to specific customer segments; support deal negotiations and contract discussions.",
+        "Cross-Sell Motion & Portfolio Expansion: Identify and pursue cross-sell opportunities by positioning complementary CrowdStrike products and services (endpoint protection, threat intelligence, managed services) to existing triage customers; collaborate with Account Management and Sales teams to expand customer wallet share; contribute to regional cross-sell strategy execution.",
+        "Market Intelligence & Competitive Positioning: Monitor competitive landscape and market trends; identify opportunities to position CrowdStrike competitively; communicate market insights to leadership and sales team.",
+        "Cross-Functional Collaboration: Partner with Services Delivery, Account Management, Sales, and Legal teams to ensure seamless customer engagements; coordinate with internal stakeholders to support customer success and retention.",
+        "Team Contribution & Knowledge Sharing: Contribute to team success through best practice sharing; mentor junior team members when appropriate; participate in team initiatives and continuous improvement efforts.",
+        "Customer Success & Retention: Ensure positive customer experiences; manage customer expectations; identify expansion and retention opportunities; contribute to customer satisfaction metrics.",
+        "5+ years of enterprise software/services sales experience, with 2+ years in incident response, cybersecurity services, or related technical services domain",
+        "Proven track record of meeting or exceeding sales targets",
+        "Understanding of incident response services, triage processes, and customer engagement models",
+        "Relationships and credibility with enterprise customers, insurance carriers, legal firms, or brokers",
+        "Ability to engage with C-suite and technical stakeholders",
+        "Strong negotiation, communication, and relationship-building skills",
+        "Experience in a competitive sales environment",
+        "Bachelor's degree or equivalent professional experience",
+        "Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes.",
+        "Market leader in compensation and equity awards",
+        "Comprehensive physical and mental wellness programs",
+        "Competitive vacation and holidays for recharge",
+        "Paid parental and adoption leaves",
+        "Professional development opportunities for all employees regardless of level or role",
+        "Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections",
+        "Vibrant office culture with world class amenities",
+        "Great Place to Work Certified™ across the globe"
+      ],
+      "apply_url": "https://himalayas.app/companies/crowdstrike/jobs/services-sales-manager-incident-response-triage",
+      "source_url": "https://himalayas.app/companies/crowdstrike/jobs/services-sales-manager-incident-response-triage",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1798195436,
+      "api_valid_through": 1803379435,
+      "company": "Crowdstrike",
+      "location": "Remote India",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most…",
+      "responsibilities": [
+        "Sales Execution & Pipeline Management: Identify and pursue new business opportunities for incident response triage services; manage sales…",
+        "Customer Relationship Management: Build and maintain strategic relationships with enterprise customers, insurance carriers, legal firms…",
+        "Services Sales Expertise: Demonstrate strong knowledge of CrowdStrike's incident response triage portfolio, capabilities, and engagement…"
+      ],
+      "requirements": [
+        "Customer Success & Retention: Ensure positive customer experiences; manage customer expectations; identify expansion and retention…",
+        "5+ years of enterprise software/services sales experience, with 2+ years in incident response, cybersecurity services, or related technical…",
+        "Experience in a competitive sales environment"
+      ],
+      "skills": [
+        "CrowdStrike",
+        "incident response"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "Not specified",
+      "date_posted": "2026-12-25",
+      "valid_through": "2027-02-23",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Not specified",
+      "freshness_points": 12,
+      "score": 71,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Detection, investigation and response engineering alignment",
+        "Remote India eligibility indicated",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "CrowdStrike",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Cloud Security Engineer, Specialist - AWS Cloud Engineer",
+      "url": "https://www.vanguardjobs.com/job/24253590/cloud-security-engineer-specialist-aws-cloud-engineer-es-f-hyderabad-in/",
+      "snippet": "Hyderabad security engineering opportunity; full role details are fetched from the listing.",
+      "target_employer": "Vanguard",
+      "search_query": "Employer careers",
+      "api_company": "Vanguard",
+      "api_location": "Hyderabad, Telangana, India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Employer careers",
+      "source_url": "https://www.vanguardjobs.com/job/24253590/cloud-security-engineer-specialist-aws-cloud-engineer-es-f-hyderabad-in/",
+      "source_name": "Employer careers",
+      "api_experience": "5+ years",
+      "apply_url": "https://www.vanguardjobs.com/job/24253590/cloud-security-engineer-specialist-aws-cloud-engineer-es-f-hyderabad-in/",
+      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
+      "company": "Vanguard",
+      "location": "Hyderabad, Telangana, India",
+      "description": "Explore a wide range of job opportunities at Vanguard and find a role that suits your skills and career goals. Apply today and join a team committed to redefining the investment industry.",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "cloud security",
+        "AWS"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "5+ years",
+      "date_posted": "Not specified",
+      "valid_through": "Not specified",
+      "source_domain": "www.vanguardjobs.com",
+      "page_status": "HTTP 200; vacancy not independently verified",
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 0,
+      "score": 70,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Preferred Hyderabad location",
+        "Minimum experience requirement is within a 7-year profile",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "Vanguard",
+      "watchlist_company": true,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer careers",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Associate Cybersecurity Ops - T1 Analyst at Amgen — Hyderabad ...",
+      "url": "https://in.linkedin.com/jobs/view/associate-cybersecurity-ops-t1-analyst-at-amgen-4497422380",
+      "snippet": "Apply for Associate Cybersecurity Ops - T1 Analyst at Amgen in Hyderabad, Telangana, India. Full-time Not Applicable role. See responsibilities, qualifications, and similar jobs on...",
+      "target_employer": "Amgen",
+      "search_query": "\"Amgen\" (security engineer OR cybersecurity engineer OR information security engineer OR application security OR product security) (Hyderabad OR India OR remote) (jobs OR careers) | \"Amgen\" (SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR security operations OR detection engineer OR incident response) (Hyderabad OR India OR remote) (jobs OR careers) | \"Amgen\" (cloud security OR IAM OR identity security OR threat prevention OR threat detection OR cyber defense OR vulnerability management OR DevSecOps) (Hyderabad OR India OR remote) (jobs OR careers)",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Employer search",
+      "search_providers": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ],
+      "company": "Amgen",
+      "location": "Hyderabad, IN",
+      "description": "Role Name: Associate, Information Security Operations Job Posting Title: SOC T1 Analyst, Workday Job Title : Associate, Cybersecurity Ops Analyst Department Name: Digital, Technology and Innovation Role GCF: 3 About Amgen Amgen harnesses the best of biology…",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "SIEM",
+        "incident response",
+        "cloud security",
+        "EDR",
+        "XDR"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "FULL_TIME",
+      "experience": "2+ years",
+      "date_posted": "2026-12-08",
+      "valid_through": "2027-01-07T11:01:00.000Z",
+      "apply_url": "https://in.linkedin.com/jobs/view/associate-cybersecurity-ops-t1-analyst-at-amgen-4497422380",
+      "source_url": "https://in.linkedin.com/jobs/view/associate-cybersecurity-ops-t1-analyst-at-amgen-4497422380",
+      "source_name": "Employer search",
+      "source_domain": "in.linkedin.com",
+      "page_status": "Structured JobPosting found; check closing date",
+      "structured_jobposting_found": true,
+      "verification_note": "Structured JobPosting metadata was found. Employer identity and vacancy dates are checked separately.",
+      "structured_hiring_organization": "Amgen",
+      "structured_employer_match": true,
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 0,
+      "score": 64,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Direct SIEM/SOAR platform alignment",
+        "Detection, investigation and response engineering alignment",
+        "Preferred Hyderabad location",
+        "Minimum experience requirement is within a 7-year profile",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "Amgen",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer search",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Hiring# Role: Cloud & Network Security Engineer – Prisma ...",
+      "url": "https://www.linkedin.com/posts/vijayalakshmi-kalahastri-4232b81b_hiring-hyderabadjobs-contractjobs-activity-7538835371103649792-OSqi",
+      "snippet": "Required Skills & Experience -5+ years of experience in Network Security or Cloud Security. -Strong hands-on experience with Palo Alto Prisma Access or Wiz. Experience with both is preferred.",
+      "target_employer": "Wiz",
+      "search_query": "\"Wiz\" (security engineer OR cybersecurity engineer OR information security engineer OR application security OR product security) (Hyderabad OR India OR remote) (jobs OR careers) | \"Wiz\" (SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR security operations OR detection engineer OR incident response) (Hyderabad OR India OR remote) (jobs OR careers) | \"Wiz\" (cloud security OR IAM OR identity security OR threat prevention OR threat detection OR cyber defense OR vulnerability management OR DevSecOps) (Hyderabad OR India OR remote) (jobs OR careers)",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Employer search",
+      "search_providers": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ],
+      "company": "Employer not verified",
+      "location": "Hyderabad",
+      "description": "Required Skills & Experience -5+ years of experience in Network Security or Cloud Security. -Strong hands-on experience with Palo Alto Prisma Access or Wiz. Experience with both is preferred.",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "cloud security",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "Not specified",
+      "date_posted": "Not specified",
+      "valid_through": "Not specified",
+      "apply_url": "https://www.linkedin.com/posts/vijayalakshmi-kalahastri-4232b81b_hiring-hyderabadjobs-contractjobs-activity-7538835371103649792-OSqi",
+      "source_url": "https://www.linkedin.com/posts/vijayalakshmi-kalahastri-4232b81b_hiring-hyderabadjobs-contractjobs-activity-7538835371103649792-OSqi",
+      "source_name": "Employer search",
+      "source_domain": "www.linkedin.com",
+      "page_status": "HTTP 200; vacancy not independently verified",
+      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 63,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Preferred Hyderabad location",
+        "Search was run for a configured target; employer identity still needs confirmation"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked target · employer unverified",
+      "tracked_company": true,
+      "tracked_company_name": "Wiz",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer search",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Network Security Engineer",
+      "url": "https://careers.spglobal.com/jobs/332726?lang=en-us",
+      "snippet": "Hyderabad security engineering opportunity; full role details are fetched from the listing.",
+      "target_employer": "S&P Global",
+      "search_query": "Employer careers",
+      "api_company": "S&P Global",
+      "api_location": "Hyderabad, Telangana, India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Employer careers",
+      "source_url": "https://careers.spglobal.com/jobs/332726?lang=en-us",
+      "source_name": "Employer careers",
+      "api_experience": "7+ years",
+      "apply_url": "https://careers.spglobal.com/jobs/332726?lang=en-us",
+      "verification_note": "Official S&P Global vacancy; posted 5 Nov 2026; enterprise firewalls, VPN, segmentation and incident response.",
+      "company": "S&P Global",
+      "location": "Hyderabad, Telangana, India",
+      "description": "Hyderabad security engineering opportunity; full role details are fetched from the listing.",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "7+ years",
+      "date_posted": "Not specified",
+      "valid_through": "Not specified",
+      "source_domain": "careers.spglobal.com",
+      "page_status": "Search result only",
+      "fetch_error": "HTTPSConnectionPool(host='careers.spglobal.com', port=443): Max retries exceeded with url: /jobs/332726?lang=en-us (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.spg",
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 0,
+      "score": 62,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Preferred Hyderabad location",
+        "Minimum experience requirement is within a 7-year profile",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "S&P Global",
+      "watchlist_company": true,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer careers",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Threat Detection Engineer",
+      "url": "https://careers.spglobal.com/jobs/332493?lang=en-us",
+      "snippet": "Hyderabad security engineering opportunity; full role details are fetched from the listing.",
+      "target_employer": "S&P Global",
+      "search_query": "Employer careers",
+      "api_company": "S&P Global",
+      "api_location": "Hyderabad, Telangana, India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Employer careers",
+      "source_url": "https://careers.spglobal.com/jobs/332493?lang=en-us",
+      "source_name": "Employer careers",
+      "api_experience": "5+ years",
+      "apply_url": "https://careers.spglobal.com/jobs/332493?lang=en-us",
+      "verification_note": "S&P Global employer careers listing; confirm active status and full requirements.",
+      "company": "S&P Global",
+      "location": "Hyderabad, Telangana, India",
+      "description": "Hyderabad security engineering opportunity; full role details are fetched from the listing.",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "5+ years",
+      "date_posted": "Not specified",
+      "valid_through": "Not specified",
+      "source_domain": "careers.spglobal.com",
+      "page_status": "Search result only",
+      "fetch_error": "HTTPSConnectionPool(host='careers.spglobal.com', port=443): Max retries exceeded with url: /jobs/332493?lang=en-us (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.spg",
+      "experience_fit": "Within 7-year profile",
+      "freshness_points": 0,
+      "score": 60,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Detection, investigation and response engineering alignment",
+        "Preferred Hyderabad location",
+        "Minimum experience requirement is within a 7-year profile",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "S&P Global",
+      "watchlist_company": true,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer careers",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "AVP AI Security Architect (L11) at Synchrony",
+      "url": "https://www.synchronycareers.com/job/hyderabad/avp-ai-security-architect-l11/49398/103712006752",
+      "snippet": "Nov 24, 2026 · Strong foundation in identity and access management, application and API security, cloud security, data protection, secrets and key management, DevSecOps, and software supply-chain security.",
+      "target_employer": "Synchrony",
+      "search_query": "\"Synchrony\" (security engineer OR cybersecurity engineer OR information security engineer OR application security OR product security) (Hyderabad OR India OR remote) (jobs OR careers) | \"Synchrony\" (SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR security operations OR detection engineer OR incident response) (Hyderabad OR India OR remote) (jobs OR careers) | \"Synchrony\" (cloud security OR IAM OR identity security OR threat prevention OR threat detection OR cyber defense OR vulnerability management OR DevSecOps) (Hyderabad OR India OR remote) (jobs OR careers)",
+      "api_location": "Not specified",
+      "search_query_location": "India priority; full page location check",
+      "discovery_source": "Employer search",
+      "search_providers": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ],
+      "company": "Synchrony Financial",
+      "location": "Hyderabad, TS, IN",
+      "description": "Role Title: 2603050 AVP, AI Security Architect (L11) Company Overview: Synchrony (NYSE: SYF) is a leading consumer financing company that has been at the heart of American commerce and opportunity for nearly a century. Synchrony delivers credit and banking…",
+      "responsibilities": [],
+      "requirements": [],
+      "skills": [
+        "vulnerability management",
+        "cloud security",
+        "AWS",
+        "Azure",
+        "EDR"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Not specified",
+      "experience": "Not specified",
+      "date_posted": "2026-11-24",
+      "valid_through": "Not specified",
+      "apply_url": "https://www.synchronycareers.com/job/hyderabad/avp-ai-security-architect-l11/49398/103712006752",
+      "source_url": "https://www.synchronycareers.com/job/hyderabad/avp-ai-security-architect-l11/49398/103712006752",
+      "source_name": "Employer search",
+      "source_domain": "www.synchronycareers.com",
+      "page_status": "Structured JobPosting found; check closing date",
+      "structured_jobposting_found": true,
+      "verification_note": "Structured JobPosting metadata was found. Employer identity and vacancy dates are checked separately.",
+      "structured_hiring_organization": "Synchrony Financial",
+      "structured_employer_match": true,
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 58,
+      "relevance_tier": "Tier 2 · Adjacent match",
+      "fit_reasons": [
+        "Preferred Hyderabad location",
+        "Search was run for a configured target; employer identity still needs confirmation"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked target · employer unverified",
+      "tracked_company": true,
+      "tracked_company_name": "Synchrony",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Employer search",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Managed Services Consultant, Network Security",
+      "url": "https://himalayas.app/companies/check-point-software/jobs/managed-services-consultant-network-security-6306891759",
+      "snippet": "Managed Services Consultant, Network Security Check Point Services – Managed Services, Network Security Services Team Job Description: The Check Point IGS Managed Security Services division is seeking a Managed Services Consultant to join our team. As a Managed Services Consultant for the Network Security group, you will be primarily responsible for performing at an advanced level on the Check Point security platform. Check Point support will include advanced policy management, appliance upgrades, troubleshooting and advanced administration. Core Responsibilities: Strong networking fundamentals Strong diagnostic skills Strong written and verbal communication skills Proactive, self-motivated, and strong ability to learn new things with little guidance Function in a client facing role, providing high level remote troubleshooting and problem resolution on multiple network environments Participate in an on-call rotation Daily Responsibilities: Configure, manage, and upgrade NGFW, IPS, UTM, DLP, VPN, Web Filtering Appliances, and a wide variety of other security products Provide support for integration and onboarding activities to ensure smooth client transition Perform network troubleshooting to isolate and diagnose common network problems, using strong TCP/IP networking skills Participate in the completion of required project deliverables for network and security assessments, implementations, and other scopes of work Critical Requirements: CCSA (Check Point Certified Security Associate) 3-6+ years professional experience maintaining a Check Point Next-Gen Firewall environment Check Point firewall deployment and configuration experience Check Point firewall IPSEC VPN deployment and configuration experience Customer service focus required with strong interpersonal skills including excellent written/verbal communication skills Desired (not required): CCSE (Check Point Security Expert) Routing/Wireless Experience Cisco ASA / Palo Alto / Fortigate Experience Check Point Maestro Experience Check Point VSX Experience B.S. or B.A. Degree At Check Point, what you do matters. Every day, we protect over 100,000 organizations worldwide from increasingly sophisticated cyber and AI-driven threats, securing their AI transformation. Our prevention-first approach safeguards hybrid networks, cloud environments, digital workspaces, and AI systems, stopping attacks before they happen. This is where innovation meets real-world impact. You’ll help customers across industries operate with confidence in a rapidly changing digital world, working alongside smart, curious people who take ownership, challenge assumptions, and solve complex problems. We’re proud to be recognized by TIME, Newsweek, and Forbes for excellence and workplace culture. What really sets Check Point apart is the opportunity to grow, contribute, and help companies navigate their AI transformation securely. If you’re excited to work at the forefront of AI-driven security on a global scale, this is the place to do it. Originally posted on Himalayas",
+      "target_employer": "Check Point Software",
+      "search_query": "Himalayas",
+      "api_company": "Check Point Software",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Strong networking fundamentals",
+        "Strong diagnostic skills",
+        "Strong written and verbal communication skills",
+        "Proactive, self-motivated, and strong ability to learn new things with little guidance",
+        "Function in a client facing role, providing high level remote troubleshooting and problem resolution on multiple network environments",
+        "Participate in an on-call rotation",
+        "Configure, manage, and upgrade NGFW, IPS, UTM, DLP, VPN, Web Filtering Appliances, and a wide variety of other security products",
+        "Provide support for integration and onboarding activities to ensure smooth client transition",
+        "Perform network troubleshooting to isolate and diagnose common network problems, using strong TCP/IP networking skills",
+        "Participate in the completion of required project deliverables for network and security assessments, implementations, and other scopes of work",
+        "CCSA (Check Point Certified Security Associate)",
+        "3-6+ years professional experience maintaining a Check Point Next-Gen Firewall environment",
+        "Check Point firewall deployment and configuration experience",
+        "Check Point firewall IPSEC VPN deployment and configuration experience",
+        "Customer service focus required with strong interpersonal skills including excellent written/verbal communication skills",
+        "CCSE (Check Point Security Expert)",
+        "Routing/Wireless Experience",
+        "Cisco ASA / Palo Alto / Fortigate Experience",
+        "Check Point Maestro Experience",
+        "Check Point VSX Experience",
+        "B.S. or B.A. Degree"
+      ],
+      "apply_url": "https://himalayas.app/companies/check-point-software/jobs/managed-services-consultant-network-security-6306891759",
+      "source_url": "https://himalayas.app/companies/check-point-software/jobs/managed-services-consultant-network-security-6306891759",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1797694743,
+      "api_valid_through": 1802878742,
+      "company": "Check Point Software",
+      "location": "Remote India",
+      "description": "Managed Services Consultant, Network Security Check Point Services – Managed Services, Network Security Services Team Job Description: The Check Point IGS Managed Security Services division is seeking a Managed Services Consultant to join our team. As a…",
+      "responsibilities": [
+        "Strong networking fundamentals",
+        "Strong diagnostic skills",
+        "Strong written and verbal communication skills"
+      ],
+      "requirements": [
+        "3-6+ years professional experience maintaining a Check Point Next-Gen Firewall environment",
+        "Check Point firewall deployment and configuration experience",
+        "Check Point firewall IPSEC VPN deployment and configuration experience"
+      ],
+      "skills": [],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "Not specified",
+      "date_posted": "2026-12-19",
+      "valid_through": "2027-02-17",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Not specified",
+      "freshness_points": 9,
+      "score": 52,
+      "relevance_tier": "Tier 3 · Stretch opportunity",
+      "fit_reasons": [
+        "Recently posted; freshness boost applied",
+        "Remote India eligibility indicated",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "Check Point Software",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    },
+    {
+      "title": "Forward Deployment Engineer (Security Implementation)",
+      "url": "https://himalayas.app/companies/simbian/jobs/forward-deployment-engineer-security-implementation",
+      "snippet": "Job Title:Foward Deployed Engineer (Security Implementation) – India Location: Remote, India Role Overview: We areseekinga highly motivated and experienced Foward Deployed Engineer (Security Implementation) ​ to join our growing team in India. In this role, you will function as a technical expert across the customer lifecycle , with a strong emphasis on post-sales implementation and integrations (80%) , along with selective involvement in pre-sales activities (20%) . Your primary focus will be to ensure seamless deployment, integration with OEM security tools, and successful adoption of Simbian ’sAI SOC platform across enterprise and MSSP environments.Yourexpertisewill be crucial indemonstratinghow Simbian can significantly enhance their security posture, multiply analyst capacity, and achieve superior security outcomes. Key Responsibilities: Post-Sales Implementation & Integrations Lead end-to-end implementation and deployment of Simbian ’splatform for enterprise customers and MSSPs Work closely with customer security teams to integrate Simbian with OEM tools (SIEM, XDR, EDR, IAM, Cloud, etc.) Own technical onboarding, configuration, and go-live processes Design and implement integrations via APIs, webhooks, and connectors across customer environments Act as the primary technical point of contact post-sales Troubleshoot complex technical issues related to integrations, deployments, and workflows Collaborate with internal teams and OEM partners to ensure smooth implementations and issue resolution Drive product adoption and value realization post deployment Pre-Sales Support Partner with sales team to provide technicalexpertiseduring the sales cycle Deliver product demonstrations and technical presentations Support Proof of Value (POV) engagements whererequired Map customer security architecture with Simbian ’sintegration capabilities Cross-Functional Collaboration Work closely with Product, Engineering, and Customer Success teams Relay customer feedback, integration challenges, and feature requests Stay updated on cybersecurity trends, OEM ecosystem, and product enhancements Requirements Qualifications: Experience: 5–8 years in Sales Engineering, Solutions Engineering, Implementation, or similar roles within cybersecurity Mandatory: Strong hands-on experience in implementations and integrations (not just demos/pre-sales) Proven experience working with cybersecurity OEM products and ecosystems Strong understanding of SOC workflows and security technologies (SIEM, EDR, XDR, SOAR, IAM, etc.) Hands-on experience with APIs, REST integrations, webhooks, and automation workflows Strong troubleshooting and problem-solving skills in complex enterprise environments Originally posted on Himalayas",
+      "target_employer": "Simbian",
+      "search_query": "Himalayas",
+      "api_company": "Simbian",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "Lead end-to-end implementation and deployment of Simbian ’splatform for enterprise customers and MSSPs",
+        "Work closely with customer security teams to integrate Simbian with OEM tools (SIEM, XDR, EDR, IAM, Cloud, etc.)",
+        "Own technical onboarding, configuration, and go-live processes",
+        "Design and implement integrations via APIs, webhooks, and connectors across customer environments",
+        "Act as the primary technical point of contact post-sales",
+        "Troubleshoot complex technical issues related to integrations, deployments, and workflows",
+        "Collaborate with internal teams and OEM partners to ensure smooth implementations and issue resolution",
+        "Drive product adoption and value realization post deployment",
+        "Partner with sales team to provide technicalexpertiseduring the sales cycle",
+        "Deliver product demonstrations and technical presentations",
+        "Support Proof of Value (POV) engagements whererequired",
+        "Map customer security architecture with Simbian ’sintegration capabilities",
+        "Work closely with Product, Engineering, and Customer Success teams",
+        "Relay customer feedback, integration challenges, and feature requests",
+        "Stay updated on cybersecurity trends, OEM ecosystem, and product enhancements",
+        "Experience: 5–8 years in Sales Engineering, Solutions Engineering, Implementation, or similar roles within cybersecurity",
+        "Mandatory: Strong hands-on experience in implementations and integrations (not just demos/pre-sales)",
+        "Proven experience working with cybersecurity OEM products and ecosystems",
+        "Strong understanding of SOC workflows and security technologies (SIEM, EDR, XDR, SOAR, IAM, etc.)",
+        "Hands-on experience with APIs, REST integrations, webhooks, and automation workflows",
+        "Strong troubleshooting and problem-solving skills in complex enterprise environments"
+      ],
+      "apply_url": "https://himalayas.app/companies/simbian/jobs/forward-deployment-engineer-security-implementation",
+      "source_url": "https://himalayas.app/companies/simbian/jobs/forward-deployment-engineer-security-implementation",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1796662165,
+      "api_valid_through": 1801846165,
+      "company": "Simbian",
+      "location": "Remote India",
+      "description": "Job Title:Foward Deployed Engineer (Security Implementation) – India Location: Remote, India Role Overview: We areseekinga highly motivated and experienced Foward Deployed Engineer (Security Implementation) ​ to join our growing team in India. In this role…",
+      "responsibilities": [
+        "Lead end-to-end implementation and deployment of Simbian ’splatform for enterprise customers and MSSPs",
+        "Work closely with customer security teams to integrate Simbian with OEM tools (SIEM, XDR, EDR, IAM, Cloud, etc.)",
+        "Own technical onboarding, configuration, and go-live processes"
+      ],
+      "requirements": [
+        "Experience: 5–8 years in Sales Engineering, Solutions Engineering, Implementation, or similar roles within cybersecurity",
+        "Mandatory: Strong hands-on experience in implementations and integrations (not just demos/pre-sales)",
+        "Proven experience working with cybersecurity OEM products and ecosystems"
+      ],
+      "skills": [
+        "SOAR",
+        "SIEM",
+        "EDR",
+        "XDR"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "Not specified",
+      "date_posted": "2026-12-07",
+      "valid_through": "2027-02-05",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 51,
+      "relevance_tier": "Tier 3 · Stretch opportunity",
+      "fit_reasons": [
+        "Direct SIEM/SOAR platform alignment",
+        "Remote India eligibility indicated",
+        "Employer belongs to the configured target list"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "Tracked company",
+      "tracked_company": true,
+      "tracked_company_name": "Simbian",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
+    }
+  ],
+  "discovery_quality": {
+    "employer_search_providers_required": [
+      "Bing RSS",
+      "DDGS Metasearch"
+    ],
+    "verified_employer_postings": 0,
+    "tracked_employer_candidates": 15,
+    "published_verified_employer_postings": 0,
+    "published_tracked_employer_postings": 15
+  },
+  "disclaimer": "Employer searches use two independent providers per query. Only a fetched individual vacancy with structured JobPosting metadata and a matching hiring organisation is marked employer-verified. Search results and job-board listings remain leads, not confirmed vacancies.",
+  "run_status": "completed"
+}
