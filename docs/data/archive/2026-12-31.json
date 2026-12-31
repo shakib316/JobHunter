@@ -1,10 +1,10 @@
 {
   "project": "CyberJobHunter",
-  "generated_at": "2026-12-31 04:01 UTC",
-  "generated_at_iso": "2026-12-31T04:01:24.551632+00:00",
-  "total_candidates": 262,
-  "candidates_enriched": 262,
-  "qualified_count": 50,
+  "generated_at": "2026-12-31 19:09 UTC",
+  "generated_at_iso": "2026-12-31T19:09:40.805451+00:00",
+  "total_candidates": 244,
+  "candidates_enriched": 244,
+  "qualified_count": 47,
   "count": 15,
   "profile": {
     "title": "Security Engineer",
@@ -43,15 +43,15 @@
     {
       "company": "Palo Alto Networks",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 18,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 16,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 14
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -66,12 +66,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 14,
+      "results_seen": 19,
       "candidate_links": 2,
       "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -86,12 +86,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 17,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -106,9 +106,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 9,
-      "matching_jobs": 9,
+      "results_seen": 22,
+      "candidate_links": 10,
+      "matching_jobs": 10,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -131,7 +131,7 @@
       "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 14
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -146,12 +146,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
+      "results_seen": 21,
       "candidate_links": 8,
       "matching_jobs": 8,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -166,12 +166,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
+      "results_seen": 15,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -186,12 +186,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 13,
-      "matching_jobs": 13,
+      "results_seen": 15,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -206,12 +206,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 23,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -226,12 +226,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 23,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -246,9 +246,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 22,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -266,12 +266,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 32,
+      "results_seen": 33,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 25,
-        "DDGS Metasearch": 7
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -286,9 +286,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 32,
-      "candidate_links": 11,
-      "matching_jobs": 11,
+      "results_seen": 22,
+      "candidate_links": 12,
+      "matching_jobs": 12,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 14
@@ -306,12 +306,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
+      "results_seen": 18,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 14
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -326,12 +326,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
+      "results_seen": 17,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -346,12 +346,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 19,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 16,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -366,7 +366,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 15,
+      "results_seen": 17,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -386,12 +386,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 15,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -406,12 +406,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 21,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -423,15 +423,15 @@
     {
       "company": "Elastic",
       "category": "Cybersecurity vendor",
-      "status": "results_filtered_out",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 19,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "Bing RSS": 21,
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -446,12 +446,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 10,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -466,9 +466,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 19,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 14
@@ -483,12 +483,12 @@
     {
       "company": "Exabeam",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 36,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
@@ -506,12 +506,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 21,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -526,12 +526,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 10,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 23,
+      "candidate_links": 6,
+      "matching_jobs": 6,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -546,12 +546,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 44,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -567,11 +567,11 @@
       "queries_attempted": 3,
       "queries_with_results": 3,
       "results_seen": 20,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "candidate_links": 9,
+      "matching_jobs": 9,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -586,12 +586,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
+      "results_seen": 18,
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 14
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -606,12 +606,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 22,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -626,12 +626,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 18,
+      "results_seen": 22,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 14
       },
       "provider_errors": [],
       "error": "",
@@ -646,12 +646,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 14,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 14
+        "DDGS Metasearch": 0
       },
       "provider_errors": [],
       "error": "",
@@ -666,12 +666,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 16,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 7
       },
       "provider_errors": [],
       "error": "",
@@ -686,12 +686,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 18,
+      "results_seen": 19,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 14
+        "DDGS Metasearch": 21
       },
       "provider_errors": [],
       "error": "",
@@ -703,20 +703,18 @@
     {
       "company": "Cybereason",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 30,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Cybereason%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Cybereason%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -725,20 +723,18 @@
     {
       "company": "eSentire",
       "category": "Cybersecurity vendor",
-      "status": "match",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 18,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 15,
+      "candidate_links": 0,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22eSentire%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22eSentire%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -750,17 +746,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 20,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Huntress%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+sec"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Huntress%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+sec",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -772,9 +766,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 44,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -792,18 +786,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 16,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+",
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber"
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber",
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -815,7 +808,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 15,
+      "results_seen": 16,
       "candidate_links": 3,
       "matching_jobs": 3,
       "provider_result_counts": {
@@ -838,17 +831,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 42,
+      "results_seen": 43,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Simbian%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Simbian%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -860,17 +851,17 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 18,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 7
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Prophet+Security%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer"
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Prophet+Security%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applica"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Prophet+Security%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer",
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Prophet+Security%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applica",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -882,18 +873,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 23,
+      "candidate_links": 7,
+      "matching_jobs": 7,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Radiant+Security%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applica",
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Radiant+Security%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Radiant+Security%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applica; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Radiant+Security%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -905,7 +893,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
+      "results_seen": 20,
       "candidate_links": 4,
       "matching_jobs": 4,
       "provider_result_counts": {
@@ -927,9 +915,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 43,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 47,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -947,9 +935,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 6,
-      "matching_jobs": 6,
+      "results_seen": 21,
+      "candidate_links": 5,
+      "matching_jobs": 5,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -967,9 +955,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 41,
-      "candidate_links": 4,
-      "matching_jobs": 4,
+      "results_seen": 43,
+      "candidate_links": 3,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -987,17 +975,18 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 44,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 36,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci"
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci",
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci",
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1009,9 +998,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 26,
-      "candidate_links": 5,
-      "matching_jobs": 5,
+      "results_seen": 21,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
         "DDGS Metasearch": 21
@@ -1029,17 +1018,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 24,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Netskope%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Netskope%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1051,29 +1038,7 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 39,
-      "candidate_links": 2,
-      "matching_jobs": 2,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22SparkCognition%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applicati"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22SparkCognition%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applicati",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Deutsche Börse Group",
-      "category": "GCC",
-      "status": "match",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 23,
+      "results_seen": 43,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -1088,20 +1053,44 @@
       ]
     },
     {
-      "company": "Vanguard",
+      "company": "Deutsche Börse Group",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
+      "results_seen": 42,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 24,
-        "DDGS Metasearch": 21
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Deutsche+B%C3%B6rse+Group%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+O"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Deutsche+B%C3%B6rse+Group%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+O",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Vanguard",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 7
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+sec"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+sec",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1113,17 +1102,15 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 27,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applicati"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Charles+Schwab%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applicati",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1135,12 +1122,12 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
+      "results_seen": 21,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 7
+        "DDGS Metasearch": 0
       },
       "provider_errors": [
         "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22UBS%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incident+"
@@ -1154,20 +1141,18 @@
     {
       "company": "HSBC",
       "category": "GCC",
-      "status": "partial",
+      "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
-      "candidate_links": 0,
-      "matching_jobs": 0,
+      "results_seen": 24,
+      "candidate_links": 1,
+      "matching_jobs": 1,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22HSBC%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22HSBC%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1179,7 +1164,7 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
+      "results_seen": 20,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1201,7 +1186,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
+      "results_seen": 22,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1218,30 +1203,10 @@
     {
       "company": "DoorDash",
       "category": "GCC",
-      "status": "results_filtered_out",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 21
-      },
-      "provider_errors": [],
-      "error": "",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Billtrust",
-      "category": "GCC",
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
+      "results_seen": 19,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1249,16 +1214,16 @@
         "DDGS Metasearch": 0
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+se"
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+se",
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
       ]
     },
     {
-      "company": "Sanofi",
+      "company": "Billtrust",
       "category": "GCC",
       "status": "partial",
       "queries_attempted": 3,
@@ -1271,9 +1236,31 @@
         "DDGS Metasearch": 0
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secur"
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inc"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secur",
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Billtrust%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inc",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Sanofi",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incide"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Sanofi%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incide",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1285,11 +1272,11 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
+      "results_seen": 22,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 21
       },
       "provider_errors": [],
@@ -1305,7 +1292,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
+      "results_seen": 23,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1325,9 +1312,9 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 2,
-      "matching_jobs": 2,
+      "results_seen": 24,
+      "candidate_links": 4,
+      "matching_jobs": 4,
       "provider_result_counts": {
         "Bing RSS": 24,
         "DDGS Metasearch": 21
@@ -1345,17 +1332,17 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 17,
+      "results_seen": 20,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 27,
-        "DDGS Metasearch": 0
+        "Bing RSS": 28,
+        "DDGS Metasearch": 7
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Regeneron%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+d"
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Regeneron%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+se"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Regeneron%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+d",
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Regeneron%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+se",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1367,12 +1354,12 @@
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
-      "candidate_links": 3,
-      "matching_jobs": 3,
+      "results_seen": 19,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
       "provider_errors": [
         "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Amgen%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+securi"
@@ -1385,6 +1372,26 @@
     },
     {
       "company": "Eli Lilly",
+      "category": "GCC",
+      "status": "match",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 28,
+      "candidate_links": 1,
+      "matching_jobs": 1,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Citizens Financial Group",
       "category": "GCC",
       "status": "match",
       "queries_attempted": 3,
@@ -1404,34 +1411,12 @@
       ]
     },
     {
-      "company": "Citizens Financial Group",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 23,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Citizens+Financial+Group%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Citizens+Financial+Group%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "Nationwide",
       "category": "GCC",
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 27,
+      "results_seen": 24,
       "candidate_links": 1,
       "matching_jobs": 1,
       "provider_result_counts": {
@@ -1451,7 +1436,7 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 15,
+      "results_seen": 20,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1459,10 +1444,9 @@
         "DDGS Metasearch": 0
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22HCA+Healthcare%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+O",
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22HCA+Healthcare%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cy"
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22HCA+Healthcare%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+O"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22HCA+Healthcare%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+O; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22HCA+Healthcare%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cy",
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22HCA+Healthcare%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+O",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1471,10 +1455,32 @@
     {
       "company": "Western Union",
       "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 20,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Western+Union%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Western+Union%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Costco",
+      "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
+      "results_seen": 20,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1489,45 +1495,20 @@
       ]
     },
     {
-      "company": "Costco",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 18,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Costco%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secur"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Costco%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secur",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "Marriott",
       "category": "GCC",
-      "status": "partial",
+      "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 15,
+      "results_seen": 20,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Marriott%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci",
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Marriott%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Marriott%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Marriott%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1539,7 +1520,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 20,
+      "results_seen": 17,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1556,6 +1537,71 @@
     {
       "company": "Agilent",
       "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 15,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Agilent%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid",
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Agilent%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+def"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Agilent%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Agilent%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+def",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "McDonald's",
+      "category": "GCC",
+      "status": "partial",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 21,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 0
+      },
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22McDonald%27s%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22McDonald%27s%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Micron",
+      "category": "GCC",
+      "status": "results_filtered_out",
+      "queries_attempted": 3,
+      "queries_with_results": 3,
+      "results_seen": 22,
+      "candidate_links": 0,
+      "matching_jobs": 0,
+      "provider_result_counts": {
+        "Bing RSS": 30,
+        "DDGS Metasearch": 21
+      },
+      "provider_errors": [],
+      "error": "",
+      "backends_tested": [
+        "Bing RSS",
+        "DDGS Metasearch"
+      ]
+    },
+    {
+      "company": "Mattel",
+      "category": "GCC",
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
@@ -1574,88 +1620,20 @@
       ]
     },
     {
-      "company": "McDonald's",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 19,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22McDonald%27s%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cybe"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22McDonald%27s%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cybe",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Micron",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 18,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Micron%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defe"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Micron%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defe",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
-      "company": "Mattel",
-      "category": "GCC",
-      "status": "partial",
-      "queries_attempted": 3,
-      "queries_with_results": 3,
-      "results_seen": 18,
-      "candidate_links": 0,
-      "matching_jobs": 0,
-      "provider_result_counts": {
-        "Bing RSS": 30,
-        "DDGS Metasearch": 0
-      },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mattel%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secur"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mattel%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+secur",
-      "backends_tested": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ]
-    },
-    {
       "company": "S&P Global",
       "category": "GCC",
       "status": "match",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 22,
-      "candidate_links": 1,
-      "matching_jobs": 1,
+      "results_seen": 26,
+      "candidate_links": 2,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22S%26P+Global%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22S%26P+Global%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1667,17 +1645,17 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 24,
+      "results_seen": 19,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
-        "Bing RSS": 30,
+        "Bing RSS": 21,
         "DDGS Metasearch": 0
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22State+Street%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application"
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22State+Street%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22State+Street%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application",
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22State+Street%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1689,7 +1667,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 23,
+      "results_seen": 24,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1726,18 +1704,21 @@
     {
       "company": "Salesforce",
       "category": "GCC",
-      "status": "results_filtered_out",
+      "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 21,
+      "results_seen": 15,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 21
+        "DDGS Metasearch": 0
       },
-      "provider_errors": [],
-      "error": "",
+      "provider_errors": [
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Salesforce%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+in",
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Salesforce%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+"
+      ],
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Salesforce%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+in; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Salesforce%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1749,7 +1730,7 @@
       "status": "partial",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 16,
+      "results_seen": 19,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1757,10 +1738,9 @@
         "DDGS Metasearch": 0
       },
       "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Google%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incide",
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Google%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defe"
+        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Google%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incide"
       ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Google%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incide; DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Google%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defe",
+      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Google%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incide",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1772,7 +1752,7 @@
       "status": "results_filtered_out",
       "queries_attempted": 3,
       "queries_with_results": 3,
-      "results_seen": 25,
+      "results_seen": 26,
       "candidate_links": 0,
       "matching_jobs": 0,
       "provider_result_counts": {
@@ -1797,12 +1777,10 @@
       "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 30,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 21
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Microsoft%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+se"
-      ],
-      "error": "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Microsoft%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+se",
+      "provider_errors": [],
+      "error": "",
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1814,7 +1792,7 @@
       "query": "New Hyderabad GCCs",
       "status": "match",
       "results_seen": 34,
-      "matching_jobs": 4,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 20,
         "DDGS Metasearch": 14
@@ -1829,7 +1807,7 @@
       "query": "New Hyderabad GCCs",
       "status": "match",
       "results_seen": 34,
-      "matching_jobs": 4,
+      "matching_jobs": 3,
       "provider_result_counts": {
         "Bing RSS": 20,
         "DDGS Metasearch": 14
@@ -1859,7 +1837,7 @@
       "query": "Delhi NCR GCC discovery",
       "status": "match",
       "results_seen": 17,
-      "matching_jobs": 3,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DDGS Metasearch": 7
@@ -1874,7 +1852,7 @@
       "query": "Hyderabad discovery",
       "status": "match",
       "results_seen": 17,
-      "matching_jobs": 3,
+      "matching_jobs": 2,
       "provider_result_counts": {
         "Bing RSS": 10,
         "DDGS Metasearch": 7
@@ -1887,16 +1865,14 @@
     },
     {
       "query": "Pan-India discovery",
-      "status": "error",
-      "results_seen": 10,
-      "matching_jobs": 3,
+      "status": "results_filtered_out",
+      "results_seen": 17,
+      "matching_jobs": 0,
       "provider_result_counts": {
         "Bing RSS": 10,
-        "DDGS Metasearch": 0
+        "DDGS Metasearch": 7
       },
-      "provider_errors": [
-        "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Pan+India%22+OR+%22All+India%22+security+engineer+SIEM+SOAR+detection+jobs&b=&l=in-en) > operation timed out"
-      ],
+      "provider_errors": [],
       "backends_tested": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1922,7 +1898,7 @@
     },
     "Himalayas": {
       "status": "ok",
-      "matching_jobs": 47,
+      "matching_jobs": 45,
       "note": "India-filtered remote listings; source listing and employer application links are labelled separately."
     },
     "Hyderabad employer watchlist": {
@@ -1939,11 +1915,11 @@
       "status": "partial",
       "companies_configured": 85,
       "companies_checked": 85,
-      "companies_with_provider_errors": 31,
-      "companies_with_matches": 59,
-      "candidate_links": 194,
-      "matching_jobs": 194,
-      "raw_results_seen": 1828,
+      "companies_with_provider_errors": 21,
+      "companies_with_matches": 57,
+      "candidate_links": 184,
+      "matching_jobs": 184,
+      "raw_results_seen": 1927,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -1953,8 +1929,8 @@
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2590,
-        "DDGS Metasearch": 1274
+        "Bing RSS": 2575,
+        "DDGS Metasearch": 1344
       },
       "backend_probe": {
         "status": "ok",
@@ -1963,22 +1939,22 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2590,
-          "DDGS Metasearch": 1274
+          "Bing RSS": 2575,
+          "DDGS Metasearch": 1344
         },
         "provider_errors": [
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Cybereason%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22eSentire%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Huntress%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+sec",
           "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber",
           "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Torq%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+securit",
           "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Torq%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Simbian%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Prophet+Security%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Radiant+Security%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applica",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Radiant+Security%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Stellar+Cyber%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyb"
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Prophet+Security%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applica",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Stellar+Cyber%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyb",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Deutsche+B%C3%B6rse+Group%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+O",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+sec",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22UBS%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incident+",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+O",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de"
         ],
         "note": "Bing RSS and DDGS Metasearch are independently attempted for every employer and broad query."
       },
@@ -1986,17 +1962,17 @@
     },
     "Employer metasearch": {
       "status": "partial",
-      "raw_results_seen": 1828,
-      "candidate_links": 194,
-      "matching_jobs": 194,
+      "raw_results_seen": 1927,
+      "candidate_links": 184,
+      "matching_jobs": 184,
       "queries_attempted": 85,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
       ],
       "provider_result_counts": {
-        "Bing RSS": 2590,
-        "DDGS Metasearch": 1274
+        "Bing RSS": 2575,
+        "DDGS Metasearch": 1344
       },
       "backend_probe": {
         "status": "ok",
@@ -2005,31 +1981,31 @@
           "DDGS Metasearch"
         ],
         "provider_result_counts": {
-          "Bing RSS": 2590,
-          "DDGS Metasearch": 1274
+          "Bing RSS": 2575,
+          "DDGS Metasearch": 1344
         },
         "provider_errors": [
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Cybereason%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22eSentire%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Huntress%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+sec",
           "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Dropzone+AI%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber",
           "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Torq%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+securit",
           "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Torq%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+defens",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Simbian%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incid",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Prophet+Security%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Radiant+Security%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applica",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Radiant+Security%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+",
-          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Stellar+Cyber%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyb"
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Prophet+Security%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+applica",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Stellar+Cyber%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyb",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+inci",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Mindgard%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Deutsche+B%C3%B6rse+Group%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+O",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Vanguard%22+%28security+engineer+OR+cybersecurity+engineer+OR+information+security+engineer+OR+application+sec",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22UBS%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+OR+incident+",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22Voya+Financial%22+%28SIEM+OR+SOAR+OR+Splunk+OR+Chronicle+OR+SOC+OR+security+operations+OR+detection+engineer+O",
+          "DDGS Metasearch: error sending request for url (https://html.duckduckgo.com/html/?q=%22DoorDash%22+%28cloud+security+OR+IAM+OR+identity+security+OR+threat+prevention+OR+threat+detection+OR+cyber+de"
         ],
         "note": "Bing RSS and DDGS Metasearch are independently attempted for every employer and broad query."
       }
     },
     "Broad market discovery": {
-      "status": "partial",
+      "status": "ok",
       "queries_attempted": 6,
-      "raw_results_seen": 129,
-      "matching_jobs": 18,
+      "raw_results_seen": 136,
+      "matching_jobs": 11,
       "providers_used": [
         "Bing RSS",
         "DDGS Metasearch"
@@ -3019,65 +2995,6 @@
       "exclusion_reason": ""
     },
     {
-      "title": "AI Security & Safety Organizations | AI Safety Directory",
-      "url": "https://aisecurityandsafety.org/en/organizations/",
-      "snippet": "Nov 5, 2026 · Microsoft's responsible AI program with an AI Red Team, safety office, and open-source red-teaming tooling.",
-      "target_employer": "Robust Intelligence",
-      "search_query": "\"Robust Intelligence\" (security engineer OR cybersecurity engineer OR information security engineer OR application security OR product security) (Hyderabad OR India OR remote) (jobs OR careers) | \"Robust Intelligence\" (SIEM OR SOAR OR Splunk OR Chronicle OR SOC OR security operations OR detection engineer OR incident response) (Hyderabad OR India OR remote) (jobs OR careers) | \"Robust Intelligence\" (cloud security OR IAM OR identity security OR threat prevention OR threat detection OR cyber defense OR vulnerability management OR DevSecOps) (Hyderabad OR India OR remote) (jobs OR careers)",
-      "api_location": "Not specified",
-      "search_query_location": "India priority; full page location check",
-      "discovery_source": "Employer search",
-      "search_providers": [
-        "Bing RSS",
-        "DDGS Metasearch"
-      ],
-      "company": "Employer not verified",
-      "location": "New Delhi",
-      "description": "AI Security & Safety Organizations | AI Safety Directory AI Security & Safety S&S Organizations Tools Frameworks Grants Glossary Guides Events Papers Compare Subscribe English Deutsch Français Español Italiano Polski Português AI Security & Safety…",
-      "responsibilities": [],
-      "requirements": [],
-      "skills": [
-        "CrowdStrike",
-        "incident response",
-        "cloud security",
-        "AWS",
-        "EDR"
-      ],
-      "salary": "Not disclosed",
-      "employment_type": "Not specified",
-      "experience": "Not specified",
-      "date_posted": "Not specified",
-      "valid_through": "Not specified",
-      "apply_url": "https://aisecurityandsafety.org/en/organizations/",
-      "source_url": "https://aisecurityandsafety.org/en/organizations/",
-      "source_name": "Employer search",
-      "source_domain": "aisecurityandsafety.org",
-      "page_status": "HTTP 200; vacancy not independently verified",
-      "verification_note": "The page responds, but no structured JobPosting was found. Confirm that this is an individual, open vacancy before applying.",
-      "experience_fit": "Not specified",
-      "freshness_points": 0,
-      "score": 49,
-      "relevance_tier": "Tier 3 · Stretch opportunity",
-      "fit_reasons": [
-        "Detection, investigation and response engineering alignment",
-        "Search was run for a configured target; employer identity still needs confirmation"
-      ],
-      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
-      "company_tracking": "Tracked target · employer unverified",
-      "tracked_company": true,
-      "tracked_company_name": "Robust Intelligence",
-      "watchlist_company": false,
-      "employer_verified": false,
-      "application_link_verified": false,
-      "employer_verification_status": "Employer not independently verified",
-      "source_label": "Employer search",
-      "location_eligible": true,
-      "quality_exclusion_reason": "",
-      "active_status_check": "not_confirmed_active",
-      "dashboard_eligible": true,
-      "exclusion_reason": ""
-    },
-    {
       "title": "Managed Services Consultant, Network Security",
       "url": "https://himalayas.app/companies/check-point-software/jobs/managed-services-consultant-network-security-6306891759",
       "snippet": "Managed Services Consultant, Network Security Check Point Services – Managed Services, Network Security Services Team Job Description: The Check Point IGS Managed Security Services division is seeking a Managed Services Consultant to join our team. As a Managed Services Consultant for the Network Security group, you will be primarily responsible for performing at an advanced level on the Check Point security platform. Check Point support will include advanced policy management, appliance upgrades, troubleshooting and advanced administration. Core Responsibilities: Strong networking fundamentals Strong diagnostic skills Strong written and verbal communication skills Proactive, self-motivated, and strong ability to learn new things with little guidance Function in a client facing role, providing high level remote troubleshooting and problem resolution on multiple network environments Participate in an on-call rotation Daily Responsibilities: Configure, manage, and upgrade NGFW, IPS, UTM, DLP, VPN, Web Filtering Appliances, and a wide variety of other security products Provide support for integration and onboarding activities to ensure smooth client transition Perform network troubleshooting to isolate and diagnose common network problems, using strong TCP/IP networking skills Participate in the completion of required project deliverables for network and security assessments, implementations, and other scopes of work Critical Requirements: CCSA (Check Point Certified Security Associate) 3-6+ years professional experience maintaining a Check Point Next-Gen Firewall environment Check Point firewall deployment and configuration experience Check Point firewall IPSEC VPN deployment and configuration experience Customer service focus required with strong interpersonal skills including excellent written/verbal communication skills Desired (not required): CCSE (Check Point Security Expert) Routing/Wireless Experience Cisco ASA / Palo Alto / Fortigate Experience Check Point Maestro Experience Check Point VSX Experience B.S. or B.A. Degree At Check Point, what you do matters. Every day, we protect over 100,000 organizations worldwide from increasingly sophisticated cyber and AI-driven threats, securing their AI transformation. Our prevention-first approach safeguards hybrid networks, cloud environments, digital workspaces, and AI systems, stopping attacks before they happen. This is where innovation meets real-world impact. You’ll help customers across industries operate with confidence in a rapidly changing digital world, working alongside smart, curious people who take ownership, challenge assumptions, and solve complex problems. We’re proud to be recognized by TIME, Newsweek, and Forbes for excellence and workplace culture. What really sets Check Point apart is the opportunity to grow, contribute, and help companies navigate their AI transformation securely. If you’re excited to work at the forefront of AI-driven security on a global scale, this is the place to do it. Originally posted on Himalayas",
@@ -3389,6 +3306,126 @@
       "active_status_check": "not_confirmed_active",
       "dashboard_eligible": true,
       "exclusion_reason": ""
+    },
+    {
+      "title": "Senior Security Engineer",
+      "url": "https://himalayas.app/companies/critical-start/jobs/senior-security-engineer",
+      "snippet": "Who We Are Ready to make a real impact in cybersecurity? At Critical Start , we're not just protecting organizations; we're redefining how it's done. We're a team united by an inspiring purpose: to stop breaches, simplify security, and shape the future of cyber defense. If you're passionate about cutting-edge technology, thrive in a collaborative environment, and want your work to truly matter, you've found your home. We deliver 24x7 AI-accelerated, human-validated detection, investigation, and response across IT and OT. This means we cut through the noise, investigate real threats, and take trusted, SLA-backed action—all powered by the brightest minds and the latest AI. Since 2012, we've been helping organizations outpace evolving attacks with faster response, fewer escalations, and measurable risk reduction. Innovation isn't just a buzzword here; it's our DNA. We pioneered the first MOBILESOC app for on-the-go detection and response, infused AI into automated alert resolution to eliminate noise, and slashed investigation time by an astounding 99.3%. We're transforming how security teams work, and you could be a part of it. From AI-assisted triage to analyst copilots that elevate human expertise, we combine machine intelligence with human judgment to deliver outcomes our customer’s trust. If you're looking for a high-trust, high-impact team where your ideas are amplified by AI and valued by colleagues and customers alike, Critical Start is the place for you. Come build the future of cybersecurity with us. Want to hear from our team? Watch these videos to gain insights into life at Critical Start or check out our Glassdoor reviews for an inside look. Who You Are 5–8 years of experience in security engineering, detection engineering, threat hunting and automation, with a focus on orchestration and integrations. Hands-on experience developing automation playbooks and custom integrations using APIs, scripting, and modern programming frameworks. Strong understanding of GenAI, AI/ML technologies applied in cybersecurity analytics, enrichment, and detection workflows. Experience with SIEM systems (e.g., Sentinel, Splunk, Sumo Logic) for log correlation, enrichment, and automated response capabilities. Proficiency in Python (preferred), with additional experience in PowerShell or BASH is beneficial. Deep understanding of REST APIs, JSON, and webhooks for security data exchange and automation workflows. Solid grasp of cloud security automation principles across Azure, AWS, and GCP environments. Familiarity with Infrastructure-as-Code concepts (Terraform, Ansible) and CI/CD integrations for scalable security deployments. Excellent problem-solving, communication, and collaboration skills with the ability to drive innovation and cross-functional alignment. What You Will Be Doing? Design, implement, and maintain Security Orchestration, Automation, and Response (SOAR) solutions, developing custom automation playbooks, scripts, and integrations across SIEM, EDR, ITP, DLP, IAM, and cloud environments to optimize and scale cybersecurity operations. Leverage GenAI, Agentic AI and AI/ML technologies to improve event correlation, detection accuracy, and decision-making efficiency within the SOC ecosystem, integrating automation pipelines with SIEM platforms (e.g., Splunk, Sumo Logic) to enrich alerts and reduce false positives. Design and maintain REST API-based integrations between security, IT, and business systems, and develop automation scripts using Python, PowerShell, or Bash to streamline investigation and remediation tasks. Collaborate with SOC, Incident Response, Customer Experience and Threat Hunting teams to identify repetitive processes and automate triage, containment, and recovery workflows. Partner with IT, Engineering, and Cloud Operations teams to integrate automated security controls into CI/CD and DevOps pipelines. Create dashboards, metrics, and reporting mechanisms to measure automation efficiency, performance, and operational outcomes. Maintain and document playbooks, workflows, and standard operating procedures (SOPs) to ensure repeatability, quality, and compliance, while providing technical mentorship to promote automation-first practices across security teams. Collaborate with Security Engineering leadership to align automation initiatives with the organization's global cybersecurity strategy and evaluate emerging AI-driven and cloud-native security automation technologies. What You Will Bring? Bachelor’s degr",
+      "target_employer": "Critical Start",
+      "search_query": "Himalayas",
+      "api_company": "Critical Start",
+      "api_location": "Remote India",
+      "api_salary": "Not disclosed",
+      "discovery_source": "Himalayas",
+      "api_bullets": [
+        "5–8 years of experience in security engineering, detection engineering, threat hunting and automation, with a focus on orchestration and integrations.",
+        "Hands-on experience developing automation playbooks and custom integrations using APIs, scripting, and modern programming frameworks.",
+        "Strong understanding of GenAI, AI/ML technologies applied in cybersecurity analytics, enrichment, and detection workflows.",
+        "Experience with SIEM systems (e.g., Sentinel, Splunk, Sumo Logic) for log correlation, enrichment, and automated response capabilities.",
+        "Proficiency in Python (preferred), with additional experience in PowerShell or BASH is beneficial.",
+        "Deep understanding of REST APIs, JSON, and webhooks for security data exchange and automation workflows.",
+        "Solid grasp of cloud security automation principles across Azure, AWS, and GCP environments.",
+        "Familiarity with Infrastructure-as-Code concepts (Terraform, Ansible) and CI/CD integrations for scalable security deployments.",
+        "Design, implement, and maintain Security Orchestration, Automation, and Response (SOAR) solutions, developing custom automation playbooks, scripts, and integrations across SIEM, EDR, ITP, DLP, IAM, and cloud environments to optimize and scale cybersecurity operations.",
+        "Leverage GenAI, Agentic AI and AI/ML technologies to improve event correlation, detection accuracy, and decision-making efficiency within the SOC ecosystem, integrating automation pipelines with SIEM platforms (e.g., Splunk, Sumo Logic) to enrich alerts and reduce false positives.",
+        "Design and maintain REST API-based integrations between security, IT, and business systems, and develop automation scripts using Python, PowerShell, or Bash to streamline investigation and remediation tasks.",
+        "Collaborate with SOC, Incident Response, Customer Experience and Threat Hunting teams to identify repetitive processes and automate triage, containment, and recovery workflows.",
+        "Partner with IT, Engineering, and Cloud Operations teams to integrate automated security controls into CI/CD and DevOps pipelines.",
+        "Create dashboards, metrics, and reporting mechanisms to measure automation efficiency, performance, and operational outcomes.",
+        "Maintain and document playbooks, workflows, and standard operating procedures (SOPs) to ensure repeatability, quality, and compliance, while providing technical mentorship to promote automation-first practices across security teams.",
+        "Collaborate with Security Engineering leadership to align automation initiatives with the organization's global cybersecurity strategy and evaluate emerging AI-driven and cloud-native security automation technologies.",
+        "Bachelor’s degree in Cybersecurity, Computer Science, or a related technical field (or equivalent experience).",
+        "Certifications such as GIAC Security Automation Engineer (GSAE), GIAC Cloud Security Automation (GCSA), or Splunk SOAR Certified Automation Developer.",
+        "Experience developing and maintaining event enrichment pipelines and automated detection validation workflows.",
+        "Knowledge of security frameworks and methodologies such as MITRE ATT&CK, NIST, and zero-trust architecture principles.",
+        "Experience integrating automation and orchestration solutions into enterprise SIEM, SOAR, and endpoint security ecosystems.",
+        "Competitive salary",
+        "Comprehensive health benefits with generous employer contributions for medical, dental, and vision",
+        "Additional Ancillary Benefits offered at 100% employee contribution",
+        "Paid Time Off policy",
+        "Paid Parental Leave",
+        "Dental and Vision Plan",
+        "Employer-provided Life Insurance, Long-Term Disability, and Short-Term Disability coverage",
+        "Additional Voluntary Life Insurance coverage",
+        "Provident Fund / NPS Plan with Matching Program",
+        "Employee Assistance Program",
+        "Monthly Wellness Initiatives",
+        "Stationary position for extended periods of time.",
+        "Constantly operate a computer.",
+        "Occasionally you may be required to move equipment or other items up to 20 lbs.",
+        "The ability to communicate information and ideas so others will understand. Must be able to exchange accurate information in these situations.",
+        "Must be able to apply established protocols in a timely manner.",
+        "Make timely decisions in the context of workflow.",
+        "Ability to complete tasks and perform in situations requiring speed deadlines, or productivity quota.",
+        "Ability to work effectively and efficiently in high stress situations.",
+        "Ability to simultaneously address multiple complex problems."
+      ],
+      "apply_url": "https://himalayas.app/companies/critical-start/jobs/senior-security-engineer",
+      "source_url": "https://himalayas.app/companies/critical-start/jobs/senior-security-engineer",
+      "source_name": "Himalayas",
+      "api_employment_type": "Full Time",
+      "api_date_posted": 1796457332,
+      "api_valid_through": 1801641331,
+      "company": "Critical Start",
+      "location": "Remote India",
+      "description": "Who We Are Ready to make a real impact in cybersecurity? At Critical Start , we're not just protecting organizations; we're redefining how it's done. We're a team united by an inspiring purpose: to stop breaches, simplify security, and shape the future of…",
+      "responsibilities": [
+        "Strong understanding of GenAI, AI/ML technologies applied in cybersecurity analytics, enrichment, and detection workflows.",
+        "Proficiency in Python (preferred), with additional experience in PowerShell or BASH is beneficial.",
+        "Deep understanding of REST APIs, JSON, and webhooks for security data exchange and automation workflows."
+      ],
+      "requirements": [
+        "5–8 years of experience in security engineering, detection engineering, threat hunting and automation, with a focus on orchestration and…",
+        "Hands-on experience developing automation playbooks and custom integrations using APIs, scripting, and modern programming frameworks.",
+        "Experience with SIEM systems (e.g., Sentinel, Splunk, Sumo Logic) for log correlation, enrichment, and automated response capabilities."
+      ],
+      "skills": [
+        "Splunk",
+        "SOAR",
+        "SIEM",
+        "detection engineering",
+        "incident response",
+        "cloud security",
+        "threat hunting",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Python",
+        "EDR"
+      ],
+      "salary": "Not disclosed",
+      "employment_type": "Full Time",
+      "experience": "Not specified",
+      "date_posted": "2026-12-05",
+      "valid_through": "2027-02-03",
+      "source_domain": "himalayas.app",
+      "page_status": "Listed in Himalayas API",
+      "apply_link_type": "job_board",
+      "apply_link_label": "Apply / view on Himalayas",
+      "verification_note": "Discovered through Himalayas. The employer application destination is not assumed; use the clearly labelled source listing unless a direct employer/ATS link is found on the listing page.",
+      "experience_fit": "Not specified",
+      "freshness_points": 0,
+      "score": 90,
+      "relevance_tier": "Tier 1 · Strong match",
+      "fit_reasons": [
+        "Direct SIEM/SOAR platform alignment",
+        "Detection, investigation and response engineering alignment",
+        "Remote India eligibility indicated"
+      ],
+      "profile_alignment": "7-year Security Engineer profile: SIEM/SOAR, Google SecOps, Splunk, detection engineering, incident response and cloud security",
+      "company_tracking": "External discovery",
+      "tracked_company": false,
+      "tracked_company_name": "",
+      "watchlist_company": false,
+      "employer_verified": false,
+      "application_link_verified": false,
+      "employer_verification_status": "Employer not independently verified",
+      "source_label": "Himalayas",
+      "location_eligible": true,
+      "quality_exclusion_reason": "",
+      "active_status_check": "not_confirmed_active",
+      "dashboard_eligible": true,
+      "exclusion_reason": ""
     }
   ],
   "discovery_quality": {
@@ -3397,9 +3434,9 @@
       "DDGS Metasearch"
     ],
     "verified_employer_postings": 0,
-    "tracked_employer_candidates": 13,
+    "tracked_employer_candidates": 12,
     "published_verified_employer_postings": 0,
-    "published_tracked_employer_postings": 13
+    "published_tracked_employer_postings": 12
   },
   "disclaimer": "Employer searches use two independent providers per query. Only a fetched individual vacancy with structured JobPosting metadata and a matching hiring organisation is marked employer-verified. Search results and job-board listings remain leads, not confirmed vacancies.",
   "run_status": "completed"
